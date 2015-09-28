@@ -103,7 +103,7 @@
 
 ###前期准备小结
 |遗传方式|家系/疾病特点|样本选择建议|
-|---
+|----- | ----| ----|
 |AD|通常情况|2~4个case，1~2个control|
 |AD|De novo|case, case normal parents|
 |AD|有定位区|1~2case|
@@ -200,14 +200,16 @@ BGI开发的单基因病分析流程适用于家系水平的单基因病致病�
 ### 候选列表格式说明
 #### 位置及变异信息
 * 实例
+
 |CHR|POS|ID|REF|ALT|VarType|Allele|
-|---
+|----- | ----| ----|----- | ----| ----|----|
 |1|987189|rs540580770|C|T|snv|T|
 
 
 * Specification(英文版 English Version)
+
 |field|description|
-|---
+|----|----|
 |CHR|An identifier from the reference genome pointing to a contig in the assembly file|
 |POS|The reference position, with the 1st base having position 1|
 |ID|Semi-colon separated list of unique identifiers where available. If this is a dbSNP variant it is encouraged to use the rs number(s). No identifier should be present in more than one data record. If there is no identifier available, then there will be dot in this column|
@@ -217,8 +219,9 @@ BGI开发的单基因病分析流程适用于家系水平的单基因病致病�
 |Allele|Allele detected for this position (POS). It should be one of the bases list in the ALT column. There will be several lines of records for the position if more than one alternate is found|
 
 * 说明
+
 |信息列|说明|
-|---
+|----|----|
 |CHR|染色体|
 |POS|染色体坐标|
 |ID|发生变异的位置在dbsnp或COSMIC中对应记录的ID，没有则标注为点'.'|
@@ -235,13 +238,15 @@ BGI开发的单基因病分析流程适用于家系水平的单基因病致病�
 ####群体频率数据库
 
 * 实例
+
 |\# of databases (AF>0.005)|KG|ESP|PVFD|IN-HOUSE-1|IN-HOUSE-2|IN-HOUSE-3|CG|HapMap|Wellderly|ExAC|
-|---
+|----|----- | ----| ----|----- | ----| ----|----|----- | ----| ----|
 |0|0.0006|0.0002|0.0005|0.0005|-1|-1|-1|-1|-1|0.00074549|
 
 * Specification(英文版 English Version)
+
 |field|description|
-|---
+|---- |----|
 |\# of databases (AF>0.005) |Number of databases in which the allele (present ahead) frequency is >0.005. We used 10 databases (both public and in-house databases) in our pipeline, If no frequency is available, it will present "-1" in the corresponding column|
 |KG|public database, ~2500 WES/WGS|
 |ESP|public database, ~6500 WES|
@@ -255,8 +260,9 @@ BGI开发的单基因病分析流程适用于家系水平的单基因病致病�
 |ExAC|public database, ~60,000 WES|
 
 * 说明
+
 |信息列|说明|
-|---
+|----|----|
 |\# of databases (AF>0.005) |数据库数，根据后续10个群体频率库中有多少个数据库记录的等位基因频率大于设定的阈值（默认为0.005）进行标注，可用于进行快速的筛选操作，后续10列分别给出每个群体数据库中记录的等位基因频率，对应群体中没有携带该等位基因时标注为'-1'|
 |KG|公共数据库, ~2500 WES/WGS|
 |ESP|供数据库, ~6500 WES|
@@ -271,11 +277,13 @@ BGI开发的单基因病分析流程适用于家系水平的单基因病致病�
 
 #### BGI内部芯片信息
 * 实例
+
 |SureSelect_Human_All_Exon_V1|SureSelect_Human_All_Exon_V2|SureSelect_Human_All_Exon_50Mb|SureSelect_Human_All_Exon_V4|SureSelect_Human_All_Exon_V4+UTRs|SeqCapEZ_Exome_v2.0|SeqCapEZ_Exome_v3.0|
-|---
+|----|----- | ----| ----|----- | ----| ----|
 |19|702|274|21|6|643|48|
 
 * 说明
+
 |芯片类型|芯片厂商|芯片大小|样本数|
 |---
 |SureSelect_Human_All_Exon_V1|Agilent|38.00Mbp|71|
@@ -288,14 +296,16 @@ BGI开发的单基因病分析流程适用于家系水平的单基因病致病�
 
 #### 有害性预测
 * 实例
+
 |\# of tools (predicted harmful or conserved)|SIFT|PolyPhen2_HDIV|PolyPhen2_HVAR|LRT|MutationTaster|MutationAssessor|FATHMM|GERP_plus|PhyloP|SiPhy|Gerp|PhastCons|GWAWA|
-|---
+|----|----|----|----|----|----|----|----|----|----|----|----|----|-----|
 |6|0.03|0.979|0.92|0.000074|0|4.06|2.16|3.74|0.783|11.0086|3.74|0.997|0.42|
  
 
 * 说明
+
 |信息列|:说|
-|---|:---|
+|---—-|:----|
 |\# of tools (predicted harmful or conserved)|The number of hazard prediction tools that have predicted the variant as a deleterious mutation|
 |SIFT|Deleterious(<0.05)|
 |PolyPhen2_HDIV|Probably damaging (>=0.957), possibly damaging (0.453<=pp2_hdiv<=0.956); benign (<=0.452)|
@@ -315,16 +325,17 @@ BGI开发的单基因病分析流程适用于家系水平的单基因病致病�
 
 #### 基因水平相关注释
 * 实例
-* 实例
+
 |OMIM|GeneTag|GO_BP|GO_MF|GO_CC|KEGG_Pathway|Proteins_Expression_profiles_of_Normal_Tissue|
-|---
+|----|----- | ----| ----|----- | ----| ----|
 |Neutrophilia, hereditary, 162830 (3)|novel|GO:0006952,defense response\|GO:0007155,cell adhesion\|GO:0007165,signal transduction	|GO:0004872,receptor activity\|GO:0004896,cytokine receptor activity|GO:0005576,extracellular region\|GO:0005886,plasma membrane\|GO:0005887,integral to plasma membrane	|hsa04060,Cytokine-cytokine receptor interaction\|hsa04630,Jak-STAT signaling pathway\|hsa04640,Hematopoietic cell lineage\|hsa05200,Pathways in cancer|"ENSG00000119535" "skin 2" "epidermal cells" "Not detected" "APE" "Supportive"|
 
 
 
 * 说明
+
 |信息列|说明|
-|---
+|----|----|
 |OMIM||
 |Genetag||
 |GO BP|Gene ontology annotation in terms of biological process|
@@ -341,7 +352,7 @@ BGI开发的单基因病分析流程适用于家系水平的单基因病致病�
 [Gene ontology annotation](http://geneontology.org)
 
 |GO categories|description|
-|---
+|----|----|
 |GO BP|Gene ontology annotation in terms of biological process|
 |GO MF|Gene ontology annotation in terms of molecular function|
 |GO CC|Gene ontology annotation in terms of cellular component|
@@ -355,7 +366,7 @@ BGI开发的单基因病分析流程适用于家系水平的单基因病致病�
 
 - [The Human Protein Atlas](http://www.proteinatlas.org/about/download)
 |注释信息|说明|
-|---
+|----|----|
 |Cell type|cell type|
 |Level|expression value|
 |Expression type|the type of annotation|
@@ -364,7 +375,7 @@ BGI开发的单基因病分析流程适用于家系水平的单基因病致病�
 #### 转录本相关注释
 
 |注释|说明|
-|---
+|----|----|
 |CLIN_SIG|clinical significance of variant from dbSNP; It should be one of the following value [unknown, untested, non-pathogenic, probable-non-pathogenic, probable, pathogenic, pathogenic, drug-response, histocompatibility, other];|
 |IMPACT|impact of variant, ranging from 1 to 25, with "1" meaning the most serious impact to the function|
 |Consequence|Consequence: consequence type of the corresponding variation, detailed information please refer to  [VEP consequences](http://asia.ensembl.org/info/genome/variation/predicted_data.html#consequences)|
@@ -386,7 +397,7 @@ BGI开发的单基因病分析流程适用于家系水平的单基因病致病�
 * `Filter`
 There are three fields in this column. We apply two variants calling strategies in our pipeline. The first is the common practice of using GATK HaplotypeCaller, and the second one is to call variants on cohorts of samples using the HaplotypeCaller in GVCF mode. There are discrepancies between the results from these two calling strategies. Since being unable to tell which is correct by now, we use the first filed in this column to indicate whether the two results are concordant. "ACC" means results from the two calling strategies are concordant, while "DIFF" means the opposite. The second field of this column indicates whether the varaint is inside ("TR") or outside ("FLANK") the target region of the capture chip used for this project. The third field of the column indicates whether the corresponding variant has passed the GATK Variant Quality Score Recalibration(VQSR). Only the tag "PASS" means the variant is reliable according to the recalibration processure. However, there are false positive and false negative.
 |信息域|说明|取值范围|
-|---
+|----|----|----|
 |是否在目标区|whether the varaint is inside ("TR") or outside ("FLANK") the target region of the capture chip used for this project|TR/FLANK|
 |是否一致|We apply two variants calling strategies in our pipeline. The first is the common practice of using GATK HaplotypeCaller, and the second one is to call variants on cohorts of samples using the HaplotypeCaller in GVCF mode. There are discrepancies between the results from these two calling strategies. Since being unable to tell which is correct by now, we use the first filed in this column to indicate whether the two results are concordant. "ACC" means results from the two calling strategies are concordant, while "DIFF" means the opposite|ACC/DIFF|
 |是否通过GATK过滤条件|whether the corresponding variant has passed the GATK Variant Quality Score Recalibration(VQSR). Only the tag "PASS" means the variant is reliable according to the recalibration processure|VQSR|
@@ -397,7 +408,7 @@ There are three fields in this column. We apply two variants calling strategies 
 (65)XL: This column supposes that the inheritance mode of the disease is X chromosome linkage, and presents information telling whether the sequenced samples fitted into this inheritance mode. The explanation for each field is similar to that of "AD" column.
 
 |信息|说明|取值范围|
-|---
+|----|----|----|
 |遗传模式||AD/AR/XL/Compound Heterozygous
 |是否有明确分型||Y/N|
 |是否共分离||Y/N|
@@ -412,7 +423,7 @@ This column specifies the tag types and order (colon-separated). This is followe
 
 
 |信息域|说明|取值范围|
-|--
+|----|----|----|
 |BGI_GD|基于子代及其双亲在该位点的基因型判断等位基因的来源，是通过遗传获得，还是通过de novo突变获得|g(B-N), d(M-P)\|d(P-M), g(B-N), d(M-P), d(M-P), d(P-M), d(P-M), d(N-B)fp, d(M-P)\|d(N-B)fp, g(B-N)\|d(P-M), g(B-N)\|d(P-M), g(B-N)\|d(M-P), d(P-M)\|d(N-B)fp, g(B-N)\|d(M-P), gd-unknown, g(B-N), g(B-N)|
 |DNM|基于随机森林算法对在trio家系中分型符合de novo的SNV进行分类判断，可有效区分假阳性的De novo SNV，暂时只能处理常染色体和X染色体上的SNV，不针对InDel|DNM-TP, DNM-FP|
 |SL_GT|GATK样本水平分型结果||
@@ -441,3 +452,11 @@ This column specifies the tag types and order (colon-separated). This is followe
 
 
 > * SL_GT v.s. FL_GT
+
+
+
+
+
+
+
+
