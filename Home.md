@@ -3,8 +3,8 @@
 标签（空格分隔）： 单基因疾病 参考手册 BGI
 
 ---
-[中文版 Chinese version]()   
-[英文版 English version]()
+[中文版 Chinese version](https://github.com/chenyu600/rdscreening/wiki/rdscreening_chinese_manual-v20151001)   
+[英文版 English version](https://github.com/chenyu600/rdscreening/wiki/rdscreening_english_manual-v20151001)
 
 ---
 
@@ -454,7 +454,6 @@ This column specifies the tag types and order (colon-separated). This is followe
 
 
 > * SL_GT v.s. FL_GT
-
 
 
 
