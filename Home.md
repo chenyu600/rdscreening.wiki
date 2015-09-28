@@ -3,7 +3,7 @@
 标签（空格分隔）： 单基因疾病 参考手册 BGI
 
 ---
-[中文版 Chinese version]()
+[中文版 Chinese version]()   
 [英文版 English version]()
 
 ---
@@ -285,7 +285,7 @@ BGI开发的单基因病分析流程适用于家系水平的单基因病致病�
 * 说明
 
 |芯片类型|芯片厂商|芯片大小|样本数|
-|---
+|---- |----|----|----|
 |SureSelect_Human_All_Exon_V1|Agilent|38.00Mbp|71|
 |SureSelect_Human_All_Exon_V2|Agilent|44.00Mbp|1103|
 |SureSelect_Human_All_Exon_50Mb|Agilent|50.00Mbp|390|
@@ -336,8 +336,8 @@ BGI开发的单基因病分析流程适用于家系水平的单基因病致病�
 
 |信息列|说明|
 |----|----|
-|OMIM||
-|Genetag||
+|OMIM|Information from OMIM for the mutated gene|
+|Genetag|Whether the mutated gene has ever been reported for the studied disease before. If the mutation is in a causative gene for the studying disease, it will present "known" for that variant in this column; otherwise, "novel" will be presented. This utility depends on the information (HGNC symbol of known causative genes) provided to the pipeline|
 |GO BP|Gene ontology annotation in terms of biological process|
 |GO MF|Gene ontology annotation in terms of molecular function|
 |GO CC|Gene ontology annotation in terms of cellular component|
@@ -365,6 +365,7 @@ BGI开发的单基因病分析流程适用于家系水平的单基因病致病�
 `Proteins_Expression_profiles_of_Normal_Tissue`
 
 - [The Human Protein Atlas](http://www.proteinatlas.org/about/download)
+
 |注释信息|说明|
 |----|----|
 |Cell type|cell type|
