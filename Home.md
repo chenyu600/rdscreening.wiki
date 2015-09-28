@@ -304,7 +304,7 @@ BGI开发的单基因病分析流程适用于家系水平的单基因病致病�
 
 * 说明
 
-|信息列|:说|
+|信息列|说明|
 |---—-|:----|
 |\# of tools (predicted harmful or conserved)|The number of hazard prediction tools that have predicted the variant as a deleterious mutation|
 |SIFT|Deleterious(<0.05)|
@@ -397,6 +397,7 @@ BGI开发的单基因病分析流程适用于家系水平的单基因病致病�
 #### 质控相关信息
 * `Filter`
 There are three fields in this column. We apply two variants calling strategies in our pipeline. The first is the common practice of using GATK HaplotypeCaller, and the second one is to call variants on cohorts of samples using the HaplotypeCaller in GVCF mode. There are discrepancies between the results from these two calling strategies. Since being unable to tell which is correct by now, we use the first filed in this column to indicate whether the two results are concordant. "ACC" means results from the two calling strategies are concordant, while "DIFF" means the opposite. The second field of this column indicates whether the varaint is inside ("TR") or outside ("FLANK") the target region of the capture chip used for this project. The third field of the column indicates whether the corresponding variant has passed the GATK Variant Quality Score Recalibration(VQSR). Only the tag "PASS" means the variant is reliable according to the recalibration processure. However, there are false positive and false negative.
+
 |信息域|说明|取值范围|
 |----|----|----|
 |是否在目标区|whether the varaint is inside ("TR") or outside ("FLANK") the target region of the capture chip used for this project|TR/FLANK|
