@@ -10,7 +10,7 @@
 
 基于家系的单基因疾病研究策略如下图所示，包括五个主要阶段，前期准备，建库测序，信息分析，筛选解读和验证，每个阶段的工作都非常重要。接下来将分别介绍每个阶段的具体内容和注意事项。
 
-![research_strategy](http://i.imgur.com/PXLshej.png
+![research_strategy](http://i.imgur.com/PXLshej.png)
 
 ##前期准备
 前期准备指开展NGS测序分析前进行的一系列准备和调研工作，目的是充分了解家系和疾病相关信息，制定合理的研究策略。可以从以下方面对重要信息进行整理：
@@ -304,8 +304,9 @@ BGI开发的单基因病分析流程适用于家系水平的单基因病致病�
 
 * 说明
 
+
 |信息列|说明|
-|---—-|:----|
+|----|:----|
 |\# of tools (predicted harmful or conserved)|The number of hazard prediction tools that have predicted the variant as a deleterious mutation|
 |SIFT|Deleterious(<0.05)|
 |PolyPhen2_HDIV|Probably damaging (>=0.957), possibly damaging (0.453<=pp2_hdiv<=0.956); benign (<=0.452)|
