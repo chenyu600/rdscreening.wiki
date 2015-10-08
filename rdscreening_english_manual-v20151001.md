@@ -86,38 +86,63 @@ Draw predigree for the studying family and decide the mode of inheritance.
 
 ### 临床表征 Clinical features
 该部分要求如实记录患者家系中各成员的临床表征，目的是准确的鉴定所患的疾病，同时为后续的解读工作提供详实的信息。
-
+Report clinical features of each affected individual faithfully. The purpose is to pursuit an accurate diagnosis for each affected individual. This work also helps the follow-up interpretation.
 
 > 说明：
 > * 如果研究者不是相关专业的医生，与医疗机构的临床专科医生或遗传咨询医生合作将有助于即将进行的研究。合作可以使研究者在短时间内快速了解该遗传病，也可以使其有机会接触更多的该种遗传病的家系。
 
-### 疾病调研
+> Note：
+> * If researchers are not professional doctors for the studying disease, collaboration with professional medical organization will be a great help. Such cooperation will not only help researchers to understand the disease quickly, but also enable researchers to reach more predigrees of the same disease.
+
+### 疾病调研 Disease reviews
 该部分要求全面的了解所关注的疾病，包括疾病的定义、流行病学数据（发病率）、疾病分类（亚型）、已知基因和变异、机制与功能、未解决的问题等，这些信息对研究策略的选择，致病变异的筛选和解读非常重要。
+
+Review the studying disease as much as possible. This includes but is not limited to, disease description,  population genetics(penetrance), molecular genetics, gene funtion, unsolved problems and ect. Such kinds of information are critical to the choice of strategy, screening and interpretation.
+
 > 说明：
 > * 该部分信息对致病变异的筛选和解读非常关键，所调研的信息建议不断积累完善。
 > * 推荐资源：OMIM，LOVD，HGMD，ClinVar, 专业数据库，文献等。
 
-### 已知基因排查
+> Notes:
+> * Accumulation of the disease information is highly recommended. 
+> * Databases like OMIM, LOVD, HGMD，ClinVar, professional databases and literatures are all good resources for review.
+
+### 已知基因排查 Screening of known causative genes
 该部分要求基于调研的结果对已知致病基因进行排查，在排查完已知致病基因后，如果没有找到致病基因再进行测序研究，这样可以避免经费和人工的浪费，也更可能获得新的科学发现。
 
-* 常规PCR+Sanger测序
+Screen known causative genes for the studying disease based on the previous reviews. If no mutations were found in known causative genes, then whole exome or whole genome sequencing could be performed. This strategy can avoid wasting fund and other cost. It also increases the chance to make scientific discovery.
+
+* 常规PCR+Sanger测序 PCR + Sanger sequencing
 
 适用于已报道致病基因少且小，否则成本、成功率、时间不划算
 
-* 连锁定位
+This method is suitable for disease whose number of known causative genes is small. Besides, the size of each known causative gene should not be large.
+
+* 连锁定位 Linkage analysis
 
 适用于有多个致病基因、区域报道的疾病；要求有较大的家系，定位到一个新的区域，相当于排除了已知的所有信息；若定位到一个区域，相当于排除了其他的区域信息；
-* 直接测1个样本外显子序列
+
+This method is suitable for disease who has several known causative genes and/or regions. It usually requires large predigrees.
+
+* 直接测1个样本外显子序列 Exome sequencing directly
+
 选择捕获平台，主要参考所选用平台设计用的数据库是否对要排查的基因有很好的覆盖，少数无法覆盖的还是需要用常规PCR+Sanger测序补洞
+
+Choose capture platforms that have covered the known causative genes well. For some regions of known causative genes that have not been covered, PCR and Sanger sequencing should be performed.
 
 > 说明：
 > * 排查工作很重要，是否进行排查还需要考虑实际情况，如果已知基因数目很多，经费和人工投入很大，也可以选择不做排查
 
-### NGS测序样本选择
+> Note：
+> *Whether to perform screening of known causative genes or not depends on the specific disease. if the number of known causative genes is large, the cost to screen them all may be high. In such circumstances, performing exome sequencing directly might be a better choice.
+
+### NGS测序样本选择 Choice of samples to be sequenced
 
 本部分要求基于前期准备阶段了解到的信息，选择用于测序的样本。目标是既满足研究的需要，又经济合理。不同的家系，样本选择策略有所不同。
 
-* 样本选择的通用原则（这些原则适用于各种遗传方式):
+Based on information collected from the preparation phase, choose appropriate samples to be sequenced. The purpose is to make a cost-effective choice that can satisfy both the research requirement and economic principle.
+
+* 样本选择的通用原则（这些原则适用于各种遗传方式): General guideline for choosing samples:
 
 1. 优先选择case；
 2. case之间亲缘关系尽量远；
@@ -125,32 +150,51 @@ Draw predigree for the studying family and decide the mode of inheritance.
 4. control尽量选择和所有case都有亲缘关系（因为case之间取交集的部分主要来自同一个祖先，因此该祖先对case交集部分的过滤作用较强）；
 5. 避免case的表型正常的兄妹作为control，避免case的表型正常的子代作为control，control尽量选择父辈或祖辈(理由：对于发病年龄不确定或晚发病的疾病，尽量选择年龄大的表型正常的个体作为control。)；
 
-* 常染色体显性遗传家系样本选择原则：
+1. Affected individuals are preferred;
+2. Relation between affected individuals that are chose to perform exome sequencing should be as distant as possible; 
+3. Affected individuals with severe and typical symptoms, such as the proband, are suggested to be sequenced;
+4. Samples as controls chose to be sequenced should have blood relationship with the sequenced affected samples;
+5. Considering the individual differences in onset age, controls should be picked up from elder generations；
+
+* 常染色体显性遗传家系样本选择原则： Guideline for choosing samples in AD predigree
 
 1. 通常情况建议家系内选2~4个case，1~2个control；
 2. 若考虑de novo突变，则建议选择先证者及其父母；
 3. 若有所分析家系有准确的连锁定位区，则可选择更少的样本，有时只需要1个case；
+1. We suggest to sequenced 2~4 affecetd samples and 1~2 controls if possible;
+2. If it is a de novo mutation, we suggest to sequenced the proband and his/her parents if possible;
+3. If there are positive results from linkage analysis, fewer samples are required to be sequenced, sometimes even 1 case is enough;
 
-* 常染色体隐性遗传家系样本选择原则：
+* 常染色体隐性遗传家系样本选择原则：Guideline for choosing samples in AR predigree
 
 1. 通常情况建议家系内选1~3个case，1~2个control；
 2. 若考虑是复合杂合致病，建议选择较多的样本，如2~3case，1~2control；
-2. 若是近亲家系考虑纯合致病，可通过纯合子定位快速锁定到较小的区域，通常可以选择更少的样本，如1~2个case，0~1个control；
+3. 若是近亲家系考虑纯合致病，可通过纯合子定位快速锁定到较小的区域，通常可以选择更少的样本，如1~2个case，0~1个control；
+1. We suggest to sequenced 1~3 affecetd samples and 1~2 controls if possible;
+2. If it is considered as compound heterozygous mutation, we suggest to sequenced more samples, like 2~3 affected individuals and 1~2 controls
+3. 若是近亲家系考虑纯合致病，可通过纯合子定位快速锁定到较小的区域，通常可以选择更少的样本，如1~2个case，0~1个control；
 
-* X连锁遗传家系样本选择原则：
+* X连锁遗传家系样本选择原则： Guideline for choosing samples in X-linked predigree
 
 1. 如果能够确定为X连锁显性遗传病，则可以只选1-3个case。
 2. 优先选择患病男性作为case。原因：男性患者为X染色体的半合子，测序时X染色体上的SNP都是纯合SNP。而纯合SNP的假阳性率相比杂合SNP要低。
 3. 如果做过连锁定位，则可以只选1-2个case。
-
+1. 1~3 affected samples are enough if the inheritance pattern is X-linked dominant;
+2. Affected males are prferred;
+3. 1~2 affected samples will be enough if there are results of linkage analysis;
 
 > 说明：
 > * 以上样本选择策略均是在样本数充足、研究经费充裕以及所选样本DNA可获得的情况下制定的，在实际操作时，则应根据实际情况，具体问题具体分析；
 > * 以上样本选择策略均只考虑单个家系内进行研究，如果要不同家系混合分析，需考虑疾病的异质性问题，尽量将表型一致的家系样本放到一起分析；
 > * 散发样本如果考虑de novo突变，建议选择患者及其父母进行测序；
 
+> Notes:
+> *Guidelines above are proposed given that there are enough samples, adequate funding and available DNA samples. However, researchers should choose practical strategy based on the specific questions.
+> *All samples choosing strategies above are for single predigree. If there are several predigrees, heterogeneity of the particular disease should be taken into account. Samples with identical conditions should be analyzed together.
+> * 散发样本如果考虑de novo突变，建议选择患者及其父母进行测序；
 
-* 样本选择小结
+
+* 样本选择小结 Summary
 
 |遗传方式|家系/疾病特点|样本选择建议|
 |----|----|----|
@@ -162,6 +206,18 @@ Draw predigree for the studying family and decide the mode of inheritance.
 |AR|近亲婚配，纯合致病|1~2个case，0~1个control|
 |XL|通常情况|1~3case|
 |XL|有定位区|1~2case|
+
+|Mode of inheritance|Predigree / other information|Guideline for sample choosing|
+|----|----|----|
+|AD|General|2~4个case，1~2个control|
+|AD|De novo|case, case normal parents|
+|AD|linkage analysis|1~2case|
+|AR|General|1~3个case，1~2个control|
+|AR|Compound heterozygous|2~3case，1~2control|
+|AR|Consanguineous union|1~2个case，0~1个control|
+|XL|General|1~3case|
+|XL|linkage analysis|1~2case|
+
 
 ## 建库测序
 
