@@ -9,6 +9,9 @@
 ---
 
 基于家系的单基因疾病研究策略如下图所示，包括五个主要阶段，前期准备，建库测序，信息分析，筛选解读和验证，每个阶段的工作都非常重要。接下来将分别介绍每个阶段的具体内容和注意事项。
+The Strategy for Mendelian disorder study based on predigree is illustrated in figure below. There are five phases, including preparation, library construction and sequencing, bioinformatics analysis, screening and confirmation. Work for each phase is equally important. Detailed instruction for each phase is shown below.
+
+
 
 ![research_strategy](http://i.imgur.com/PXLshej.png)
 
