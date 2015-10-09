@@ -639,23 +639,19 @@ Due to alternative splicing, there may be several transcripts for a single gene.
 	3. 流程使用GATK进行VQSR分析时，基于模型对每个位点进行了矫正，通过模型矫正的位点质量值较高，可优先考虑
 	1. Target regions refer to those that are covered exactly by the designed probes. Generally speaking, such regions should have been well-sequenced. Flanking regions refers to +/-200bp around each target regions. Though flanking regions might not sequenced as well as the target regions, it is recommended to make best use of it.
 	2. Different variant calling tools might produce different genotypes for the same position. Our pipeline will perform modification when there is discrepancy. However, not all modification are correct. It can only be validated by Sanger sequencing.
-	3. 流程使用GATK进行VQSR分析时，基于模型对每个位点进行了矫正，通过模型矫正的位点质量值较高，可优先考虑
-
-Target regions refer to those that are covered exactly by the designed probes. Generally speaking, such regions should have been well-sequenced. Flanking regions refers to +/-200bp around each target regions. Though flanking regions might not sequenced as well as the target regions, it is recommended to make best use of it.
-Different variant calling tools might produce different genotypes for the same position. Our pipeline will perform modification when there is discrepancy. However, not all modification are correct. It can only be validated by Sanger sequencing.
-Our pipeline perform GATK VQSR which use Gaussian model to find out variants with high confidence. Variants with "PASS" label can be given first priority.
+	3. Our pipeline perform GATK VQSR which use Gaussian model to find out variants with high confidence. Variants with "PASS" label can be given first priority.
 
 ![质控相关注释](http://i.imgur.com/ywVfKDG.gif)
 
-#### 家系分离信息 
+#### 家系分离信息 Cosegregation
 
-* 实例
+* 实例 Example
 
 |AD|AR|XL|
 |----|----|----|
 |AD:YY:2:3:0|AR:YN:0:3:0|XL:YN:0:0:0|
 
-* 域说明
+* 域说明 Explanations
 
 
 |信息域|说明|取值范围|
@@ -667,7 +663,16 @@ Our pipeline perform GATK VQSR which use Gaussian model to find out variants wit
 |control分离的数目||大于等于0, 小于等于control样本数|
 |unknown表型的数目||大于等于0, 小于等于未知表型样本数|
 
-* 推荐筛选操纵
+|Field|Explanation|Value|
+|----|----|----|
+|Mode of inheritance||AD/AR/XL/Compound Heterozygous
+|Successfully genotype||Y/N|
+|Successfully cosegregate ||Y/N|
+|Number of cases |大于等于0, 小于等于case样本数|
+|Number of controls分离的数目||大于等于0, 小于等于control样本数|
+|||大于等于0, 小于等于未知表型样本数|
+
+* 推荐筛选操纵 Recommended manipulations
 
 	考虑单基因疾病的致病变异倾向于直接影响基因的表达，在一个家系内通常假设疾病完全外显，基因型和表型在家系中呈现共分离，即家系成员中的患者都携带致病基因型，正常人都不携带致病基因型。如下图所示家系为近亲家系，AR遗传模式，2个case，3个control，则优先选择对应遗传模式下共分离的记录：`AR:YY:3:2:0`或`AR:NY:3:2:0`，其中`AR:NY:3:2:0`中的N表示在该位点存在样本没有明确分型（可能是深度不够），但有分型的样本都共分离，为了避免假阴性建议留下作为候选
 
