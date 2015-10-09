@@ -130,7 +130,7 @@ Choose capture platforms that have covered the known causative genes well. For s
 > * 排查工作很重要，是否进行排查还需要考虑实际情况，如果已知基因数目很多，经费和人工投入很大，也可以选择不做排查
 
 > Note
-> *Whether to perform screening of known causative genes or not depends on the specific disease. if the number of known causative genes is large, the cost to screen them all may be high. In such circumstances, performing exome sequencing directly might be a better choice.
+> * Whether to perform screening of known causative genes or not depends on the specific disease. if the number of known causative genes is large, the cost to screen them all may be high. In such circumstances, performing exome sequencing directly might be a better choice.
 
 ### NGS测序样本选择 Choice of samples to be sequenced
 
@@ -310,36 +310,47 @@ Generally speaking, conserved regions on genome refer to regions that are suffer
 > Note
 > * There are two major categories of hazard prediction tools. One is based on the conservation of nucleotide sequence, and the other is based on the conservation of protein sequence. Tools like phastCons，GERP，and phyloP belong to the former category, and tools like SIFT and polyPhen belong to the latter category. New tools continue to emerge, but they are all criticized for high false positive and false negative. Results from such tools should only treated as reference, but not as a filter criteria.
 
-### 基因/变异解读
-基于以上医学遗传学考虑和测序数据的特点，通过一系列过滤，最终得到可能与所研究疾病相关的变异集，接下来需要对这部分变异集进行证据搜集，结合患者临床表征，按照一定规则对变异的致病性进行判定，评估其与所研究家系的疾病或临床表型之间的关系。推荐参考文献: [Guidelines for investigating causality of sequence variants in human disease](http://www.nature.com/nature/journal/v508/n7497/abs/nature13127.html)
+### 基因/变异解读 Interpretation
+基于以上医学遗传学考虑和测序数据的特点，通过一系列过滤，最终得到可能与所研究疾病相关的变异集，接下来需要对这部分变异集进行证据搜集，结合患者临床表征，按照一定规则对变异的致病性进行判定，评估其与所研究家系的疾病或临床表型之间的关系。推荐参考文献: [Guidelines for investigating causality of sequence variants in human disease]
+(http://www.nature.com/nature/journal/v508/n7497/abs/nature13127.html)
 
 > 说明
 > * 从基因水平和变异水平两个层面收集证据，考虑的因素和证据分类参考：
 > ![解读](http://i.imgur.com/QagXajL.jpg)
 > ![解读证据分类](http://i.imgur.com/KPvgLGt.jpg)
 
-## 验证
+## 验证 Validation
 筛选解读的结果将作为候选，通过进一步的验证进行确认。验证需要对变异所在的基因和变异本身，从遗传学、生物信息学等角度加以考察，并结合相关实验，最终得出变异与功能（致病性）是否相关的结论。任何致病性方面的结论得出时都需要谨慎考虑。
 
-### 遗传学验证
+Validation should consider both the involving gene and the mutation itself from various aspects in the combination of related experiments. Conclusion that certain mutation is the cause of a particular disease should be drawn with extra caution.
+
+### 遗传学验证 Genetic validation
 
 * 家系内验证
 * 其他家系或散发患者验证
 * 正常人验证
+* Validation within the studying predigree
+* Validation within other predigrees or sporadic patients
+* Validation within unaffected populations
 
 
-### 功能验证
+### 功能验证 Functional validation
 
-* 生物信息学层面
+* 生物信息学层面 Bioinformatics aspect
 
 	1. 蛋白三维结构预测
+	1. Three-dimensional protein structure prediction
 
-* 生物学实验层面
+
+* 生物学实验层面 Experimental aspect
 
 	1. 基因产物表达水平研究
 	2. 基因产物表达的空间研究
 	3. 基因互作或蛋白互作的研究
 	4. 动物模型
+	1. Gene expression profiling
+	2. Interaction between genes or with proteins
+	3. Animal models
 
 
 ## 附录
