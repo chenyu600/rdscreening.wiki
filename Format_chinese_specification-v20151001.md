@@ -1,8 +1,6 @@
+## 候选列表格式说明
 
-## 附录
-### 候选列表格式说明
-
-#### 位置及变异信息
+### 位置及变异信息
 
 * 实例
 
@@ -37,7 +35,7 @@
 > * 候选列表中的基因型沿用VCF格式的规范，使用`0/0`表示纯合的REF，`0/1`表示杂合变异，`1/1`表示纯合变异，其中的0,1,2等编码规则为：REF，ALT从左到右依次编码为0,1,2,...（1代表ALT中第一个allele，2代表ALT中第二个allele，……），看到对应的编码即能对应上实际的基因型；
 > * 候选文件中的行数不等于变异位点数，因为每一行记录一种allele， 即“CHR:POS:REF:ALLELE”是唯一的，对应ALT有多个时，将分成多行记录
 
-#### 群体频率数据库
+### 群体频率数据库
 
 * 实例
 
@@ -70,7 +68,7 @@
 
 ![群体频率数据库](http://i.imgur.com/5vBh7f5.gif)
 
-#### BGI内部芯片信息
+### BGI内部芯片信息
 * 实例
 
 |SureSelect_Human_All_Exon_V1|SureSelect_Human_All_Exon_V2|SureSelect_Human_All_Exon_50Mb|SureSelect_Human_All_Exon_V4|SureSelect_Human_All_Exon_V4+UTRs|SeqCapEZ_Exome_v2.0|SeqCapEZ_Exome_v3.0|
@@ -100,7 +98,7 @@
 > * BGI内部芯片信息仅供非盈利合作项目使用
 
 
-#### 有害性预测
+### 有害性预测
 * 实例
 
 |\# of tools (predicted harmful or conserved)|SIFT|PolyPhen2_HDIV|PolyPhen2_HVAR|LRT|MutationTaster|MutationAssessor|FATHMM|GERP_plus|PhyloP|SiPhy|Gerp|PhastCons|GWAWA|
@@ -134,7 +132,7 @@
 
 ![有害性预测](http://i.imgur.com/y2rLocY.gif)
 
-#### 基因水平相关注释
+### 基因水平相关注释
 * 实例
 
 |OMIM|GeneTag|GO_BP|GO_MF|GO_CC|KEGG_Pathway|Proteins_Expression_profiles_of_Normal_Tissue|
@@ -163,7 +161,7 @@
 
 ![基因水平相关注释](http://i.imgur.com/tBI2Jhx.gif)
 
-#### 转录本相关注释
+### 转录本相关注释
 由于可变剪切，一个基因通常会有多个转录本（平均10个），变异落在不同转录本上产生的功能影响会有所不同，因此注释时转录本的选择将影响分析的结果。为了尽量避免假阴性，同时兼顾转录本选择的可靠性，候选列表中给出了两种转录本的信息；第一种是功能最有害的转录本，第二种是权威转录本。
 
 * 实例
@@ -204,7 +202,7 @@
 	
 ![转录本相关注释](http://i.imgur.com/5TJItwT.gif)
 
-#### 质控相关信息
+### 质控相关信息
 |Filter|
 |:----:|
 |ACC,TR,PASS|
@@ -227,7 +225,7 @@
 
 ![质控相关注释](http://i.imgur.com/ywVfKDG.gif)
 
-#### 家系分离信息
+### 家系分离信息
 
 * 实例
 
@@ -253,7 +251,7 @@
 
 ![家系分离信息](http://i.imgur.com/a3ZQdqF.gif)
 
-#### 样本信息
+### 样本信息
 * 实例
 
 |Detail_INFO_Format|detail-case-1|detail-case-2|detail-control-3|detail-control-4|detail-control-5|case-1|case-2|control-3|control-4|control-5|
