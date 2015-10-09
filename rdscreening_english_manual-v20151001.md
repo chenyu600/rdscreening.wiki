@@ -10,7 +10,7 @@
 
 基于家系的单基因疾病研究策略如下图所示，包括五个主要阶段，前期准备，建库测序，信息分析，筛选解读和验证，每个阶段的工作都非常重要。接下来将分别介绍每个阶段的具体内容和注意事项。
 
-The strategy for Mendelian disorder study based on predigree is illustrated in figure below. There are five phases, including preparation, library construction and sequencing, bioinformatics analysis, screening and confirmation. Work for each phase is equally important. Detailed instructions for each phase is shown below.
+The strategy for Mendelian disorder study based on predigree is illustrated in figure below. There are five phases, including preparation, library construction and sequencing, bioinformatics analysis, screening and validation. Work for each phase is equally important. Detailed instructions for each phase is shown below.
 
 ![research_strategy](http://i.imgur.com/PXLshej.png)
 
@@ -31,9 +31,9 @@ Draw predigree for the studying family and decide the mode of inheritance.
 1. 通常每一代都有患者（可能由于一定的外显率或者未到发病年龄而使某一代没有患病个体）；
 2. 男女患者的比例接近；
 3. 通常男女患者严重程度接近；
-1. Dominant traits are usually seen in multuple successive generations (sometimes there may be no affected individuals in some generations due to penetrance or later onset age);
+1. Dominant traits are usually seen in multuple successive generations (sometimes there may be no affected individuals in some generations due to penetrance or late onset);
 2. Males and females are equally likely to be affected;
-3. Affected males and female suffer from similar severity.
+3. Affected males and females suffer from similar severity of the disease;
 
 * 常染色体隐性遗传的判断 Characteristics of autosomal recessive inheritance
 
@@ -42,13 +42,11 @@ Draw predigree for the studying family and decide the mode of inheritance.
 3. 男女患者比例接近；
 4. 男女患者症状严重程度相同；
 5. 非近亲结婚家系内患者数较少，甚至可能只有一个患者，而表现为散发。
-
 1. Affected individuals often have unaffected parents;
 2. Affected individuals are observed more frequently in offsprings of consanguineous union;
 3. Males and females are equally likely to be affected;
-4. Affected males and female suffer from similar severity.
+4. Affected males and females suffer from similar severity of the disease;
 5. 非近亲结婚家系内患者数较少，甚至可能只有一个患者，而表现为散发。
-
 
 * 伴X连锁显性遗传病判断 Characteristics of X-linked dominant inheritance
 
@@ -56,7 +54,6 @@ Draw predigree for the studying family and decide the mode of inheritance.
 2. 患病男性的女儿都患病，儿子通常不患病；
 3. 患病女性的儿子和女儿患病概率相同；
 4. 一般男性发病比女性早且严重，有些疾病对男性来讲可能是致命的或直接导致患病男性胎儿的流产（原因：患病女性拥有一个正常的等位基因）。
-
 1. There is no male-to-male transmission;
 2. Daughters of affected males usually show disease traits while sons do not;
 3. Sons and daughters of affected females are equally likely to be affected;
@@ -66,21 +63,20 @@ Draw predigree for the studying family and decide the mode of inheritance.
 
 1. 家系图上看不到疾病从患病男性传递给患病男性；
 2. 非近亲结婚的家系通常只有男性患病；
-
 1. There is no male-to-male transmission;
-2. Males are primarily affected in non-consanguineous union family.
+2. Males are primarily affected in non-consanguineous union family;
 
 
 * 伴Y连锁遗传病的判断 Characteristics of Y-linked inheritance
 
 1. 家系内只有男性患者；
-
 1. There are only affected males.
 
-> 说明： Note:
+> 说明： Note
 > * 伴X连锁显性遗传和常染色体显性遗传有时难以分辨；
 > * 使用外显子测序时，并不是所有的芯片都能很好的染色体上研究所关注的基因，选择芯片是需了解清楚；
 
+> Note
 > * Sometimes it is hard to tell whether it is X-linked dominant inheritance or autosomal dominant inheritance;
 > * 
 
@@ -91,19 +87,19 @@ Report clinical features of each affected individual faithfully. The purpose is 
 > 说明：
 > * 如果研究者不是相关专业的医生，与医疗机构的临床专科医生或遗传咨询医生合作将有助于即将进行的研究。合作可以使研究者在短时间内快速了解该遗传病，也可以使其有机会接触更多的该种遗传病的家系。
 
-> Note：
+> Note
 > * If researchers are not professional doctors for the studying disease, collaboration with professional medical organization will be a great help. Such cooperation will not only help researchers to understand the disease quickly, but also enable researchers to reach more predigrees of the same disease.
 
 ### 疾病调研 Disease reviews
 该部分要求全面的了解所关注的疾病，包括疾病的定义、流行病学数据（发病率）、疾病分类（亚型）、已知基因和变异、机制与功能、未解决的问题等，这些信息对研究策略的选择，致病变异的筛选和解读非常重要。
 
-Review the studying disease as much as possible. This includes but is not limited to, disease description,  population genetics(penetrance), molecular genetics, gene funtion, unsolved problems and ect. Such kinds of information are critical to the choice of strategy, screening and interpretation.
+Review the studying disease as much as possible. This includes but is not limited to, disease description,  population genetics(penetrance), molecular genetics, gene function, unsolved problems and ect. Such kinds of information are critical to the choice of strategy, screening and interpretation.
 
 > 说明：
 > * 该部分信息对致病变异的筛选和解读非常关键，所调研的信息建议不断积累完善。
 > * 推荐资源：OMIM，LOVD，HGMD，ClinVar, 专业数据库，文献等。
 
-> Notes:
+> Notes
 > * Accumulation of the disease information is highly recommended. 
 > * Databases like OMIM, LOVD, HGMD，ClinVar, professional databases and literatures are all good resources for review.
 
@@ -133,14 +129,14 @@ Choose capture platforms that have covered the known causative genes well. For s
 > 说明：
 > * 排查工作很重要，是否进行排查还需要考虑实际情况，如果已知基因数目很多，经费和人工投入很大，也可以选择不做排查
 
-> Note：
+> Note
 > *Whether to perform screening of known causative genes or not depends on the specific disease. if the number of known causative genes is large, the cost to screen them all may be high. In such circumstances, performing exome sequencing directly might be a better choice.
 
 ### NGS测序样本选择 Choice of samples to be sequenced
 
 本部分要求基于前期准备阶段了解到的信息，选择用于测序的样本。目标是既满足研究的需要，又经济合理。不同的家系，样本选择策略有所不同。
 
-Based on information collected from the preparation phase, choose appropriate samples to be sequenced. The purpose is to make a cost-effective choice that can satisfy both the research requirement and economic principle.
+Based on information collected from the preparation phase, choose appropriate samples to do the sequencing. The purpose is to make a cost-effective choice that can satisfy both the research requirement and economic principle.
 
 * 样本选择的通用原则（这些原则适用于各种遗传方式): General guideline for choosing samples:
 
@@ -152,7 +148,7 @@ Based on information collected from the preparation phase, choose appropriate sa
 
 1. Affected individuals are preferred;
 2. Relation between affected individuals that are chose to perform exome sequencing should be as distant as possible; 
-3. Affected individuals with severe and typical symptoms, such as the proband, are suggested to be sequenced;
+3. Affected individuals with severe and typical symptoms, such as the proband, are suggested to be sequenced first;
 4. Samples as controls chose to be sequenced should have blood relationship with the sequenced affected samples;
 5. Considering the individual differences in onset age, controls should be picked up from elder generations；
 
@@ -161,8 +157,8 @@ Based on information collected from the preparation phase, choose appropriate sa
 1. 通常情况建议家系内选2~4个case，1~2个control；
 2. 若考虑de novo突变，则建议选择先证者及其父母；
 3. 若有所分析家系有准确的连锁定位区，则可选择更少的样本，有时只需要1个case；
-1. We suggest to sequenced 2~4 affecetd samples and 1~2 controls if possible;
-2. If it is a de novo mutation, we suggest to sequenced the proband and his/her parents if possible;
+1. We suggest to sequenced 2~4 affected samples and 1~2 controls if possible;
+2. When a de novo mutation is being considered, we suggest to sequence the proband and his/her parents if possible;
 3. If there are positive results from linkage analysis, fewer samples are required to be sequenced, sometimes even 1 case is enough;
 
 * 常染色体隐性遗传家系样本选择原则：Guideline for choosing samples in AR predigree
@@ -170,8 +166,8 @@ Based on information collected from the preparation phase, choose appropriate sa
 1. 通常情况建议家系内选1~3个case，1~2个control；
 2. 若考虑是复合杂合致病，建议选择较多的样本，如2~3case，1~2control；
 3. 若是近亲家系考虑纯合致病，可通过纯合子定位快速锁定到较小的区域，通常可以选择更少的样本，如1~2个case，0~1个control；
-1. We suggest to sequenced 1~3 affecetd samples and 1~2 controls if possible;
-2. If it is considered as compound heterozygous mutation, we suggest to sequenced more samples, like 2~3 affected individuals and 1~2 controls
+1. We suggest to sequenced 1~3 affected samples and 1~2 controls if possible;
+2. When compound heterozygous mutation is being considered, we suggest to sequenced more samples, like 2~3 affected individuals and 1~2 controls;
 3. 若是近亲家系考虑纯合致病，可通过纯合子定位快速锁定到较小的区域，通常可以选择更少的样本，如1~2个case，0~1个control；
 
 * X连锁遗传家系样本选择原则： Guideline for choosing samples in X-linked predigree
@@ -179,7 +175,7 @@ Based on information collected from the preparation phase, choose appropriate sa
 1. 如果能够确定为X连锁显性遗传病，则可以只选1-3个case。
 2. 优先选择患病男性作为case。原因：男性患者为X染色体的半合子，测序时X染色体上的SNP都是纯合SNP。而纯合SNP的假阳性率相比杂合SNP要低。
 3. 如果做过连锁定位，则可以只选1-2个case。
-1. 1~3 affected samples are enough if the inheritance pattern is X-linked dominant;
+1. 1~3 affected samples are enough if it is X-linked dominant inheritance;
 2. Affected males are prferred;
 3. 1~2 affected samples will be enough if there are results of linkage analysis;
 
@@ -188,9 +184,9 @@ Based on information collected from the preparation phase, choose appropriate sa
 > * 以上样本选择策略均只考虑单个家系内进行研究，如果要不同家系混合分析，需考虑疾病的异质性问题，尽量将表型一致的家系样本放到一起分析；
 > * 散发样本如果考虑de novo突变，建议选择患者及其父母进行测序；
 
-> Notes:
-> *Guidelines above are proposed given that there are enough samples, adequate funding and available DNA samples. However, researchers should choose practical strategy based on the specific questions.
-> *All samples choosing strategies above are for single predigree. If there are several predigrees, heterogeneity of the particular disease should be taken into account. Samples with identical conditions should be analyzed together.
+> Notes
+> *Guidelines above are proposed given that there are enough samples, adequate fund and available DNA samples. However, researchers should choose practical strategy based on the specific questions.
+> *All samples choosing strategies above are for single predigree. If there are multiple predigrees, heterogeneity of the particular disease has to be taken into account. Samples with identical conditions should be analyzed together.
 > * 散发样本如果考虑de novo突变，建议选择患者及其父母进行测序；
 
 
@@ -209,33 +205,39 @@ Based on information collected from the preparation phase, choose appropriate sa
 
 |Mode of inheritance|Predigree / other information|Guideline for sample choosing|
 |----|----|----|
-|AD|General|2~4个case，1~2个control|
-|AD|De novo|case, case normal parents|
-|AD|linkage analysis|1~2case|
-|AR|General|1~3个case，1~2个control|
-|AR|Compound heterozygous|2~3case，1~2control|
-|AR|Consanguineous union|1~2个case，0~1个control|
-|XL|General|1~3case|
-|XL|linkage analysis|1~2case|
+|AD|General|2~4 case，1~2 control|
+|AD|De novo|case and his/her parents|
+|AD|linkage analysis|1~2 cases|
+|AR|General|1~3 cases，1~2 controls|
+|AR|Compound heterozygous|2~3 case，1~2 controls|
+|AR|Consanguineous union|1~2 case，0~1 controls|
+|XL|General|1~3 cases|
+|XL|linkage analysis|1~2 cases|
 
 
-## 建库测序
+## 建库测序 Library construction and sequencing
 
 建库测序指对选定的家系样本进行高通量测序的过程，通常涉及捕获平台和测序平台的选择，目的是通过测序获得供下游信息分析使用的碱基序列数据。
 
-### 测序平台
+This phase refers to the process of sequencing samples from the very beginning. It involved with choosing capture platforms and sequencing platforms. The purpose is to provide data for downstream analysis.
+
+### 测序平台 Sequencing platforms
 
 测序平台主要指二代测序平台，通常有Illumina，Complete Genomics，Ion proton三个平台作为选择，每一个测序平台都有多款测序仪，不同的测序平台具有不同的特点，研究人员可以根据具体的项目情况进行选择。
 
+Sequencing platforms here mainly refer to Illumina, Complete Genomics，and Ion proton. Each platform has several kind of sequencers with its own characteristics. Researchers are encouraged to choose the proper sequencer based on the specific questions.
 
-### 捕获平台
+### 捕获平台 Capture platforms
 
 捕获平台主要指全外显子捕获平台，通常有Agilent SureSelect_Human_All_Exon，BGI Exome， NimbleGen SeqCapEZ_Exome，三个平台作为选择。每个捕获平台都有多款捕获芯片，不同的捕获芯片具有不同的捕获区和性能，研究人员可以根据具体的项目情况进行选择。
 
+Capture platforms here mainly refer to Agilent SureSelect_Human_All_Exon，BGI Exome, and NimbleGen SeqCapEZ_Exome. Each capture platform has several kind of capture chips with different target regions. Researchers are encouraged to choose the proper capture chip based on the specific questions.
 
-## 信息分析
+## 信息分析 Bioinformatics analysis
 
 信息分析部分通常有自动化流程完成，包括比对处理，变异检测和注释，三个主要分析内容。信息分析的结果将作为筛选解读的对象，不同的流程具备不同的特点，其结果用于筛选和解读，存在效率上的差别。
+
+Bioinformatics analysis includes alignment, variant calling and annotation. It can be done automatically. Results from this phase are used for screening. Different pipelines have their own characteristics, and results from various pipelines might be a little bit different.
 
 > 说明：
 > BGI开发的单基因病分析流程适用于家系水平的单基因病致病基因发现研究，主要基于Illumina平台的人全外显子组测序或全基因组测序数据，通过序列比对，变异检测（包括SNP/InDel），注释筛选等分析过程，得到候选致病变异。具有以下特点：
@@ -244,39 +246,69 @@ Based on information collected from the preparation phase, choose appropriate sa
 > * 流程适用于各种孟德尔遗传模式的家系分析，包括染色体显性遗传（AD），常染色体隐性遗传（AR），X染色体连锁遗传（XL）；
 > * 自主开发的筛选标签，使筛选过程更加高效便捷，可快速确定候选致病变异；
 
+> Notes
+> Pipeline developed by BGI is designed for Mendelian disorder study based on predigree. It primarily performs alignment, variant calling (both SNPs and InDels), annotation and screening based on sequenced data of whole exome or whole genome from Illumina. Features of our pipeline are list below：
+> * Our pipeline has packaged the whole analysis procedure, offering simple one-button operation;
+> * Our pipeline integrates several mapping and variant calling tools, and provides users with high quality variants;
+> * Our pipeline can deal with AD, AR and X-linked diseases;
+> * With several in-house tags, screening procedure is efficient. This helps to locate the causative mutation；
 
-## 筛选解读
+## 筛选解读 Screening and interpretation
 
 筛选解读指基于医学遗传学基本理论和测序数据的特点，对变异信息进行一系列过滤，最终得到可能与所研究疾病相关的变异集，对这部分变异集进行证据搜集，结合患者临床表征，按照一定规则对变异的致病性进行判定，评估其与所研究家系的疾病或临床表型之间的关系的过程。筛选解读的结果将作为候选，通过进一步的验证进行确认。筛选解读时考虑的主要因素如下：
 
+Sreening and interpretation refer to several steps, including (1)a serial of filters on variants which leads to a much smaller set of variants that may be related to the studying disease; (2)collection of evidence that might connect the remained variants with the disease; (3)evaluation of the mutations with the clinical features of affected individuals; (4)further validation of the variants.
+Several aspects should be taken into account when performing filters are present below：
 
-### 群体罕见
+### 群体罕见 Low prevalence
 
 考虑单基因疾病发病率低，通常属于罕见病，其致病变异在正常群体中通常不携带或频率很低，所以在筛选单基因疾病候选变异时，可以过滤掉群体频率较高的变异。
+
+Considering the low prevalence of Mendelian disease, causative alleles are supposed to have pretty low frequency in the population. Therefore, filtering out high frequency allele in various databases is a common practice.
 
 > 说明
 > * 通常推荐使用的低频阈值为小于等于0.005，即变异后的等位基因在群体中的携带率小于等于千分之五。需要注意的是，不同的疾病的发病率高低不同，可以基于调研的结果进行调整。设置为0.005时，如果是显性遗传，则发病率约为5/1,000；如果是隐性遗传，则发病率约为0.005的平方，即2.5/100,000。
 
-### 功能影响
+> Note
+> * The most frequently used threshold is 0.005. It means that the corresponding allele is less than five per thousands within certain population. However, different diseases have their own prevalence. Researchers are encouraged to modify this threshold based on the review information. If it is a disease of dominant inheritance, then threshold of 0.005 means that the prevalence is about 5/1,000. If it is a disease of recessive inheritance, then threshold of 0.005 means that the prevalence is square of 0.005, which is 2.5/100,000.
+
+### 功能影响 Functional impact
 考虑单基因疾病患者临床表征通常很严重，常会致死、致畸、致残，倾向于认为致病变异严重影响基因的转录或翻译过程，所以在筛选单基因疾病候选变异时，可以优先关注功能影响严重的变异，如transcript_ablation，splice_acceptor_variant，splice_donor_variant，stop_gained，frameshift_variant，stop_lost，missense_variant等。
+
+Considering the severe symptoms of Mendelian disease, scientists are inclined to focus on mutations that have serious consequences on gene transcription and/or translation. Therefore, variants that cause severe functional impact, such as transcript_ablation，splice_acceptor_variant，splice_donor_variant，stop_gained，frameshift_variant，stop_lost，and missense_variant, can be first priority. 
 
 > 说明
 > * 通常将落在不同基因原件的变异注释成不同的功能影响，不同的工具注释出来的功能原件在命名上可能不一样，但主要的考虑和意义基本相同，具体使用时可以相互参考进行理解。如VEP工具会注释出三十多种不同的功能影响，从严重的transcript_ablation到无影响的intergenic_variant。
 
-### 家系分离
+> Note
+> * 通常将落在不同基因原件的变异注释成不同的功能影响，不同的工具注释出来的功能原件在命名上可能不一样，但主要的考虑和意义基本相同，具体使用时可以相互参考进行理解。如VEP工具会注释出三十多种不同的功能影响，从严重的transcript_ablation到无影响的intergenic_variant。
+
+Variants that located in different positions might bring various consequences. Tools like VEP can annotate ~30 kinds of consequences, ranging from the severe kinds like transcript_ablation to less serious kinds like intergenic_variant. Different tools may have different names for the same consequence. Researchers should understand the basic meaning of the consequence.
+
+### 家系分离 Cosegregation
 
 考虑单基因疾病的致病变异倾向于直接影响基因的表达，在一个家系内通常假设疾病完全外显，基因型和表型在家系中呈现共分离，即家系成员中的患者都携带致病基因型，正常人都不携带致病基因型。
+
+Though there may be incomplete penetrance, we usually suppose that causative mutations cosegregate with affected individuals within a predigree. That is all affected family members are the disease genotype while the other members are not.
 
 > 说明
 > * 通常疾病是复杂的，即使是单基因疾病的发生也受到很多因素的影响，呈现出不同的特点，如不完全显性遗传，共显性遗传，遗传异质性，延迟显性，基因的多效性，外显率，表现度，遗传早现，同一基因可产生显性和隐性突变，遗传印记，从性遗传，限性遗传，X染色体失活，生殖腺嵌合，拟表型等。在研究具体的家系时，需要具体问题具体考虑。
 
-### 先验预测
+> Note
+> * Researchers should keep in mind that diseases are complicated. Even Mendelian diseases which are supposed to be caused by single mutated gene, can be influenced by various kind of factors and present different characteristics, such as incomplete dominance, codominant inheritance, genetic heterogeneity, pleiotropy, incomplete penetrance, various expressivity, anticipation, imprinting, sex-influenced inheritance, sex-limited inheritance, X-Chromosome Inactivation, gonadal mosaicism, phenocopy and ect. Particular consideration should be taken when dealing with specific situations.
+
+
+### 先验预测 
 
 考虑到致病变异由于导致某类疾病，通常使生物体的生存状态受到影响，在自然选择的过程中，理论上该致病变异会受到负选择导致对应的基因型频率降低。通过比较基因组的方法找到基因组上保守的区域，理论上认为这些区域功能上十分保守，受到很强的选择作用，一旦发生变异很可能致病。当前有许多生物信息学工具可以对变异进行有害性的预测，不同的工具有不同的特点，使用时需要根据实际情况参考使用。
+
+Generally speaking, conserved regions on genome refer to regions that are suffering from strong negative selection. Mutations located in such regions are much more likely to cause diseases. There are various tools that predict the hazard caused by certain mutations based on conservation. Different tools have their own features. Researchers should use them based on the actual situations.
 
 > 说明
 > * 基于保守性的有害性预测方法，主要包括两种，一种是基于核酸序列的方法，工具有phastCons，GERP，phyloP等；一种是基于蛋白序列的方法，工具有SIFT，polyPhen等。新的工具不断出现，但需要注意的是，这类工具具有较高的假阳性和假阴性，使用时可以将结果作为标注进行参考，不建议直接用于过滤。
 
+> Note
+> * There are two major categories of hazard prediction tools. One is based on the conservation of nucleotide sequence, and the other is based on the conservation of protein sequence. Tools like phastCons，GERP，and phyloP belong to the former category, and tools like SIFT and polyPhen belong to the latter category. New tools continue to emerge, but they are all criticized for high false positive and false negative. Results from such tools should only treated as reference, but not as a filter criteria.
 
 ### 基因/变异解读
 基于以上医学遗传学考虑和测序数据的特点，通过一系列过滤，最终得到可能与所研究疾病相关的变异集，接下来需要对这部分变异集进行证据搜集，结合患者临床表征，按照一定规则对变异的致病性进行判定，评估其与所研究家系的疾病或临床表型之间的关系。推荐参考文献: [Guidelines for investigating causality of sequence variants in human disease](http://www.nature.com/nature/journal/v508/n7497/abs/nature13127.html)
