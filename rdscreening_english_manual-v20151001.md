@@ -694,7 +694,7 @@ Though there might be incomplete penetrance, we usually suppose that genotypes c
 |DNM|基于随机森林算法对在trio家系中分型符合de novo的SNV进行分类判断，可有效区分假阳性的De novo SNV，暂时只能处理常染色体和X染色体上的SNV，不针对InDel|DNM-TP, DNM-FP|
 |SL_GT|GATK样本水平分型结果||
 |ROH|纯合区段分析结果，如果考虑近亲婚配，纯合致病变异通常落在ROH-gt5M的区域，即大于5M的纯合区段内|ROH-unknown, ROH-lt5M, ROH-gt5M|
-|FL_GT|GATK样本水平分型结果|||
+|FL_GT|GATK样本水平分型结果||
 |AD|等位基因深度，各等位基因深度以逗号分隔，顺序与ref,alt的顺序对应||
 |GQ|基因型质量值，来自家系水平分型|0~99|
 
@@ -702,21 +702,17 @@ Though there might be incomplete penetrance, we usually suppose that genotypes c
 |----|----|----|
 |Detail_INFO_Format|This column specifies the tag types and order (colon-separated). This is followed by one column per sample, with the colon-separated tag in this field corresponding to the types specicfied in this column. Seven keywords are prsented|BGI_GD:DNM:SL_GT:ROH:FL_GT:AD:GQ|
 |BGI_GD|Tag that given to each sample based on the genotypes of his/her parents at the corresponding position. It describes from who each allele comes from|g(B-N), d(M-P)\|d(P-M), g(B-N), d(M-P), d(P-M), d(N-B)fp, d(M-P)\|d(N-B)fp, g(B-N)\|d(P-M), g(B-N)\|d(P-M), g(B-N)\|d(M-P), d(P-M)\|d(N-B)fp, g(B-N)\|d(M-P), gd-unknown, g(B-N), g(B-N)|
-|DNM|基于随机森林算法对在trio家系中分型符合de novo的SNV进行分类判断，可有效区分假阳性的De novo SNV，暂时只能处理常染色体和X染色体上的SNV，不针对InDel|DNM-TP, DNM-FP|
-|SL_GT|GATK样本水平分型结果||
-|ROH|纯合区段分析结果，如果考虑近亲婚配，纯合致病变异通常落在ROH-gt5M的区域，即大于5M的纯合区段内|ROH-unknown, ROH-lt5M, ROH-gt5M|
-|FL_GT|GATK样本水平分型结果|||
-|AD|等位基因深度，各等位基因深度以逗号分隔，顺序与ref,alt的顺序对应||
-|GQ|基因型质量值，来自家系水平分型|0~99|
+|DNM|Random forest classifier to distinguish true de novo SNVs|DNM-TP, DNM-FP|
+|SL_GT|Genotype result from GATK on sample level||
+|ROH|Runs of homozygosity|ROH-unknown, ROH-lt5M, ROH-gt5M|
+|FL_GT|Genotype result from GATK on family level|||
+|AD|Allelic read depths for the ref and alt alleles||
+|GQ|Genotype quality score derived from GATK on family level|0~99|
 
-This tag is given to each sample based on the genotype of his/her genotypes at the corresponding position. It can be used to describe from who each allele comes from.
-a, indicates whether the allele is germline or a de novo. Values for it could be [g, d], which represents germline and de novo, respectly.
-(b-c), '-' inside brackets seperate two characters that describe the source of the allele. Values for 'b' and 'c' could be [M, P, B, N], which represents matermal, paternal, both, none;
-gd_unknown, meaning that the pipeline can not tell the source of each allele for that sample. This happens when parents genotypes are unknown.
-
-* 推荐筛选操纵
+* 推荐筛选操纵 Recommended manipulations
 
 	ROH：对于进行婚配的家系，可以进行纯合子定位分析，候选列表中样本详细信息部分的`ROH`标签可以筛选出纯合子区段。如下图所示，先筛选出对应遗传模式下共分离的记录，再更加纯合区段信息筛选出大于等于5M的纯合区段（越大的区域越可能是近亲婚配来自同一祖先的区段）
+	ROH：When the studying predigree is consanguineous union, homozygosity mapping analysis will be of great help. ROH tag in each sample detailed information column indicates such information. As showed below, for AR inheritance disease of consanguineous family, first filter out records that do not follow the AR inheritance pattern, then keep those with ROH-gt5M. Greater ROH regions are more likely the identical haplotypes which the parents themselves derived from the common ancestor.
 
 
 ![样本信息-ROH](http://i.imgur.com/ZxTMUBx.gif)
