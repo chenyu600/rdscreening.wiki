@@ -756,6 +756,7 @@ Though there might be incomplete penetrance, we usually suppose that genotypes c
 	d(M-P), means that allele from paternal side is a de novo mutation. 
 
 > * Function：
+
 	1.Filter out records with d(b-c) when germline genotypes are primarily interest;
-	2.Filter out records with g(b-c) when de novo mutations are primarily interest. If the variants are de novo SNVs, then tag DNM should be used to tell which are more reliable. 当关注de novo InDel时，可结合varType筛选InDel变异，再对剩下的基因进行解读  
+        2.Filter out records with g(b-c) when de novo mutations are primarily interest. If the variants are de novo SNVs, then tag DNM should be used to tell which are more reliable. 当关注de novo InDel时，可结合varType筛选InDel变异，再对剩下的基因进行解读  
 ----------
