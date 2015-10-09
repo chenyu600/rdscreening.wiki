@@ -356,19 +356,19 @@ Validation should consider both the involving gene and the mutation itself from 
 	3. Animal models
 
 
-## 附录
-### 候选列表格式说明
+## 附录 Appendix
+### 候选列表格式说明 Explanations for candidates list
 
-#### 位置及变异信息
+#### 位置及变异信息 Position and variant information
 
-* 实例
+* 实例 Example
 
 |CHR|POS|ID|REF|ALT|VarType|Allele|
 |----- | ----| ----|----- | ----| ----|----|
 |1|987189|rs540580770|C|T|snv|T|
 
 
-* 列说明
+* 列说明 Explanations
 
 |列|说明|
 |:----:|----|
@@ -380,12 +380,26 @@ Validation should consider both the involving gene and the mutation itself from 
 |VarType|变异类型，分为SNV和InDel，此处的VarType与下一个域 `Allele` 对应|
 |Allele|等位基因，后续的等位基因频率，功能影响等注释都是描述该等位基因|
 
-* 推荐筛选操纵
+|列|说明|
+|:----:|----|
+|CHR|Chromosome|
+|POS|Position|
+|ID|Identifiers in dbSNP or COSMIC database, `.` represents that there is no record for this position|
+|REF|Nucleotides on reference genome on corresponding position|
+|ALT|Comma separated list of alternate non-reference alleles called on at least one of the samples|
+|VarType|Variant type|
+|Allele|One of the bases list in the ALT column|
+
+* 推荐筛选操纵 Recommended manipulations
 
 	1. 利用Excel自带筛选功能，筛选特定的`变异类型`的记录
 	2. 利用Excel自带筛选功能，筛选特定的`染色体`的记录
 	3. 利用Excel自带筛选功能，筛选特定的`坐标`的记录
 	4. 利用Excel自带筛选功能，筛选特定的`ID`的记录
+	1. Use the built-in filter of Excel to narrow down your data with specific `VarType` records 
+	2. Use the built-in filter of Excel to narrow down your data with specific `CHR` records 
+	3. Use the built-in filter of Excel to narrow down your data with specific `POS` records 
+	4. Use the built-in filter of Excel to narrow down your data with specific `ID` records 
 
 ![位置和变异信息](http://i.imgur.com/K79ez7y.gif)
 
@@ -393,17 +407,21 @@ Validation should consider both the involving gene and the mutation itself from 
 > * 标注ID的时候只考虑了位置，如果数据库中在该坐标有变异，则标注数据库中记录的ID，变异类型不一定相同；对于InDel只要InDel区域与数据库中的变异记录位置有overlap，则标注出；
 > * 候选列表中的基因型沿用VCF格式的规范，使用`0/0`表示纯合的REF，`0/1`表示杂合变异，`1/1`表示纯合变异，其中的0,1,2等编码规则为：REF，ALT从左到右依次编码为0,1,2,...（1代表ALT中第一个allele，2代表ALT中第二个allele，……），看到对应的编码即能对应上实际的基因型；
 > * 候选文件中的行数不等于变异位点数，因为每一行记录一种allele， 即“CHR:POS:REF:ALLELE”是唯一的，对应ALT有多个时，将分成多行记录
+> Note
+> * Our pipeline only consider the position of the variant but not the allele type when trying to present the identifiers. If it is a InDel, then identifier will be presented as long as it is located within the InDel regions;
+> * Genotype in the candidate list follows the VCF format. The allele values are 0 for the reference allele (what is in the `REF`), 1 for the allele listed in ALT, 2 for the second allele list in `ALT` and so on. If a call cannot be made for a sample at a given locus, '.' is specified for each missing allele;
+> * There will be several records for a certain position if more than one alternate is found (Comma separated list of alternate non-reference alleles in the `ALT`);
 
-#### 群体频率数据库
+#### 群体频率数据库 Allele frequency in various databases
 
-* 实例
+* 实例 Example
 
 |\# of databases (AF>0.005)|KG|ESP|PVFD|IN-HOUSE-1|IN-HOUSE-2|IN-HOUSE-3|CG|HapMap|Wellderly|ExAC|
 |----|----- | ----| ----|----- | ----| ----|----|----- | ----| ----|
 |0|0.0006|0.0002|0.0005|0.0005|-1|-1|-1|-1|-1|0.00074549|
 
 
-* 列说明
+* 列说明 Explanation
 
 |信息列|说明|
 |:----:|----|
