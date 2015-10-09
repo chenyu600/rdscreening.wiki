@@ -95,11 +95,10 @@ Report clinical features of each affected individual faithfully. The purpose is 
 
 Review the studying disease as much as possible. This includes but is not limited to, disease description,  population genetics(penetrance), molecular genetics, gene function, unsolved problems and ect. Such kinds of information are critical to the choice of strategy, screening and interpretation.
 
-> 说明：
+> 说明：Note:
 > * 该部分信息对致病变异的筛选和解读非常关键，所调研的信息建议不断积累完善。
 > * 推荐资源：OMIM，LOVD，HGMD，ClinVar, 专业数据库，文献等。
 
-> Notes
 > * Accumulation of the disease information is highly recommended. 
 > * Databases like OMIM, LOVD, HGMD，ClinVar, professional databases and literatures are all good resources for review.
 
