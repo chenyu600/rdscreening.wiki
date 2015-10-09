@@ -65,7 +65,7 @@ Report clinical features of each affected individual faithfully. The purpose is 
 
 Review the studying disease as much as possible. This includes but is not limited to, disease description,  population genetics(penetrance), molecular genetics, gene function, unsolved problems and ect. Such kinds of information are critical to the choice of strategy, screening and interpretation.
 
-> Note:
+> Note
 > * Accumulation of the disease information is highly recommended. 
 > * Databases like OMIM, LOVD, HGMD，ClinVar, professional databases and literatures are all good resources for review.
 
@@ -81,7 +81,7 @@ This method is suitable for disease whose number of known causative genes is sma
 
 This method is suitable for disease who has several known causative genes and/or regions. It usually requires large predigrees.
 
-* 直接测1个样本外显子序列 Exome sequencing directly
+* Exome sequencing directly
 
 Choose capture platforms that have covered the known causative genes well. For some regions of known causative genes that have not been covered, PCR and Sanger sequencing should be performed.
 
@@ -92,7 +92,7 @@ Choose capture platforms that have covered the known causative genes well. For s
 
 Based on information collected from the preparation phase, choose appropriate samples to do the sequencing. The purpose is to make a cost-effective choice that can satisfy both the research requirement and economic principle.
 
-* General guideline for choosing samples:
+* General guideline for choosing samples
 
 1. Affected individuals are preferred;
 2. Relation between affected individuals that are chose to perform exome sequencing should be as distant as possible; 
@@ -119,8 +119,8 @@ Based on information collected from the preparation phase, choose appropriate sa
 3. 1~2 affected samples will be enough if there are results of linkage analysis;
 
 > Note
-> *Guidelines above are proposed given that there are enough samples, adequate fund and available DNA samples. However, researchers should choose practical strategy based on the specific questions.
-> *All samples choosing strategies above are for single predigree. If there are multiple predigrees, heterogeneity of the particular disease has to be taken into account. Samples with identical conditions should be analyzed together.
+> * Guidelines above are proposed given that there are enough samples, adequate fund and available DNA samples. However, researchers should choose practical strategy based on the specific questions.
+> * All samples choosing strategies above are for single predigree. If there are multiple predigrees, heterogeneity of the particular disease has to be taken into account. Samples with identical conditions should be analyzed together.
 > * 散发样本如果考虑de novo突变，建议选择患者及其父母进行测序；
 
 
