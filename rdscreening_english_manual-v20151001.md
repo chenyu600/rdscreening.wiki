@@ -312,6 +312,9 @@ Generally speaking, conserved regions on genome refer to regions that are suffer
 
 ### 基因/变异解读 Interpretation
 基于以上医学遗传学考虑和测序数据的特点，通过一系列过滤，最终得到可能与所研究疾病相关的变异集，接下来需要对这部分变异集进行证据搜集，结合患者临床表征，按照一定规则对变异的致病性进行判定，评估其与所研究家系的疾病或临床表型之间的关系。推荐参考文献: [Guidelines for investigating causality of sequence variants in human disease]
+
+After performing previous filters, researchers now have a much smaller subset of variants that might be related to the studying disease. Next step is to collect evidence that connect the remained variants to the corresponding diseas and evaluate the connection between each variant with clinical features of affected individuals. See [Guidelines for investigating causality of sequence variants in human disease]
+
 (http://www.nature.com/nature/journal/v508/n7497/abs/nature13127.html)
 
 > 说明
