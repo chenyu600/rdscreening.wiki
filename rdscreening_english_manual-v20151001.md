@@ -665,28 +665,29 @@ Due to alternative splicing, there may be several transcripts for a single gene.
 |Field|Explanation|Value|
 |----|----|----|
 |Mode of inheritance||AD/AR/XL/Compound Heterozygous
-|Successfully genotype||Y/N|
-|Successfully cosegregate ||Y/N|
-|Number of cases |大于等于0, 小于等于case样本数|
-|Number of controls分离的数目||大于等于0, 小于等于control样本数|
-|||大于等于0, 小于等于未知表型样本数|
+|Genotype||Y/N|
+|Cosegregate||Y/N|
+|Number of cases that fit cosegregation||[0, #cases]|
+|Number of controls that fit cosegregation||[0, #controls]|
+|Number of individuals with unknown phenotype that fit cosegregation||[0, #individuals with unknown phenotype]|
 
 * 推荐筛选操纵 Recommended manipulations
 
 	考虑单基因疾病的致病变异倾向于直接影响基因的表达，在一个家系内通常假设疾病完全外显，基因型和表型在家系中呈现共分离，即家系成员中的患者都携带致病基因型，正常人都不携带致病基因型。如下图所示家系为近亲家系，AR遗传模式，2个case，3个control，则优先选择对应遗传模式下共分离的记录：`AR:YY:3:2:0`或`AR:NY:3:2:0`，其中`AR:NY:3:2:0`中的N表示在该位点存在样本没有明确分型（可能是深度不够），但有分型的样本都共分离，为了避免假阴性建议留下作为候选
 
+Though there might be incomplete penetrance, we usually suppose that genotypes cosegregate with phenotype within a predigree. That is affected family members are all disease caused genotype while unaffected family members are not. Figure below show how to filter based on cosegregation when the studying disease is AR inheritance. There are 2 affected samples (cases) and 3 unaffected samples (controls). It is recommended to keep records that are following the AR inheritance, that is AR:YY:3:2:0.
 ![家系分离信息](http://i.imgur.com/a3ZQdqF.gif)
 
-#### 样本信息
-* 实例
+#### 样本信息 Detailed sample information
+* 实例 Example
 
 |Detail_INFO_Format|detail-case-1|detail-case-2|detail-control-3|detail-control-4|detail-control-5|case-1|case-2|control-3|control-4|control-5|
 |----|----|----|----|----|----|----|----|----|----|----|
 |BGI_GD:DNM:SL_GT:ROH:FL_GT:AD:GQ|'d(M-P)\|d(P-M):DNM-FP:0/1:ROH-lt5M:0/1:2,6:45'|'d(M-P)\|d(P-M):DNM-FP:0/1:ROH-lt5M:0/1:7,3:86'|'gd-unknown:DNM-unknown:0/0:ROH-lt5M:0/0:11,0:21'|'gd-unknown:DNM-unknown:0/0:ROH-lt5M:0/0:6,0:.'|'g(B-N):DNM-unknown:0/0:ROH-Unkown:0/0:7,0:21'|'0/1'|'0/1'|'0/0'|'0/0'|'0/0'|
 
-* 域说明
+* 域说明 Explanation
 
-|信息域|说明|取值范围|
+|Field|Explanation|Value|
 |----|----|----|
 |Detail_INFO_Format|This column specifies the tag types and order (colon-separated). This is followed by one column per sample, with the colon-separated tag in this field corresponding to the types specicfied in this column. Seven keywords are prsented|BGI_GD:DNM:SL_GT:ROH:FL_GT:AD:GQ|
 |BGI_GD|基于子代及其双亲在该位点的基因型判断等位基因的来源，是通过遗传获得，还是通过de novo突变获得|g(B-N), d(M-P)\|d(P-M), g(B-N), d(M-P), d(P-M), d(N-B)fp, d(M-P)\|d(N-B)fp, g(B-N)\|d(P-M), g(B-N)\|d(P-M), g(B-N)\|d(M-P), d(P-M)\|d(N-B)fp, g(B-N)\|d(M-P), gd-unknown, g(B-N), g(B-N)|
@@ -696,6 +697,22 @@ Due to alternative splicing, there may be several transcripts for a single gene.
 |FL_GT|GATK样本水平分型结果|||
 |AD|等位基因深度，各等位基因深度以逗号分隔，顺序与ref,alt的顺序对应||
 |GQ|基因型质量值，来自家系水平分型|0~99|
+
+|Field|Explanation|Value|
+|----|----|----|
+|Detail_INFO_Format|This column specifies the tag types and order (colon-separated). This is followed by one column per sample, with the colon-separated tag in this field corresponding to the types specicfied in this column. Seven keywords are prsented|BGI_GD:DNM:SL_GT:ROH:FL_GT:AD:GQ|
+|BGI_GD|Tag that given to each sample based on the genotypes of his/her parents at the corresponding position. It describes from who each allele comes from|g(B-N), d(M-P)\|d(P-M), g(B-N), d(M-P), d(P-M), d(N-B)fp, d(M-P)\|d(N-B)fp, g(B-N)\|d(P-M), g(B-N)\|d(P-M), g(B-N)\|d(M-P), d(P-M)\|d(N-B)fp, g(B-N)\|d(M-P), gd-unknown, g(B-N), g(B-N)|
+|DNM|基于随机森林算法对在trio家系中分型符合de novo的SNV进行分类判断，可有效区分假阳性的De novo SNV，暂时只能处理常染色体和X染色体上的SNV，不针对InDel|DNM-TP, DNM-FP|
+|SL_GT|GATK样本水平分型结果||
+|ROH|纯合区段分析结果，如果考虑近亲婚配，纯合致病变异通常落在ROH-gt5M的区域，即大于5M的纯合区段内|ROH-unknown, ROH-lt5M, ROH-gt5M|
+|FL_GT|GATK样本水平分型结果|||
+|AD|等位基因深度，各等位基因深度以逗号分隔，顺序与ref,alt的顺序对应||
+|GQ|基因型质量值，来自家系水平分型|0~99|
+
+This tag is given to each sample based on the genotype of his/her genotypes at the corresponding position. It can be used to describe from who each allele comes from.
+a, indicates whether the allele is germline or a de novo. Values for it could be [g, d], which represents germline and de novo, respectly.
+(b-c), '-' inside brackets seperate two characters that describe the source of the allele. Values for 'b' and 'c' could be [M, P, B, N], which represents matermal, paternal, both, none;
+gd_unknown, meaning that the pipeline can not tell the source of each allele for that sample. This happens when parents genotypes are unknown.
 
 * 推荐筛选操纵
 
