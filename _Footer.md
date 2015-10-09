@@ -1,1 +1,1 @@
-![华大基因研究院](http://i.imgur.com/v2s7DB0.png)
+contact shenyulan@genomics.cn
