@@ -318,6 +318,7 @@ After performing previous filters, researchers now have a much smaller subset of
 
 > 说明
 > * 从基因水平和变异水平两个层面收集证据，考虑的因素和证据分类参考：
+> * Evidence related to both the involving gene and variant should be collected:
 > ![解读](http://i.imgur.com/QagXajL.jpg)
 > ![解读证据分类](http://i.imgur.com/KPvgLGt.jpg)
 
