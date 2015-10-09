@@ -538,17 +538,17 @@ Validation should consider both the involving gene and the mutation itself from 
 	2. Advanced filter: Use different thresholds for various tools. Since hazard prediction tools have high false positive and high false negative, we suggest to use the information as a reference, but not as a criterion of filter.
 ![有害性预测](http://i.imgur.com/y2rLocY.gif)
 
-#### 基因水平相关注释 
-* 实例
+#### 基因水平相关注释 Annotations for genes
+* 实例 Example
 
 |OMIM|GeneTag|GO_BP|GO_MF|GO_CC|KEGG_Pathway|Proteins_Expression_profiles_of_Normal_Tissue|
 |----|----- | ----| ----|----- | ----| ----|
 |Neutrophilia, hereditary, 162830 (3)|novel|GO:0006952,defense response\|GO:0007155,cell adhesion\|GO:0007165,signal transduction	|GO:0004872,receptor activity\|GO:0004896,cytokine receptor activity|GO:0005576,extracellular region\|GO:0005886,plasma membrane\|GO:0005887,integral to plasma membrane	|hsa04060,Cytokine-cytokine receptor interaction\|hsa04630,Jak-STAT signaling pathway\|hsa04640,Hematopoietic cell lineage\|hsa05200,Pathways in cancer|"ENSG00000119535" "skin 2" "epidermal cells" "Not detected" "APE" "Supportive"|
 
 
-* 列说明
+* 列说明 Explanations
 
-|信息列|说明|
+|Column|Explanation|
 |----|----|
 |OMIM|Information from OMIM for the mutated gene|
 |Genetag|Whether the mutated gene has ever been reported for the studied disease before. If the mutation is in a causative gene for the studying disease, it will present "known" for that variant in this column; otherwise, "novel" will be presented. This utility depends on the information (HGNC symbol of known causative genes) provided to the pipeline|
@@ -558,28 +558,33 @@ Validation should consider both the involving gene and the mutation itself from 
 |KEGG||
 |[The Human Protein Atlas](http://www.proteinatlas.org/about/download)||
 
-* 推荐筛选操纵
+* 推荐筛选操纵 Recommended manipulations
 
 	1. 如果关注该疾病的已知致病基因，通过筛选`Genetag`，选择`Known`获得，注意该疾病已知致病基因是通过前期调研阶段获得
 	2. 如果关注OMIM上有信息的基因，通过筛选`OMIM`列有信息的记录
 	3. 如果关注特定组织上蛋白表达的基因，通过筛选`The Human Protein Atlas`列有信息的记录
 	4. 如果关注基因在GO或KEGG的信息，通过查看GO、KEGG对应列的信息
-
+	1. Use the built-in filter of Excel to view variants in known causative genes by tag 'Known' in `Genetag`. HGNC symbol of known causative genes should be provided to the pipeline before start bioinformatics analysis.
+	2. If you are interested in genes with information in OMIM, perform filter on `OMIM`.
+	3. If you are interested in genes expressed in certain tissue, perform filter on `The Human Protein Atlas`.
+	4. If you are interested in genes with GO or KEGG annotation, perform filter on the corresponding columns.
 ![基因水平相关注释](http://i.imgur.com/tBI2Jhx.gif)
 
-#### 转录本相关注释
+#### 转录本相关注释 Annotations for transcripts
 由于可变剪切，一个基因通常会有多个转录本（平均10个），变异落在不同转录本上产生的功能影响会有所不同，因此注释时转录本的选择将影响分析的结果。为了尽量避免假阴性，同时兼顾转录本选择的可靠性，候选列表中给出了两种转录本的信息；第一种是功能最有害的转录本，第二种是权威转录本。
 
-* 实例
+Due to alternative splicing, there may be several transcripts for a single gene. The same variant within different transcripts might have different consequence. For each variant our pipeline offers annotations for two transcripts that contains the corresponding variant. One is the transcript whose function was most affected by the mutation and the other is the canonical transcript of the gene defined by Ensembl.
+
+* 实例 Example
 
 |CLIN_SIG|IMPACT|Consequence|HGNC(SYMBOL)|Feature|BIOTYPE|HGVSc|HGVSp|EXON|INTRON|DOMAINS|SWISSPROT|TREMBL|UNIPARC|SIFT|PolyPhen|
 |----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|
 |.|MED:11|missense_variant|EPHA2|ENST00000358432|protein_coding|ENST00000358432.5:c.71C>T|ENSP00000351209.5:p.Ala24Val|'1/17'|'.'|Low_complexity_(Seg):Seg&Cleavage_site_(Signalp):Sigp&PIRSF_domain:PIRSF000666|EPHA2_HUMAN|Q96HF4_HUMAN&Q8IZL0_HUMAN|UPI00000731AB|tolerated(0.56)|possibly_damaging(0.75)|
 
 
-* 列说明
+* 列说明 Explanations
 
-|注释|说明|
+|Annotation|Explanation|
 |----|----|
 |CLIN_SIG|clinical significance of variant from dbSNP; It should be one of the following value [unknown, untested, non-pathogenic, probable-non-pathogenic, probable, pathogenic, pathogenic, drug-response, histocompatibility, other];|
 |IMPACT|impact of variant, ranging from 1 to 25, with "1" meaning the most serious impact to the function|
@@ -598,40 +603,51 @@ Validation should consider both the involving gene and the mutation itself from 
 |SIFT|prediction and/or score from hazard prediction tools of SIFT|
 |PolyPhen|prediction and/or score from hazard prediction tools of PolyPhen|
 
-* 推荐筛选操纵
+* 推荐筛选操纵 Recommended manipulations
 
 	1. 基于最有害转录本进行筛选
 	2. IMPACT根据功能影响的有害性程度从1到34进行了编码，非常直观的，推荐根据IMPACT列进行筛选，优先考虑功能影响较严重的变异
 	3. 注释给出转录本对应的SIFT、PolyPhen的预测，建议参考但不建议过滤
 	4. 权威转录本也可作以上筛选，为了避免假阴性，不建议做过滤，得到较少候选后可比较各转录本信息进行详细解答
 	5. 其他信息如HGVS、Exon、Intron、DOMAINS等更详细的描述了变异或提供了在蛋白层面进一步解读的ID，可供参考
-	
+	1. Filter based on transcript whose function was affected.
+	2. Filter based on values in `IMPACT`; Values ranges from 1 to 34, with "1" meaning the most serious impact to the function.
+	3. Use prediction from SIFT and PolyPhen as a guideline.
+	4. Filter based on canonical transcript.
+	5. Use information such as HGVS, Exon, Intron, and DOMAINS as guideline.	
 ![转录本相关注释](http://i.imgur.com/5TJItwT.gif)
 
-#### 质控相关信息
+#### 质控相关信息 Quality control
 |Filter|
 |:----:|
 |ACC,TR,PASS|
 |ACC,TR,VQSRTrancheSNP99.00to99.90|
 
 
-* 域说明
+* 域说明 Explanations
 
-|信息域|说明|取值范围|
+|Field|Explanation|Values|
 |----|----|----|
-|是否在目标区|whether the varaint is inside ("TR") or outside ("FLANK") the target region of the capture chip used for this project|TR, FLANK|
-|是否一致|We apply two variants calling strategies in our pipeline. The first is the common practice of using GATK HaplotypeCaller, and the second one is to call variants on cohorts of samples using the HaplotypeCaller in GVCF mode. There are discrepancies between the results from these two calling strategies. Since being unable to tell which is correct by now, we use the first filed in this column to indicate whether the two results are concordant. "ACC" means results from the two calling strategies are concordant, while "DIFF" means the opposite|ACC, DIFF|
-|是否通过GATK过滤条件|whether the corresponding variant has passed the GATK Variant Quality Score Recalibration(VQSR). Only the tag "PASS" means the variant is reliable according to the recalibration processure. However, there are false positive and false negative.|PASS, LowQual, VQSRTrancheSNP99.00to99.90, VQSRTrancheINDEL99.00to99.90, VQSRTrancheSNP99.90to100.00, VQSRTrancheINDEL99.90to100.00|
+|Target region or not|whether the varaint is inside ("TR") or outside ("FLANK") the target region of the capture chip used for this project|TR, FLANK|
+|Concordance|We apply two variants calling strategies in our pipeline. The first is the common practice of using GATK HaplotypeCaller, and the second one is to call variants on cohorts of samples using the HaplotypeCaller in GVCF mode. There are discrepancies between the results from these two calling strategies. Since being unable to tell which is correct by now, we use the first filed in this column to indicate whether the two results are concordant. "ACC" means results from the two calling strategies are concordant, while "DIFF" means the opposite|ACC, DIFF|
+|GATK filters|whether the corresponding variant has passed the GATK Variant Quality Score Recalibration(VQSR). Only the tag "PASS" means the variant is reliable according to the recalibration processure. However, there are false positive and false negative.|PASS, LowQual, VQSRTrancheSNP99.00to99.90, VQSRTrancheINDEL99.00to99.90, VQSRTrancheSNP99.90to100.00, VQSRTrancheINDEL99.90to100.00|
 
-* 推荐筛选操纵
+* 推荐筛选操纵 Recommended manipulations
 
 	1. 对于Exome测序通常会获得芯片所设计探针覆盖的区域以及探针周边部分扩展区的数据，探针覆盖的区域通常就是我们说的目标区，这部分的测序深度通常较好，扩展区的数据也建议尽量利用，但深度或质量通常没有目标区好
 	2. 对于同样的区域，不同的变异检测方法或工具可能得到不同的分型结果，流程处理过程中已经对这部分结果进行了调整，但不一定都能调整正确，分析时如果遇到不一致的记录需要注意，可通过sanger测序进行确认
 	3. 流程使用GATK进行VQSR分析时，基于模型对每个位点进行了矫正，通过模型矫正的位点质量值较高，可优先考虑
+	1. Target regions refer to those that are covered exactly by the designed probes. Generally speaking, such regions should have been well-sequenced. Flanking regions refers to +/-200bp around each target regions. Though flanking regions might not sequenced as well as the target regions, it is recommended to make best use of it.
+	2. Different variant calling tools might produce different genotypes for the same position. Our pipeline will perform modification when there is discrepancy. However, not all modification are correct. It can only be validated by Sanger sequencing.
+	3. 流程使用GATK进行VQSR分析时，基于模型对每个位点进行了矫正，通过模型矫正的位点质量值较高，可优先考虑
+
+Target regions refer to those that are covered exactly by the designed probes. Generally speaking, such regions should have been well-sequenced. Flanking regions refers to +/-200bp around each target regions. Though flanking regions might not sequenced as well as the target regions, it is recommended to make best use of it.
+Different variant calling tools might produce different genotypes for the same position. Our pipeline will perform modification when there is discrepancy. However, not all modification are correct. It can only be validated by Sanger sequencing.
+Our pipeline perform GATK VQSR which use Gaussian model to find out variants with high confidence. Variants with "PASS" label can be given first priority.
 
 ![质控相关注释](http://i.imgur.com/ywVfKDG.gif)
 
-#### 家系分离信息
+#### 家系分离信息 
 
 * 实例
 
