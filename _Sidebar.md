@@ -4,6 +4,6 @@
 * [英文版 English version](https://github.com/chenyu600/rdscreening/wiki/rdscreening_english_manual_English)
 
 ### Pipeline description
-### Quik start
+### Screening practice
 ### Format specification
 ### FAQ
