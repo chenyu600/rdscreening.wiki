@@ -1,1 +1,1 @@
-contact shenyulan@genomics.cn
+Bug report please contact shenyulan@genomics.cn
