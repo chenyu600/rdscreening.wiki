@@ -130,12 +130,12 @@ Based on information collected from the preparation phase, choose appropriate sa
 |----|----|----|
 |AD|General|2~4 case，1~2 control|
 |AD|De novo|case and his/her parents|
-|AD|linkage analysis|1~2 cases|
+|AD|Linkage analysis|1~2 cases|
 |AR|General|1~3 cases，1~2 controls|
 |AR|Compound heterozygous|2~3 case，1~2 controls|
 |AR|Consanguineous union|1~2 case，0~1 controls|
 |XL|General|1~3 cases|
-|XL|linkage analysis|1~2 cases|
+|XL|Linkage analysis|1~2 cases|
 
 
 ## Library construction and sequencing
@@ -155,7 +155,7 @@ Capture platforms here mainly refer to Agilent SureSelect_Human_All_Exon，BGI E
 Bioinformatics analysis includes alignment, variant calling and annotation. It can be done automatically. Results from this phase are used for screening. Different pipelines have their own characteristics, and results from various pipelines might be a little bit different.
 
 > Note
-> Pipeline developed by BGI is designed for Mendelian disorder study based on predigree. It primarily performs alignment, variant calling (both SNPs and InDels), annotation and screening based on sequenced data of whole exome or whole genome from Illumina. Features of our pipeline are list below：
+> * Pipeline developed by BGI is designed for Mendelian disorder study based on predigree. It primarily performs alignment, variant calling (both SNPs and InDels), annotation and screening based on sequenced data of whole exome or whole genome from Illumina. Features of our pipeline are list below：
 > * Our pipeline has packaged the whole analysis procedure, offering simple one-button operation;
 > * Our pipeline integrates several mapping and variant calling tools, and provides users with high quality variants;
 > * Our pipeline can deal with AD, AR and X-linked diseases;
@@ -309,7 +309,7 @@ Validation should consider both the involving gene and the mutation itself from 
 |----|----- | ----| ----|----- | ----| ----|
 |19|702|274|21|6|643|48|
 
-*Explanations
+* Explanations
 
 |Column|Capture Platforms|Capture chips|Samples|
 |:----: |----|----|----|
@@ -486,7 +486,7 @@ Though there might be incomplete penetrance, we usually suppose that genotypes c
 |----|----|----|----|----|----|----|----|----|----|----|
 |BGI_GD:DNM:SL_GT:ROH:FL_GT:AD:GQ|'d(M-P)\|d(P-M):DNM-FP:0/1:ROH-lt5M:0/1:2,6:45'|'d(M-P)\|d(P-M):DNM-FP:0/1:ROH-lt5M:0/1:7,3:86'|'gd-unknown:DNM-unknown:0/0:ROH-lt5M:0/0:11,0:21'|'gd-unknown:DNM-unknown:0/0:ROH-lt5M:0/0:6,0:.'|'g(B-N):DNM-unknown:0/0:ROH-Unkown:0/0:7,0:21'|'0/1'|'0/1'|'0/0'|'0/0'|'0/0'|
 
-* Explanation
+* Explanations
 
 |Field|Explanation|Value|
 |----|----|----|
