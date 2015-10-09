@@ -712,15 +712,18 @@ Though there might be incomplete penetrance, we usually suppose that genotypes c
 * 推荐筛选操纵 Recommended manipulations
 
 	ROH：对于进行婚配的家系，可以进行纯合子定位分析，候选列表中样本详细信息部分的`ROH`标签可以筛选出纯合子区段。如下图所示，先筛选出对应遗传模式下共分离的记录，再更加纯合区段信息筛选出大于等于5M的纯合区段（越大的区域越可能是近亲婚配来自同一祖先的区段）
+
 	ROH：When the studying predigree is consanguineous union, homozygosity mapping analysis will be of great help. ROH tag in each sample detailed information column indicates such information. As showed below, for AR inheritance disease of consanguineous family, first filter out records that do not follow the AR inheritance pattern, then keep those with ROH-gt5M. Greater ROH regions are more likely the identical haplotypes which the parents themselves derived from the common ancestor.
 
 
 ![样本信息-ROH](http://i.imgur.com/ZxTMUBx.gif)
 
-* 推荐筛选操纵
+* 推荐筛选操纵 Recommended manipulations
 
 	DNM：对于trio家系，可以考虑De novo突变，候选列表中样本详细信息部分的`BGI_GD`和`DNM`标签可以筛选出纯合子区段。如下图所示，先筛选出对应遗传模式下共分离的记录，再根据随机森林模型预测的结果找出真阳性的 De novo SNV。
-	
+
+	DNM: BGI_GD and DNM tags can be used for de novo mutations. Figure below show first keep records that cosegregate with corresponding inheritance, then use the DNM tag to find de novo SNVs that were considered as true positive by random forest classifier.
+
 ![样本信息-DNM](http://i.imgur.com/tf2cLZ1.gif)
 
 
@@ -739,5 +742,20 @@ Though there might be incomplete penetrance, we usually suppose that genotypes c
 	1. 如果只考虑遗传获得的基因型，分析是可以过滤掉d(b-c)的记录   
 	2. 如果只考虑de novo的情况，可以过滤掉g(b-c)的记录，当关注de novo SNV时，可结合DNM标签，关注通过随机   森林算法预测的高质量de novo SNV，当关注de novo InDel时，可结合varType筛选InDel变异，再对剩下的基因进行解读    
 
+> BGI_GD
+> * format：   
+	a(b-c)或gd-unknown
+> * Explanation：   
+	This tag is given to each sample based on the genotype of his/her parents at the corresponding position. It can be used to describe from who each allele comes from.
+	a, indicates whether the allele is germline or a de novo. Values for it could be [g, d], which represents germline and de novo, respectly.   
+	(b-c), '-' inside brackets separates two characters that describe the source of the allele. Values for 'b' and 'c' could be [M, P, B, N], which represents maternal, paternal, both, none.  
+	gd_unknown, meaning that the pipeline can not tell the source of each allele for that sample. This happens when parents genotypes are unknown.
 
+> * Example：   
+	g(B-N), means that both allele of the sample are germline;   
+	d(M-P), means that allele from paternal side is a de novo mutation. 
+
+> * Function：
+	1.Filter out records with d(b-c) when germline genotypes are primarily interest.
+	2.Filter out records with g(b-c) when de novo mutations are primarily interest. If the variants are de novo SNVs, then tag DNM should be used to tell which are more reliable. 当关注de novo InDel时，可结合varType筛选InDel变异，再对剩下的基因进行解读  
 ----------
