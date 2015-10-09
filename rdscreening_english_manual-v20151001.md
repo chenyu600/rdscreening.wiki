@@ -380,7 +380,7 @@ Validation should consider both the involving gene and the mutation itself from 
 |VarType|变异类型，分为SNV和InDel，此处的VarType与下一个域 `Allele` 对应|
 |Allele|等位基因，后续的等位基因频率，功能影响等注释都是描述该等位基因|
 
-|列|说明|
+|Column|Explanation|
 |:----:|----|
 |CHR|Chromosome|
 |POS|Position|
@@ -437,11 +437,27 @@ Validation should consider both the involving gene and the mutation itself from 
 |Wellderly|公共数据库, 454 WGS
 |ExAC|公共数据库, ~60,000 WES|
 
-* 推荐筛选操纵
+|Column|Explanation|
+|:----:|----|
+|\# of databases (AF>0.005) |Number of databases in which the allele (present ahead) frequency is >0.005. We used 10 databases (both public and in-house databases) in our pipeline. If no frequency is available, it will present '-1' in the corresponding column.|
+|KG|Public database, ~2500 WES/WGS|
+|ESP|Public database, ~6500 WES|
+|PVFD|BGI in-house databases, ~1000 WES/WGS|
+|IN-HOUSE-1|BGI in-house databases, ~1000 WES|
+|IN-HOUSE-2|BGI in-house databases, ~1000 WES|
+|IN-HOUSE-3|BGI in-house databases, ~200 WGS|
+|CG|Public database, 51 WGS|
+|HapMap|Public database, 270 WGS|
+|Wellderly|Public database, 454 WGS
+|ExAC|Public database, ~60,000 WES|
+
+
+* 推荐筛选操纵 Recommended manipulations
 
 	1. 快速筛选：过滤掉`# of databases (AF>0.005)`大于N的记录，则剩下的变异在后续10个数据库中 有N个数据库对应的AF>0.005,建议N可以是0，1，2，3；
 	2. 精确筛选：针对不同的数据库选择阈值进行筛选，留下符合条件的记录，推荐阈值0.005，可根据疾病及数据库的特点进行调整；
-
+	1. Quick filter：Fliter out records with >N `# of databases(AF>0.005)`. N could be 0,1,2,3;
+	2. Advanced filter：Use different thresholds for different databases. The most frequently used threshold is 0.005. Researchers are encouraged to modify the threshold based on the prevalence of the studying disease.
 
 ![群体频率数据库](http://i.imgur.com/5vBh7f5.gif)
 
