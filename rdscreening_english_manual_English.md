@@ -2,11 +2,6 @@
 
 标签： 单基因疾病 参考手册 BGI
 
----
-[中文版 Chinese version](https://github.com/chenyu600/rdscreening/wiki/rdscreening_chinese_manual-v20151001)   
-[英文版 English version](https://github.com/chenyu600/rdscreening/wiki/rdscreening_english_manual-v20151001)
-
----
 The strategy for Mendelian disorder study based on predigree is illustrated in figure below. There are five phases, including preparation, library construction and sequencing, bioinformatics analysis, screening and validation. Work for each phase is equally important. Detailed instructions for each phase is shown below.
 
 ![research_strategy](http://i.imgur.com/PXLshej.png)
