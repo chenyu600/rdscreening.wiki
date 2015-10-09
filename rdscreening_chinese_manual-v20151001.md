@@ -2,12 +2,6 @@
 
 标签： 单基因疾病 参考手册 BGI
 
----
-[中文版 Chinese version](https://github.com/chenyu600/rdscreening/wiki/rdscreening_chinese_manual-v20151001)   
-[英文版 English version](https://github.com/chenyu600/rdscreening/wiki/rdscreening_english_manual-v20151001)
-
----
-
 基于家系的单基因疾病研究策略如下图所示，包括五个主要阶段，前期准备，建库测序，信息分析，筛选解读和验证，每个阶段的工作都非常重要。接下来将分别介绍每个阶段的具体内容和注意事项。
 
 ![research_strategy](http://i.imgur.com/PXLshej.png)
