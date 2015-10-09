@@ -442,10 +442,10 @@ Validation should consider both the involving gene and the mutation itself from 
 |\# of databases (AF>0.005) |Number of databases in which the allele (present ahead) frequency is >0.005. We used 10 databases (both public and in-house databases) in our pipeline. If no frequency is available, it will present '-1' in the corresponding column.|
 |KG|Public database, ~2500 WES/WGS|
 |ESP|Public database, ~6500 WES|
-|PVFD|BGI in-house databases, ~1000 WES/WGS|
-|IN-HOUSE-1|BGI in-house databases, ~1000 WES|
-|IN-HOUSE-2|BGI in-house databases, ~1000 WES|
-|IN-HOUSE-3|BGI in-house databases, ~200 WGS|
+|PVFD|BGI in-house database, ~1000 WES/WGS|
+|IN-HOUSE-1|BGI in-house database, ~1000 WES|
+|IN-HOUSE-2|BGI in-house database, ~1000 WES|
+|IN-HOUSE-3|BGI in-house database, ~200 WGS|
 |CG|Public database, 51 WGS|
 |HapMap|Public database, 270 WGS|
 |Wellderly|Public database, 454 WGS
@@ -493,26 +493,28 @@ Validation should consider both the involving gene and the mutation itself from 
 * 推荐筛选操纵 Recommended manipulations
 	
 	1.  针对不同的芯片选择阈值进行筛选，留下符合条件的记录，推荐阈值20，即留下小于等于20的记录
-	1.  Choose different thresholds for various capture chips. Threshold of 20 is a regular choice.
+	1.  Choose different thresholds for various capture chips. Threshold of 20 is a regular threshold.
 ![BGI内部芯片信息](http://i.imgur.com/rLMjhbG.gif)
 
 > 备注
 > * 当过滤掉群体高频的位点后，BGI内部芯片信息主要用于去除系统假阳性变异，如果某变异在群体中罕见，却在内部芯片样本中比很高，则倾向于认为该变异是系统假阳性，建议过滤掉
 > * BGI内部芯片信息仅供非盈利合作项目使用
+> Note
+> * In-house capture chips information are used to get rid of system error. Suppose that a variant is of low frequency in population, but frequently detected by NGS, then we are inclined to consider it as a system error which should be filtered out.
+> * In-house capture chips information are only used in non-profit projects.
 
-
-#### 有害性预测
-* 实例
+#### 有害性预测 Hazard prediction
+* 实例 Example
 
 |\# of tools (predicted harmful or conserved)|SIFT|PolyPhen2_HDIV|PolyPhen2_HVAR|LRT|MutationTaster|MutationAssessor|FATHMM|GERP_plus|PhyloP|SiPhy|Gerp|PhastCons|GWAWA|
 |----|----|----|----|----|----|----|----|----|----|----|----|----|-----|
 |6|0.03|0.979|0.92|0.000074|0|4.06|2.16|3.74|0.783|11.0086|3.74|0.997|0.42|
  
 
-* 说明
+* 说明 Explanations
 
 
-|信息列|说明|
+|Column|Explanation|
 |----|:----|
 |\# of tools (predicted harmful or conserved)|The number of hazard prediction tools that have predicted the variant as a deleterious mutation|
 |SIFT|Deleterious(<0.05)|
@@ -529,13 +531,14 @@ Validation should consider both the involving gene and the mutation itself from 
 |PhastCons|Deleterious(>0.6)|
 |GWAWA|-|
 
-* 推荐筛选操纵
+* 推荐筛选操纵 Recommended manipulations
 	1. 快速筛选：过滤掉`# of tools (predicted harmful or conserved)`小于N的记录，则剩下的变异在后续13个预测工具中 至少有N个工具预测有害,建议N可以是0，为避免假阴性，不推荐进行筛选，可作为标注信息供查看；
 	2. 精确筛选：根据每种工具的阈值进行筛选，为避免假阴性，不推荐进行筛选，可作为标注信息供查看；
-
+	1. Quick filter：Filter out records with <N `# of tools (predicted harmful or conserved)`. N could be 0. Since hazard prediction tools have high false positive and high false negative, we suggest to use the information as a reference, but not as a criterion of filter.
+	2. Advanced filter: Use different thresholds for various tools. Since hazard prediction tools have high false positive and high false negative, we suggest to use the information as a reference, but not as a criterion of filter.
 ![有害性预测](http://i.imgur.com/y2rLocY.gif)
 
-#### 基因水平相关注释
+#### 基因水平相关注释 
 * 实例
 
 |OMIM|GeneTag|GO_BP|GO_MF|GO_CC|KEGG_Pathway|Proteins_Expression_profiles_of_Normal_Tissue|
