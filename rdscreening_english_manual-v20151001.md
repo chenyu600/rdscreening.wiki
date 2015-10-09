@@ -461,14 +461,14 @@ Validation should consider both the involving gene and the mutation itself from 
 
 ![群体频率数据库](http://i.imgur.com/5vBh7f5.gif)
 
-#### BGI内部芯片信息
-* 实例
+#### BGI内部芯片信息 BGI in-house capture chips
+* 实例 Example
 
 |SureSelect_Human_All_Exon_V1|SureSelect_Human_All_Exon_V2|SureSelect_Human_All_Exon_50Mb|SureSelect_Human_All_Exon_V4|SureSelect_Human_All_Exon_V4+UTRs|SeqCapEZ_Exome_v2.0|SeqCapEZ_Exome_v3.0|
 |----|----- | ----| ----|----- | ----| ----|
 |19|702|274|21|6|643|48|
 
-* 列说明
+* 列说明 Explanations
 
 |信息列|芯片厂商|芯片大小|BGI内部样本数|
 |:----: |----|----|----|
@@ -480,10 +480,20 @@ Validation should consider both the involving gene and the mutation itself from 
 |SeqCapEZ_Exome_v2.0|NimbleGen|44.1Mbp|1026|
 |SeqCapEZ_Exome_v3.0|NimbleGen|64Mbp|82|
 
-* 推荐筛选操纵
+|Column|Capture Platforms|Capture chips|Samples|
+|:----: |----|----|----|
+|SureSelect_Human_All_Exon_V1|Agilent|38.00Mbp|71|
+|SureSelect_Human_All_Exon_V2|Agilent|44.00Mbp|1103|
+|SureSelect_Human_All_Exon_50Mb|Agilent|50.00Mbp|390|
+|SureSelect_Human_All_Exon_V4|Agilent|51.00Mbp|27|
+|SureSelect_Human_All_Exon_V4+UTRs|Agilent|71.00Mbp|7|
+|SeqCapEZ_Exome_v2.0|NimbleGen|44.1Mbp|1026|
+|SeqCapEZ_Exome_v3.0|NimbleGen|64Mbp|82|
+
+* 推荐筛选操纵 Recommended manipulations
 	
 	1.  针对不同的芯片选择阈值进行筛选，留下符合条件的记录，推荐阈值20，即留下小于等于20的记录
-
+	1.  Choose different thresholds for various capture chips. Threshold of 20 is a regular choice.
 ![BGI内部芯片信息](http://i.imgur.com/rLMjhbG.gif)
 
 > 备注
