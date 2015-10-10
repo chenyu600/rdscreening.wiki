@@ -17,7 +17,7 @@ The strategy for Mendelian disorder study based on predigree is illustrated in f
 ## 前期准备 Preparation
 前期准备指开展NGS测序分析前进行的一系列准备和调研工作，目的是充分了解家系和疾病相关信息，制定合理的研究策略。可以从以下方面对重要信息进行整理：
 
-Preparation includes a serial of investigation. The purpose is to fully understand the predigree information and the studying disease, so that rational strategy can be designed. We suggest to start from the following aspects:
+Preparation includes a serial of investigations. The purpose is to fully understand the predigree information and the studying disease, so that rational strategy can be designed. We suggest to start from the following aspects:
 
 ### 系谱分析 Predigree analysis 
 该部分要求根据患者家系情况绘制系谱图，并运用遗传学基本原理对系谱进行分析，观察疾病的遗传规律，判断遗传病的遗传方式。
@@ -31,7 +31,7 @@ Draw predigree for the studying family and decide the mode of inheritance.
 1. 通常每一代都有患者（可能由于一定的外显率或者未到发病年龄而使某一代没有患病个体）；
 2. 男女患者的比例接近；
 3. 通常男女患者严重程度接近；
-1. Dominant traits are usually seen in multuple successive generations (sometimes there may be no affected individuals in some generations due to penetrance or late onset);
+1. Dominant traits are usually seen in multiple successive generations (sometimes there may be no affected individuals in cetain generations due to penetrance or late onset);
 2. Males and females are equally likely to be affected;
 3. Affected males and females suffer from similar severity of the disease;
 
@@ -64,7 +64,7 @@ Draw predigree for the studying family and decide the mode of inheritance.
 1. 家系图上看不到疾病从患病男性传递给患病男性；
 2. 非近亲结婚的家系通常只有男性患病；
 1. There is no male-to-male transmission;
-2. Males are primarily affected in non-consanguineous union family;
+2. Males are primarily affected in non-consanguineous union families;
 
 
 * 伴Y连锁遗传病的判断 Characteristics of Y-linked inheritance
@@ -72,7 +72,7 @@ Draw predigree for the studying family and decide the mode of inheritance.
 1. 家系内只有男性患者；
 1. There are only affected males.
 
-> 说明： Note
+> 说明：
 > * 伴X连锁显性遗传和常染色体显性遗传有时难以分辨；
 > * 使用外显子测序时，并不是所有的芯片都能很好的染色体上研究所关注的基因，选择芯片是需了解清楚；
 
