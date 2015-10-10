@@ -4,138 +4,86 @@
 
 ---
 [Chinese version](https://github.com/chenyu600/rdscreening/wiki/rdscreening_chinese_manual-v20151001)   
-[English version](https://github.com/chenyu600/rdscreening/wiki/rdscreening_english_manual-v20151001)
+[English version](https:https://github.com/chenyu600/rdscreening/wiki/Manual-for-Mendelian-disorder-based-on-predigree)
 
 ---
 
-基于家系的单基因疾病研究策略如下图所示，包括五个主要阶段，前期准备，建库测序，信息分析，筛选解读和验证，每个阶段的工作都非常重要。接下来将分别介绍每个阶段的具体内容和注意事项。
-
-The strategy for Mendelian disorder study based on predigree is illustrated in figure below. There are five phases, including preparation, library construction and sequencing, bioinformatics analysis, screening and validation. Work for each phase is equally important. Detailed instructions for each phase is shown below.
+    The strategy for Mendelian disorder study based on predigree is illustrated in figure below. There are five phases, including preparation, library construction and sequencing, bioinformatics analysis, screening and validation. Work for each phase is equally important. Detailed instructions for each phase is shown below.
 
 ![research_strategy](http://i.imgur.com/PXLshej.png)
 
-## 前期准备 Preparation
-前期准备指开展NGS测序分析前进行的一系列准备和调研工作，目的是充分了解家系和疾病相关信息，制定合理的研究策略。可以从以下方面对重要信息进行整理：
+## Preparation
+    Preparation includes a serial of investigations. The purpose is to fully understand the predigree information and the studying disease, so that rational strategy can be designed. We suggest to start from the following aspects:
 
-Preparation includes a serial of investigations. The purpose is to fully understand the predigree information and the studying disease, so that rational strategy can be designed. We suggest to start from the following aspects:
-
-### 系谱分析 Predigree analysis 
-该部分要求根据患者家系情况绘制系谱图，并运用遗传学基本原理对系谱进行分析，观察疾病的遗传规律，判断遗传病的遗传方式。
-
+### Predigree analysis 
 Draw predigree for the studying family and decide the mode of inheritance.
 
+* Characteristics of autosomal dominant inheritance:
 
-
-* 常染色体显性遗传的判断 Characteristics of autosomal dominant inheritance:
-
-1. 通常每一代都有患者（可能由于一定的外显率或者未到发病年龄而使某一代没有患病个体）；
-2. 男女患者的比例接近；
-3. 通常男女患者严重程度接近；
 1. Dominant traits are usually seen in multiple successive generations (sometimes there may be no affected individuals in cetain generations due to penetrance or late onset);
 2. Males and females are equally likely to be affected;
 3. Affected males and females suffer from similar severity of the disease;
 
-* 常染色体隐性遗传的判断 Characteristics of autosomal recessive inheritance
+* Characteristics of autosomal recessive inheritance
 
-1. 患病个体的父母通常不患病；
-2. 近亲结婚家系通常都是患的隐性病；
-3. 男女患者比例接近；
-4. 男女患者症状严重程度相同；
-5. 非近亲结婚家系内患者数较少，甚至可能只有一个患者，而表现为散发。
 1. Affected individuals often have unaffected parents;
 2. Affected individuals are observed more frequently in offsprings of consanguineous union;
 3. Males and females are equally likely to be affected;
 4. Affected males and females suffer from similar severity of the disease;
-5. 非近亲结婚家系内患者数较少，甚至可能只有一个患者，而表现为散发。
+5. The number of affected individuals in non-consanguineous family is small. Sometimes it can only be one affected member;
 
-* 伴X连锁显性遗传病判断 Characteristics of X-linked dominant inheritance
+* Characteristics of X-linked dominant inheritance
 
-1. 从家系图上看不到疾病从患病男性传递至患病男性；
-2. 患病男性的女儿都患病，儿子通常不患病；
-3. 患病女性的儿子和女儿患病概率相同；
-4. 一般男性发病比女性早且严重，有些疾病对男性来讲可能是致命的或直接导致患病男性胎儿的流产（原因：患病女性拥有一个正常的等位基因）。
 1. There is no male-to-male transmission;
 2. Daughters of affected males usually show disease traits while sons do not;
 3. Sons and daughters of affected females are equally likely to be affected;
 4. Affected males often have earlier onset and more severe conditions than affected females;
 
-* 伴X连锁隐性遗传病的判断 Characteristics of X-linked recessive inheritance
+* Characteristics of X-linked recessive inheritance
 
-1. 家系图上看不到疾病从患病男性传递给患病男性；
-2. 非近亲结婚的家系通常只有男性患病；
 1. There is no male-to-male transmission;
 2. Males are primarily affected in non-consanguineous union families;
 
 
-* 伴Y连锁遗传病的判断 Characteristics of Y-linked inheritance
+* Characteristics of Y-linked inheritance
 
-1. 家系内只有男性患者；
 1. There are only affected males;
-
-> 说明：
-> * 伴X连锁显性遗传和常染色体显性遗传有时难以分辨；
 
 > Note
 > * Sometimes it is hard to tell whether it is X-linked dominant inheritance or autosomal dominant inheritance;
 
-### 临床表征 Clinical features
-该部分要求如实记录患者家系中各成员的临床表征，目的是准确的鉴定所患的疾病，同时为后续的解读工作提供详实的信息。
+### Clinical features
 Record clinical features of each affected individual faithfully. The purpose is to pursuit an accurate diagnosis for each affected individual. This work also helps the follow-up interpretation.
-
-> 说明：
-> * 如果研究者不是相关专业的医生，与医疗机构的临床专科医生或遗传咨询医生合作将有助于即将进行的研究。合作可以使研究者在短时间内快速了解该遗传病，也可以使其有机会接触更多的该种遗传病的家系。
 
 > Note
 > * If researchers are experts for the studying disease, collaboration with professional medical organization will be a great help. Such cooperation will not only help researchers to understand the disease quickly, but also enable researchers to reach more predigrees of the same disease.
 
-### 疾病调研 Disease reviews
-该部分要求全面的了解所关注的疾病，包括疾病的定义、流行病学数据（发病率）、疾病分类（亚型）、已知基因和变异、机制与功能、未解决的问题等，这些信息对研究策略的选择，致病变异的筛选和解读非常重要。
+### Disease reviews
 
 Review the studying disease as much as possible. This includes but is not limited to, disease description,  population genetics (penetrance), molecular genetics, gene function, unsolved problems and ect. Such kinds of information are critical to the choice of strategy, screening and interpretation.
-
-> 说明：Note:
-> * 该部分信息对致病变异的筛选和解读非常关键，所调研的信息建议不断积累完善。
-> * 推荐资源：OMIM，LOVD，HGMD，ClinVar, 专业数据库，文献等。
 
 > Note
 > * Accumulation of the disease information is highly recommended. 
 > * Databases like OMIM, LOVD, HGMD，ClinVar, professional databases and literatures are all good resources for review.
 
-### 已知基因排查 Screening of known causative genes
-该部分要求基于调研的结果对已知致病基因进行排查，在排查完已知致病基因后，如果没有找到致病基因再进行测序研究，这样可以避免经费和人工的浪费，也更可能获得新的科学发现。
+### Screening of known causative genes
 
 Screen known causative genes for the studying disease based on the previous reviews. If no mutations were found in known causative genes, then whole exome or whole genome sequencing is recommended. This strategy can avoid wasting fund and other cost. It also increases the chance to make scientific discovery.
-
-* 常规PCR+Sanger测序 PCR + Sanger sequencing
-
-适用于已报道致病基因少且小，否则成本、成功率、时间不划算
 
 * PCR + Sanger sequencing
 
 This method is suitable for disease whose number of known causative genes is small. Besides, the size of each known causative gene should not be large.
 
-* 连锁定位
-
-适用于有多个致病基因、区域报道的疾病；要求有较大的家系，定位到一个新的区域，相当于排除了已知的所有信息；若定位到一个区域，相当于排除了其他的区域信息；
-
 * Linkage analysis
 
 This method is suitable for diseases that have multiple known causative genes and/or regions. It usually requires large predigrees.
-
-* 直接测1个样本外显子序列 Exome sequencing directly
-
-选择捕获平台，主要参考所选用平台设计用的数据库是否对要排查的基因有很好的覆盖，少数无法覆盖的还是需要用常规PCR+Sanger测序补洞
 
 * Exome sequencing directly
 
 Choose capture platforms that have covered known causative genes well. For regions of the known causative genes that have not been covered, PCR and Sanger sequencing should be used to fill the gaps.
 
-
-> 说明：
-> * 排查工作很重要，是否进行排查还需要考虑实际情况，如果已知基因数目很多，经费和人工投入很大，也可以选择不做排查
-
 > Note
-> * Whether to perform screening of known causative genes or not depends on the specific disease. If the number of known causative genes is large, the cost to screen them all may be high. In such circumstances, performing exome sequencing directly might be a better choice.
+> * Whether to perform screening of known causative genes or not depends on the specific disease. If the number of known causative genes is large, the cost to screen them all may be high. In such circumstances, 
 
 ### NGS测序样本选择 Choice of samples to be sequenced
 
