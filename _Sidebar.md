@@ -4,8 +4,8 @@
 * [英文版 English version](https://github.com/chenyu600/rdscreening/wiki/rdscreening_english_manual_English)
 
 ### Analysis workflow
-* [中文版 Chinese version]()  
-* [英文版 English version]()
+* [中文版 Chinese version](https://github.com/chenyu600/rdscreening/wiki/Analysis_workflow_chinese-v20151001)  
+* [英文版 English version](https://github.com/chenyu600/rdscreening/wiki/Analysis_workflow_english-v20151001)
 
 ### Screening practice
 * [中文版 Chinese version]()  
