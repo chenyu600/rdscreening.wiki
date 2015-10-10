@@ -74,11 +74,9 @@ Draw predigree for the studying family and decide the mode of inheritance.
 
 > 说明：
 > * 伴X连锁显性遗传和常染色体显性遗传有时难以分辨；
-> * 使用外显子测序时，并不是所有的芯片都能很好的染色体上研究所关注的基因，选择芯片是需了解清楚；
 
 > Note
 > * Sometimes it is hard to tell whether it is X-linked dominant inheritance or autosomal dominant inheritance;
-> * 
 
 ### 临床表征 Clinical features
 该部分要求如实记录患者家系中各成员的临床表征，目的是准确的鉴定所患的疾病，同时为后续的解读工作提供详实的信息。
@@ -198,6 +196,7 @@ Based on information collected from the preparation phase, choose appropriate sa
 > * When considering de novo mutation in sporadic patients, we suggest to sequence the affected individual and his/her parents.
 
 * 样本选择小结
+
 |遗传方式|家系/疾病特点|样本选择建议|
 |----|----|----|
 |AD|通常情况|2~4个case，1~2个control|
@@ -210,6 +209,7 @@ Based on information collected from the preparation phase, choose appropriate sa
 |XL|有定位区|1~2case|
 
 * Summary
+
 |Mode of inheritance|Predigree / other information|Guideline for sample choosing|
 |----|----|----|
 |AD|General|2~4 case, 1~2 control|
