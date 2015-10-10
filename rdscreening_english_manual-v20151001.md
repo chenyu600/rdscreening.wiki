@@ -331,7 +331,7 @@ After performing previous filters, researchers now have a much smaller subset of
 ## 验证 Validation
 筛选解读的结果将作为候选，通过进一步的验证进行确认。验证需要对变异所在的基因和变异本身，从遗传学、生物信息学等角度加以考察，并结合相关实验，最终得出变异与功能（致病性）是否相关的结论。任何致病性方面的结论得出时都需要谨慎考虑。
 
-Both the involving gene and variant itself need to be validated. Validations from genetics, bioinformatics, and experiments are all needed. Conclusion that certain mutation is the cause of a particular disease should be drawn with extra caution.
+Both the involving gene and variant itself need to be validated. Validations from genetics and gene function are needed. Functional validations are suggested to be done in terms of bioinformatics and experiments. Conclusion that certain mutation is the cause of a particular disease should be drawn with extra caution.
 
 ### 遗传学验证 Genetic validation
 
@@ -394,7 +394,7 @@ Both the involving gene and variant itself need to be validated. Validations fro
 |REF|Nucleotides on reference genome on corresponding position|
 |ALT|Comma separated list of alternate non-reference alleles called on at least one of the samples|
 |VarType|Variant type|
-|Allele|One of the bases list in the ALT column|
+|Allele|One of the bases list in the `ALT`|
 
 * 推荐筛选操纵 Recommended manipulations
 
@@ -402,10 +402,10 @@ Both the involving gene and variant itself need to be validated. Validations fro
 	2. 利用Excel自带筛选功能，筛选特定的`染色体`的记录
 	3. 利用Excel自带筛选功能，筛选特定的`坐标`的记录
 	4. 利用Excel自带筛选功能，筛选特定的`ID`的记录
-	1. Use the built-in filter of Excel to narrow down your data with specific `VarType` records 
-	2. Use the built-in filter of Excel to narrow down your data with specific `CHR` records 
-	3. Use the built-in filter of Excel to narrow down your data with specific `POS` records 
-	4. Use the built-in filter of Excel to narrow down your data with specific `ID` records 
+	1. Use the built-in filter of Excel to gain variants of specific variant type by filtering `VarType`
+	2. Use the built-in filter of Excel to gain variants that located on specific chromosomes by filtering `CHR`
+	3. Use the built-in filter of Excel to gain variants on specific position by filtering `POS` 
+	4. Use the built-in filter of Excel to gain variants with specific identifiers by filtering `ID`
 
 ![位置和变异信息](http://i.imgur.com/K79ez7y.gif)
 
