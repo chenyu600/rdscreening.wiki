@@ -645,7 +645,7 @@ Due to alternative splicing, there may be several transcripts for a single gene.
 	3. 流程使用GATK进行VQSR分析时，基于模型对每个位点进行了矫正，通过模型矫正的位点质量值较高，可优先考虑
 	1. Target regions refer to those that are covered exactly by the designed probes. Generally speaking, such regions should have been well-sequenced. Flanking regions refers to +/-200bp around each target regions. Though flanking regions might not sequenced as well as the target regions, it is recommended to make best use of it.
 	2. Different variant calling tools might produce different genotypes for the same position. Our pipeline will perform modification when there is discrepancy. However, not all modification are correct. It can only be validated by Sanger sequencing.
-	3. Our pipeline perform GATK VQSR which use Gaussian model to find out variants with high confidence. Variants with "PASS" label can be given first priority.
+	3. Our pipeline perform GATK VQSR which use Gaussian model to find variants with high confidence. Variants with "PASS" are treated as reliable.
 
 ![质控相关注释](http://i.imgur.com/ywVfKDG.gif)
 
@@ -682,7 +682,7 @@ Due to alternative splicing, there may be several transcripts for a single gene.
 
 	考虑单基因疾病的致病变异倾向于直接影响基因的表达，在一个家系内通常假设疾病完全外显，基因型和表型在家系中呈现共分离，即家系成员中的患者都携带致病基因型，正常人都不携带致病基因型。如下图所示家系为近亲家系，AR遗传模式，2个case，3个control，则优先选择对应遗传模式下共分离的记录：`AR:YY:3:2:0`或`AR:NY:3:2:0`，其中`AR:NY:3:2:0`中的N表示在该位点存在样本没有明确分型（可能是深度不够），但有分型的样本都共分离，为了避免假阴性建议留下作为候选
 
-Though there might be incomplete penetrance, we usually suppose that genotypes cosegregate with phenotype within a predigree. That is affected family members are all disease caused genotype while unaffected family members are not. Figure below show how to filter based on cosegregation when the studying disease is AR inheritance. There are 2 affected samples (cases) and 3 unaffected samples (controls). It is recommended to keep records that are following the AR inheritance, that is AR:YY:3:2:0.
+Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a predigree. That is affected family members are all disease caused genotype while unaffected family members are not. Figure below show how to filter based on cosegregation when the studying disease is AR inheritance. There are 2 affected samples (cases) and 3 unaffected samples (controls). It is recommended to keep records that are following the AR inheritance, that is AR:YY:3:2:0.
 ![家系分离信息](http://i.imgur.com/a3ZQdqF.gif)
 
 #### 样本信息 Detailed sample information
