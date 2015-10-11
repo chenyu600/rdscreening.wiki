@@ -207,9 +207,11 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 
 ### Functional validation
 * Bioinformatics aspect
+
 1. Three-dimensional protein structure prediction
 
 * Experimental aspect
+
 1. Gene expression profiling
 2. Interaction between genes or with proteins
 3. Animal models
@@ -240,6 +242,7 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 |Allele|One of the bases list in the `ALT`|
 
 * Recommended manipulations
+
 1. Use the built-in filter of Excel to gain variants of specific variant type by filtering on `VarType`
 2. Use the built-in filter of Excel to gain variants that located on specific chromosomes by filtering on `CHR`
 3. Use the built-in filter of Excel to gain variants on specific position by filtering on `POS` 
@@ -278,6 +281,7 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 |ExAC|Public database, ~60,000 WES|
 
 * Recommended manipulations
+
 1. Quick filter：Fliter out records with >N `# of databases(AF>0.005)`. N could be 0,1,2,3;
 2. Advanced filter：Use different thresholds for different databases. The most frequently used threshold is 0.005. Researchers are encouraged to modify the threshold based on the prevalence of the studying disease.
 
