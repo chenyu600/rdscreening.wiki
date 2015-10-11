@@ -72,7 +72,6 @@ Review the studying disease as much as possible. This includes but is not limite
 Screen known causative genes for the studying disease based on the previous reviews. If no mutations were found in known causative genes, then NGS is recommended. This strategy of performing NGS after screening can avoid wasting fund and other cost. It also increases the chance to make scientific discovery.
 
 * PCR + Sanger sequencing
-
 This method is suitable for disease whose number of known causative genes is small. Besides, the size of each known causative gene should not be large.
 
 * Linkage analysis
