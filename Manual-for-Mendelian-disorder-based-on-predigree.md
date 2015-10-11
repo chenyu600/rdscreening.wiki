@@ -24,6 +24,7 @@ Draw predigree for the studying family and decide the mode of inheritance.
 2. Males and females are equally likely to be affected;
 3. Affected males and females suffer from similar severity of the disease;
 
+
 * Characteristics of autosomal recessive inheritance
 
 1. Affected individuals often have unaffected parents;
@@ -31,6 +32,7 @@ Draw predigree for the studying family and decide the mode of inheritance.
 3. Males and females are equally likely to be affected;
 4. Affected males and females suffer from similar severity of the disease;
 5. The number of affected individuals in non-consanguineous family is small. Sometimes it can only be one affected member;
+
 
 * Characteristics of X-linked dominant inheritance
 
