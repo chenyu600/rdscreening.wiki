@@ -207,40 +207,27 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 
 ### Functional validation
 * Bioinformatics aspect
-
-	1. Three-dimensional protein structure prediction
-
+1. Three-dimensional protein structure prediction
 
 * Experimental aspect
+1. Gene expression profiling
+2. Interaction between genes or with proteins
+3. Animal models
 
-	1. Gene expression profiling
-	2. Interaction between genes or with proteins
-	3. Animal models
 
+## Appendix
+### Explanations for candidates list
 
-## 附录 Appendix
-### 候选列表格式说明 Explanations for candidates list
+#### Position and variant information
 
-#### 位置及变异信息 Position and variant information
-
-* 实例 Example
+* Example
 
 |CHR|POS|ID|REF|ALT|VarType|Allele|
 |----- | ----| ----|----- | ----| ----|----|
 |1|987189|rs540580770|C|T|snv|T|
 
 
-* 列说明 Explanations
-
-|列|说明|
-|:----:|----|
-|CHR|染色体|
-|POS|染色体坐标|
-|ID|发生变异的位置在dbsnp或COSMIC中对应记录的ID，没有则标注为点`.`|
-|REF|参考基因组序列，`POS`对应序列最左边的碱基坐标|
-|ALT|变异，单个样本或多个样本在`POS`位置检测出的不同于`REF`的序列，有多个时用逗号分隔|
-|VarType|变异类型，分为SNV和InDel，此处的VarType与下一个域 `Allele` 对应|
-|Allele|等位基因，后续的等位基因频率，功能影响等注释都是描述该等位基因|
+* Explanations
 
 |Column|Explanation|
 |:----:|----|
@@ -252,52 +239,29 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 |VarType|Variant type|
 |Allele|One of the bases list in the `ALT`|
 
-* 推荐筛选操纵 Recommended manipulations
-
-	1. 利用Excel自带筛选功能，筛选特定的`变异类型`的记录
-	2. 利用Excel自带筛选功能，筛选特定的`染色体`的记录
-	3. 利用Excel自带筛选功能，筛选特定的`坐标`的记录
-	4. 利用Excel自带筛选功能，筛选特定的`ID`的记录
-	1. Use the built-in filter of Excel to gain variants of specific variant type by filtering `VarType`
-	2. Use the built-in filter of Excel to gain variants that located on specific chromosomes by filtering `CHR`
-	3. Use the built-in filter of Excel to gain variants on specific position by filtering `POS` 
-	4. Use the built-in filter of Excel to gain variants with specific identifiers by filtering `ID`
+* Recommended manipulations
+1. Use the built-in filter of Excel to gain variants of specific variant type by filtering on `VarType`
+2. Use the built-in filter of Excel to gain variants that located on specific chromosomes by filtering on `CHR`
+3. Use the built-in filter of Excel to gain variants on specific position by filtering on `POS` 
+4. Use the built-in filter of Excel to gain variants with specific identifiers by filtering on `ID`
 
 ![位置和变异信息](http://i.imgur.com/K79ez7y.gif)
 
-> 备注
-> * 标注ID的时候只考虑了位置，如果数据库中在该坐标有变异，则标注数据库中记录的ID，变异类型不一定相同；对于InDel只要InDel区域与数据库中的变异记录位置有overlap，则标注出；
-> * 候选列表中的基因型沿用VCF格式的规范，使用`0/0`表示纯合的REF，`0/1`表示杂合变异，`1/1`表示纯合变异，其中的0,1,2等编码规则为：REF，ALT从左到右依次编码为0,1,2,...（1代表ALT中第一个allele，2代表ALT中第二个allele，……），看到对应的编码即能对应上实际的基因型；
-> * 候选文件中的行数不等于变异位点数，因为每一行记录一种allele， 即“CHR:POS:REF:ALLELE”是唯一的，对应ALT有多个时，将分成多行记录
 > Note
-> * Our pipeline only consider the position of the variant but not the allele type when trying to present the identifiers. If it is a InDel, then identifier will be presented as long as it is located within the InDel regions;
+> * Our pipeline only consider the position of the corresponding variant but not the allele type when trying to present the identifiers in `ID`. If it is a InDel, then a identifier will be presented as long as its position located within the InDel regions;
 > * Genotype in the candidate list follows the VCF format. The allele values are 0 for the reference allele (what is in the `REF`), 1 for the allele listed in ALT, 2 for the second allele list in `ALT` and so on. If a call cannot be made for a sample at a given locus, '.' is specified for each missing allele;
 > * There will be several records for a certain position if more than one alternate is found (Comma separated list of alternate non-reference alleles in the `ALT`);
 
-#### 群体频率数据库 Allele frequency in various databases
+#### Allele frequency in various databases
 
-* 实例 Example
+* Example
 
 |\# of databases (AF>0.005)|KG|ESP|PVFD|IN-HOUSE-1|IN-HOUSE-2|IN-HOUSE-3|CG|HapMap|Wellderly|ExAC|
 |----|----- | ----| ----|----- | ----| ----|----|----- | ----| ----|
 |0|0.0006|0.0002|0.0005|0.0005|-1|-1|-1|-1|-1|0.00074549|
 
 
-* 列说明 Explanation
-
-|信息列|说明|
-|:----:|----|
-|\# of databases (AF>0.005) |数据库数，根据后续10个群体频率库中有多少个数据库记录的等位基因频率大于设定的阈值（默认为0.005）进行标注，可用于进行快速的筛选操作，后续10列分别给出每个群体数据库中记录的等位基因频率，对应群体中没有携带该等位基因时标注为'-1'|
-|KG|公共数据库, ~2500 WES/WGS|
-|ESP|公共数据库, ~6500 WES|
-|PVFD|BGI内部数据库, ~1000 WES/WGS|
-|IN-HOUSE-1|BGI内部数据库, ~1000 WES|
-|IN-HOUSE-2|BGI内部数据库, ~1000 WES|
-|IN-HOUSE-3|BGI内部数据库, ~200 WGS|
-|CG|公共数据库, 51 WGS|
-|HapMap|公共数据库, 270 WGS|
-|Wellderly|公共数据库, 454 WGS
-|ExAC|公共数据库, ~60,000 WES|
+* Explanation
 
 |Column|Explanation|
 |:----:|----|
@@ -313,13 +277,9 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 |Wellderly|Public database, 454 WGS
 |ExAC|Public database, ~60,000 WES|
 
-
-* 推荐筛选操纵 Recommended manipulations
-
-	1. 快速筛选：过滤掉`# of databases (AF>0.005)`大于N的记录，则剩下的变异在后续10个数据库中 有N个数据库对应的AF>0.005,建议N可以是0，1，2，3；
-	2. 精确筛选：针对不同的数据库选择阈值进行筛选，留下符合条件的记录，推荐阈值0.005，可根据疾病及数据库的特点进行调整；
-	1. Quick filter：Fliter out records with >N `# of databases(AF>0.005)`. N could be 0,1,2,3;
-	2. Advanced filter：Use different thresholds for different databases. The most frequently used threshold is 0.005. Researchers are encouraged to modify the threshold based on the prevalence of the studying disease.
+* Recommended manipulations
+1. Quick filter：Fliter out records with >N `# of databases(AF>0.005)`. N could be 0,1,2,3;
+2. Advanced filter：Use different thresholds for different databases. The most frequently used threshold is 0.005. Researchers are encouraged to modify the threshold based on the prevalence of the studying disease.
 
 ![群体频率数据库](http://i.imgur.com/5vBh7f5.gif)
 
