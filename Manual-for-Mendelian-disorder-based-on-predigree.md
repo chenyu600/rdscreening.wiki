@@ -72,89 +72,57 @@ Review the studying disease as much as possible. This includes but is not limite
 Screen known causative genes for the studying disease based on the previous reviews. If no mutations were found in known causative genes, then NGS is recommended. This strategy of performing NGS after screening can avoid wasting fund and other cost. It also increases the chance to make scientific discovery.
 
 * PCR + Sanger sequencing
+
 This method is suitable for disease whose number of known causative genes is small. Besides, the size of each known causative gene should not be large.
 
 * Linkage analysis
 
 This method is suitable for diseases that have multiple known causative genes and/or regions. It usually requires large predigrees.
 
-* Exome sequencing directly
+* Exome sequencing for one affected individual
 
-Choose capture platforms that have covered known causative genes well. For regions of the known causative genes that have not been covered, PCR and Sanger sequencing should be used to fill the gaps.
+Use exome sequencing of one affected individual (usually the proband) to screen known causative genes. For regions of the known causative genes that have not been covered by chosen capture chip, PCR and Sanger sequencing should be carried out to fill the gaps.
 
 > Note
-> * Whether to perform screening of known causative genes or not depends on the specific disease. If the number of known causative genes is large, the cost to screen them all may be high. In such circumstances, 
+> * Whether to perform screening of known causative genes or not depends on the specific disease. If the number of known causative genes is large, the cost to screen them all may be high. In such circumstances, researchers can just skip this step.
 
-### NGS测序样本选择 Choice of samples to be sequenced
+### Choice of samples to be sequenced
+Based on information collected from previous steps, choose appropriate samples to do the sequencing. The purpose is to make a cost-effective choice that can satisfy both the research requirement and economic principle.
 
-本部分要求基于前期准备阶段了解到的信息，选择用于测序的样本。目标是既满足研究的需要，又经济合理。不同的家系，样本选择策略有所不同。
-
-Based on information collected from the preparation phase, choose appropriate samples to do the sequencing. The purpose is to make a cost-effective choice that can satisfy both the research requirement and economic principle.
-
-* 样本选择的通用原则（这些原则适用于各种遗传方式): General guideline for choosing samples:
-
-1. case之间亲缘关系尽量远；
-2. case尽量选择表型严重、症状典型且一致的患者，如先证者；
-3. control尽量选择和所有case都有亲缘关系（因为case之间取交集的部分主要来自同一个祖先，因此该祖先对case交集部分的过滤作用较强）；
-4. 避免case的表型正常的兄妹作为control，避免case的表型正常的子代作为control，control尽量选择父辈或祖辈(理由：对于发病年龄不确定或晚发病的疾病，尽量选择年龄大的表型正常的个体作为control。)；
+* General guideline for choosing samples:
 
 1. Relation between affected individuals that are chose to perform exome sequencing should be as distant as possible; 
 2. Affected individuals with severe and typical symptoms, such as the proband, are suggested to be sequenced first;
 3. Samples as controls chose to be sequenced should have blood relationship with ALL the sequenced affected samples;
 4. Considering the individual differences in onset age, controls should be picked up from elder generations；
 
-* 常染色体显性遗传家系样本选择原则： Guideline for choosing samples in AD predigree
 
-1. 通常情况建议家系内选2~4个case，1~2个control；
-2. 若考虑de novo突变，则建议选择先证者及其父母；
-3. 若有所分析家系有准确的连锁定位区，则可选择更少的样本，有时只需要1个case；
+* Guideline for choosing samples in AD predigree:
 
 1. We suggest to sequenced 2~4 affected samples and 1~2 unaffected samples if possible;
 2. When a de novo mutation is being considered, we suggest to sequence the proband and his/her parents if possible;
 3. If there are positive results from linkage analysis, fewer samples are required to be sequenced, sometimes even 1 case is enough;
 
-* 常染色体隐性遗传家系样本选择原则：Guideline for choosing samples in AR predigree
 
-1. 通常情况建议家系内选1~3个case，1~2个control；
-2. 若考虑是复合杂合致病，建议选择较多的样本，如2~3case，1~2control；
-3. 若是近亲家系考虑纯合致病，可通过纯合子定位快速锁定到较小的区域，通常可以选择更少的样本，如1~2个case，0~1个control；
+* Guideline for choosing samples in AR predigree:
 
 1. We suggest to sequence 1~3 affected samples and 1~2 unaffected samples if possible;
 2. When compound heterozygous mutation is being considered, we suggest to sequenced more samples, like 2~3 affected individuals and 1~2 unaffected individuals;
 3. If the studying predigree is a consanguineous family, homozygosity mapping could be used to norrow down the searching space. In such circumstances, fewer samples are required to be sequenced, say 1~2 affected individuals and 0~1 unaffected individuals;
 
-* X连锁遗传家系样本选择原则： Guideline for choosing samples in X-linked predigree
 
-1. 如果能够确定为X连锁显性遗传病，则可以只选1-3个case；
-2. 优先选择患病男性作为case。原因：男性患者为X染色体的半合子，测序时X染色体上的SNP都是纯合SNP。而纯合SNP的假阳性率相比杂合SNP要低；
-3. 如果做过连锁定位，则可以只选1-2个case；
+* Guideline for choosing samples in X-linked predigree:
 
 1. 1~3 affected samples are enough if it is X-linked dominant inheritance;
-2. Affected males are prferrable to others;
+2. Affected males are preferable to others;
 3. 1~2 affected samples will be enough if there are results of linkage analysis;
 
-> 说明：
-> * 以上样本选择策略均是在样本数充足、研究经费充裕以及所选样本DNA可获得的情况下制定的，在实际操作时，则应根据实际情况，具体问题具体分析；
-> * 以上样本选择策略均只考虑单个家系内进行研究，如果要不同家系混合分析，需考虑疾病的异质性问题，尽量将表型一致的家系样本放到一起分析；
-> * 散发样本如果考虑de novo突变，建议选择患者及其父母进行测序；
 
 > Note
 > * Guidelines above are proposed given that there are enough samples, adequate fund and available DNA samples. However, researchers should choose practical strategy based on the specific questions;
-> * All samples choosing strategies above are for single predigree. If there are multiple predigrees, heterogeneity of the particular disease has to be taken into account. Samples with identical conditions are suggested to be analyzed together.
+> * Guidelines above are for single predigree. If there are multiple predigrees, heterogeneity of the particular disease has to be taken into account. Samples with identical conditions are suggested to be analyzed together.
 > * When considering de novo mutation in sporadic patients, we suggest to sequence the affected individual and his/her parents.
 
-* 样本选择小结
-
-|遗传方式|家系/疾病特点|样本选择建议|
-|----|----|----|
-|AD|通常情况|2~4个case，1~2个control|
-|AD|De novo|case, case normal parents|
-|AD|有定位区|1~2case|
-|AR|通常情况|1~3个case，1~2个control|
-|AR|复合杂合致病|2~3case，1~2control|
-|AR|近亲婚配，纯合致病|1~2个case，0~1个control|
-|XL|通常情况|1~3case|
-|XL|有定位区|1~2case|
 
 * Summary
 
@@ -170,36 +138,17 @@ Based on information collected from the preparation phase, choose appropriate sa
 |XL|Linkage analysis|1~2 cases|
 
 
-## 建库测序 Library construction and sequencing
-
-建库测序指对选定的家系样本进行高通量测序的过程，通常涉及捕获平台和测序平台的选择，目的是通过测序获得供下游信息分析使用的碱基序列数据。
-
+## Library construction and sequencing
 This phase refers to the process of sequencing samples from the very beginning. It involved with choosing capture platforms and sequencing platforms. The purpose is to provide data for downstream analysis.
 
-### 测序平台 Sequencing platforms
-
-测序平台主要指二代测序平台，通常有Illumina，Complete Genomics，Ion proton三个平台作为选择，每一个测序平台都有多款测序仪，不同的测序平台具有不同的特点，研究人员可以根据具体的项目情况进行选择。
-
+### Sequencing platforms
 Sequencing platforms here mainly refer to Illumina, Complete Genomics，and Ion proton. Each platform has several kinds of sequencers with its own characteristics. Researchers are encouraged to choose the proper sequencer based on the specific questions.
 
-### 捕获平台 Capture platforms
-
-捕获平台主要指全外显子捕获平台，通常有Agilent SureSelect_Human_All_Exon，BGI Exome， NimbleGen SeqCapEZ_Exome，三个平台作为选择。每个捕获平台都有多款捕获芯片，不同的捕获芯片具有不同的捕获区和性能，研究人员可以根据具体的项目情况进行选择。
-
+### Capture platforms
 Capture platforms here mainly refer to Agilent SureSelect_Human_All_Exon，BGI Exome, and NimbleGen SeqCapEZ_Exome. Each capture platform has several kinds of capture chips with different target regions. Researchers are encouraged to choose the proper capture chip based on the specific questions.
 
-## 信息分析 Bioinformatics analysis
-
-信息分析部分通常有自动化流程完成，包括比对处理，变异检测和注释，三个主要分析内容。信息分析的结果将作为筛选解读的对象，不同的流程具备不同的特点，其结果用于筛选和解读，存在效率上的差别。
-
-Bioinformatics analysis includes alignment, variant calling and annotation. It can be done automatically. Results from this phase are used for screening. Different pipelines have their own characteristics, and results from various pipelines might be a little bit different.
-
-> 说明：
-> BGI开发的单基因病分析流程适用于家系水平的单基因病致病基因发现研究，主要基于Illumina平台的人全外显子组测序或全基因组测序数据，通过序列比对，变异检测（包括SNP/InDel），注释筛选等分析过程，得到候选致病变异。具有以下特点：
-> * 流程封装了整个单基因病信息分析过程，提供了自动化的一键式操作；
-> * 流程整合多种比对、变异检测工具，提供高质量的变异结果；
-> * 流程适用于各种孟德尔遗传模式的家系分析，包括染色体显性遗传（AD），常染色体隐性遗传（AR），X染色体连锁遗传（XL）；
-> * 自主开发的筛选标签，使筛选过程更加高效便捷，可快速确定候选致病变异；
+## Bioinformatics analysis
+Basically, the bioinformatics analysis is a three step process, which includes alignment of the NGS data to a human genome reference followed by genetic variant calling from the post-alignment data and annotations of each varaints. It can be done automatically. Results produced by this phase are used for subsequent screening. Different pipelines have their own characteristics, and they usually show difference in efficiency when compared with each others.
 
 > Note
 
@@ -209,12 +158,13 @@ Bioinformatics analysis includes alignment, variant calling and annotation. It c
 > * Our pipeline can deal with AD, AR and X-linked diseases;
 > * With multiple in-house tags, screening procedure is efficient. This helps to locate the causative mutation；
 
-## 筛选解读 Screening and interpretation
+## Screening and interpretation
 
 筛选解读指基于医学遗传学基本理论和测序数据的特点，对变异信息进行一系列过滤，最终得到可能与所研究疾病相关的变异集，对这部分变异集进行证据搜集，结合患者临床表征，按照一定规则对变异的致病性进行判定，评估其与所研究家系的疾病或临床表型之间的关系的过程。筛选解读的结果将作为候选，通过进一步的验证进行确认。筛选解读时考虑的主要因素如下：
 
-Sreening and interpretation refer to several steps, including (1)a serial of filters on variants which will lead to a much smaller set of variants that may cause the studying disease; (2)collection of evidences that support each suspicious variant causing the disease; (3)evaluation of relationships between certain mutations with the clinical features of affected individuals; (4)further validation of the variants.
-For procedure of filtering, we suggest consider the following aspects:
+Sreening and interpretation refer to several steps, including (1)a serial of filters on variants which will lead to a much smaller set of variants that may have cause the studying disease; (2)collection of evidences that support each suspicious variant as the causative mutation; (3)evaluation of relationships between certain mutations with the clinical features of affected individuals; (4)further validation of the variants from genetics and functional aspects.
+
+For step(1), we suggest consider the following aspects:
 
 ### 群体罕见 Low prevalence
 
