@@ -59,7 +59,6 @@ Record clinical features of each affected individual faithfully. The purpose is 
 > * If researchers are experts for the studying disease, collaboration with professional medical organization will be a great help. Such cooperation will not only help researchers to understand the disease quickly, but also enable researchers to reach more predigrees of the same disease.
 
 ### Disease reviews
-
 Review the studying disease as much as possible. This includes but is not limited to, disease description,  population genetics (penetrance), molecular genetics, gene function, unsolved problems and ect. Such kinds of information are critical to the choice of strategy, screening and interpretation.
 
 > Note
