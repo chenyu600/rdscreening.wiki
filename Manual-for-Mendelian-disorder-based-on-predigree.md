@@ -13,7 +13,7 @@ The strategy for Mendelian disorder study based on predigree is illustrated in f
 ![research_strategy](http://i.imgur.com/PXLshej.png)
 
 ## Preparation
-    Preparation includes a serial of investigations. The purpose is to fully understand the predigree information and the studying disease, so that rational strategy can be designed. We suggest to start from the following aspects:
+Preparation includes a serial of investigations. The purpose is to fully understand the predigree information and the studying disease, so that rational strategy can be designed. We suggest to start from the following aspects:
 
 ### Predigree analysis 
 Draw predigree for the studying family and decide the mode of inheritance.
