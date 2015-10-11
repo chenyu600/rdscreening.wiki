@@ -159,91 +159,54 @@ Basically, the bioinformatics analysis is a three step process, which includes a
 > * With multiple in-house tags, screening procedure is efficient. This helps to locate the causative mutation；
 
 ## Screening and interpretation
-
-筛选解读指基于医学遗传学基本理论和测序数据的特点，对变异信息进行一系列过滤，最终得到可能与所研究疾病相关的变异集，对这部分变异集进行证据搜集，结合患者临床表征，按照一定规则对变异的致病性进行判定，评估其与所研究家系的疾病或临床表型之间的关系的过程。筛选解读的结果将作为候选，通过进一步的验证进行确认。筛选解读时考虑的主要因素如下：
-
 Sreening and interpretation refer to several steps, including (1)a serial of filters on variants which will lead to a much smaller set of variants that may have cause the studying disease; (2)collection of evidences that support each suspicious variant as the causative mutation; (3)evaluation of relationships between certain mutations with the clinical features of affected individuals; (4)further validation of the variants from genetics and functional aspects.
 
 For step(1), we suggest consider the following aspects:
 
-### 群体罕见 Low prevalence
-
-考虑单基因疾病发病率低，通常属于罕见病，其致病变异在正常群体中通常不携带或频率很低，所以在筛选单基因疾病候选变异时，可以过滤掉群体频率较高的变异。
-
+### Low prevalence
 Considering the low prevalence of Mendelian diseases, causative alleles are supposed to have pretty low frequency in the population. Therefore, filtering out variants with high frequency in various databases is a common practice.
 
-> 说明
-> * 通常推荐使用的低频阈值为小于等于0.005，即变异后的等位基因在群体中的携带率小于等于千分之五。需要注意的是，不同的疾病的发病率高低不同，可以基于调研的结果进行调整。设置为0.005时，如果是显性遗传，则发病率约为5/1,000；如果是隐性遗传，则发病率约为0.005的平方，即2.5/100,000。
-
 > Note
-> * The most frequently used threshold is 0.005. It means that the corresponding allele is less than five per thousand within certain population. However, different diseases have their own prevalence. Researchers are encouraged to modify this threshold based on the review information. If it is a disease of dominant inheritance, then threshold of 0.005 means that the prevalence is about 5/1,000. If it is a disease of recessive inheritance, then threshold of 0.005 means that the prevalence is square of 0.005, which is 2.5/100,000.
+> * The most frequently used threshold is 0.005. It means that the corresponding allele is less than five per thousand within certain population. However, different diseases have their own prevalence. Researchers are encouraged to modify this threshold based on reviews of the specific disease. If it is a disease of dominant inheritance, then threshold of 0.005 means that the prevalence is about 5/1,000. If it is a disease of recessive inheritance, then threshold of 0.005 means that the prevalence is square of 0.005, which is 2.5/100,000.
 
-### 功能影响 Functional impact
-考虑单基因疾病患者临床表征通常很严重，常会致死、致畸、致残，倾向于认为致病变异严重影响基因的转录或翻译过程，所以在筛选单基因疾病候选变异时，可以优先关注功能影响严重的变异，如transcript_ablation，splice_acceptor_variant，splice_donor_variant，stop_gained，frameshift_variant，stop_lost，missense_variant等。
-
+### Functional impact
 Considering the severe symptoms of Mendelian diseases, scientists are inclined to focus on mutations that have serious consequences on gene transcription and/or translation. Therefore, variants that cause severe functional impact, such as transcript_ablation，splice_acceptor_variant，splice_donor_variant，stop_gained，frameshift_variant，stop_lost，and missense_variant, can be researchers' first priority. 
-
-> 说明
-> * 通常将落在不同基因元件的变异注释成不同的功能影响，不同的工具注释出来的功能元件在命名上可能不一样，但主要的考虑和意义基本相同，具体使用时可以相互参考进行理解。如VEP工具会注释出三十多种不同的功能影响，从严重的transcript_ablation到无影响的intergenic_variant。
 
 > Note
 > * Variants within different genetic elements can cause various consequences. Tools like VEP can annotate ~30 kinds of consequences, ranging from the severe kinds like transcript_ablation to less serious kinds like intergenic_variant. Different tools may have different names for the same consequence. Researchers should understand the basic meaning of each consequence.
 
-### 家系分离 Cosegregation
-
-考虑单基因疾病的致病变异倾向于直接影响基因的表达，在一个家系内通常假设疾病完全外显，基因型和表型在家系中呈现共分离，即家系成员中的患者都携带致病基因型，正常人都不携带致病基因型。
-
+### Cosegregation
 Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a predigree. That is all affected family members are the disease genotype while the other members are not.
-
-> 说明
-> * 疾病的形成往往是复杂的，包括许多单基因疾病的发生也会受到各样的因素影响，而呈现出不同的疾病特点。单基因病分析应当考虑这些因素的影响，如不完全显性遗传，共显性遗传，遗传异质性，延迟显性，基因的多效性，外显率，表现度，遗传早现，同一基因可产生显性和隐性突变，遗传印记，从性遗传，限性遗传，X染色体失活，生殖腺嵌合，拟表型等。所以在研究具体的家系时，需要针对具体问题进行具体调研和探索。
 
 > Note
 > * Researchers should keep in mind that diseases are complicated. Even Mendelian diseases which are supposed to be caused by a single mutated gene, can be affected by various kinds of factors and present different characteristics. Factors like incomplete dominance, codominant inheritance, genetic heterogeneity, pleiotropy, incomplete penetrance, various expressivity, anticipation, imprinting, sex-influenced inheritance, sex-limited inheritance, X-Chromosome Inactivation, gonadal mosaicism, phenocopy and so on should be considered when studying Mendelian disease. Researchers should take specific strategy based on certain situations.
 
-### 先验预测 Hazard prediction
-
-考虑到致病变异由于导致某类疾病，通常使生物体的生存状态受到影响，在自然选择的过程中，理论上该致病变异会受到负选择导致对应的基因型频率降低。通过比较基因组的方法找到基因组上保守的区域，理论上认为这些区域功能上十分保守，受到很强的选择作用，一旦发生变异很可能致病。当前有许多生物信息学工具可以对变异进行有害性的预测，不同的工具有不同的特点，使用时需要根据实际情况参考使用。
-
-Generally speaking, conserved regions on genome refer to regions that are suffering from strong negative selection. Mutations within such regions are much more likely to cause diseases. There are various tools that predict the hazards caused by certain mutations based on conservation. Different tools have their own features. Researchers should use them based on the actual situations.
-
-> 说明
-> * 基于保守性的有害性预测方法，主要包括两种，一种是基于核酸序列的方法，工具有phastCons，GERP，phyloP等；一种是基于蛋白序列的方法，工具有SIFT，polyPhen等。新的工具不断出现，但需要注意的是，这类工具具有较高的假阳性和假阴性，使用时可以将结果作为标注进行参考，不建议直接用于过滤。
+### Hazard prediction
+Generally speaking, conserved regions on genome refer to regions that have been suffering from strong negative selection. Mutations within such regions are much more likely to cause diseases. There are various tools that predict the hazards caused by certain mutations based on conservation. Different tools have their own features. Researchers should use them based on the actual situations.
 
 > Note
-> * There are two major categories of hazards prediction tools. One is based on the conservation of nucleotide sequence, and the other is based on the conservation of protein sequence. Tools like phastCons，GERP，and phyloP belong to the former category, and tools like SIFT and polyPhen belong to the latter category. New tools continue to emerge, but they are all criticized for high false positive and false negative. Results from such tools should only treated as reference, but not as a filter criteria.
+> * There are two major categories of hazards prediction tools. One is based on the conservation of nucleotide sequences, and the other is based on the conservation of protein sequences. Tools like phastCons，GERP，and phyloP belong to the former category while tools like SIFT and polyPhen belong to the latter category. New tools continue to emerge, but they are all criticized for high false positive and false negative. Results from such tools should only be treated as consultations, but not as filter criteria.
 
-### 基因/变异解读 Interpretation
-基于以上医学遗传学考虑和测序数据的特点，通过一系列过滤，最终得到可能与所研究疾病相关的变异集，接下来需要对这部分变异集进行证据搜集，结合患者临床表征，按照一定规则对变异的致病性进行判定，评估其与所研究家系的疾病或临床表型之间的关系。推荐参考文献: [Guidelines for investigating causality of sequence variants in human disease]
-
-After performing previous filters, researchers now have a much smaller subset of variants that might cause the studying disease. Next step is to collect evidences that support remained variants causing the corresponding disease and evaluate the relationships between these variants with clinical features of affected individuals.See [Guidelines for investigating causality of sequence variants in human disease]
+### Interpretation
+After performing previous filters, researchers now have a much smaller subset of variants that might have cause the studying disease. Next step is to collect evidences that support each of them being the causative mutation and to evaluate the relationships between those candidates with clinical features of affected individuals. See [Guidelines for investigating causality of sequence variants in human disease]
 
 (http://www.nature.com/nature/journal/v508/n7497/abs/nature13127.html)
 
-> 说明
-> * 从基因水平和变异水平两个层面收集证据，考虑的因素和证据分类参考：
+> Note
 > * Evidence related to both the involving gene and variant should be collected:
 > ![解读](http://i.imgur.com/QagXajL.jpg)
 > ![解读证据分类](http://i.imgur.com/KPvgLGt.jpg)
 
-## 验证 Validation
-筛选解读的结果将作为候选，通过进一步的验证进行确认。验证需要对变异所在的基因和变异本身，从遗传学、生物信息学等角度加以考察，并结合相关实验，最终得出变异与功能（致病性）是否相关的结论。任何致病性方面的结论得出时都需要谨慎考虑。
+## Validation
+Both the candidated gene and variant itself need to be validated. Validations from genetics and gene function are needed. Functional validations are suggested to be done in terms of bioinformatics and experiments. Conclusion that certain mutation is the cause of a particular disease should be drawn with extra caution.
 
-Both the involving gene and variant itself need to be validated. Validations from genetics and gene function are needed. Functional validations are suggested to be done in terms of bioinformatics and experiments. Conclusion that certain mutation is the cause of a particular disease should be drawn with extra caution.
-
-### 遗传学验证 Genetic validation
-
-* 家系内验证
-* 其他家系或散发患者验证
-* 正常人验证
+### Genetic validation
 * Validation within the studying predigree
 * Validation within other predigrees or sporadic patients
 * Validation within unaffected populations
 
-
-### 功能验证 Functional validation
-
-* 生物信息学层面 Bioinformatics aspect
+### Functional validation
+*Bioinformatics aspect
 
 	1. 蛋白三维结构预测
 	1. Three-dimensional protein structure prediction
