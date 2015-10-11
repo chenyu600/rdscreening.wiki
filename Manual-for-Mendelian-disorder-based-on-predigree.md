@@ -206,18 +206,13 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 * Validation within unaffected populations
 
 ### Functional validation
-*Bioinformatics aspect
+* Bioinformatics aspect
 
-	1. 蛋白三维结构预测
 	1. Three-dimensional protein structure prediction
 
 
-* 生物学实验层面 Experimental aspect
+* Experimental aspect
 
-	1. 基因产物表达水平研究
-	2. 基因产物表达的空间研究
-	3. 基因互作或蛋白互作的研究
-	4. 动物模型
 	1. Gene expression profiling
 	2. Interaction between genes or with proteins
 	3. Animal models
