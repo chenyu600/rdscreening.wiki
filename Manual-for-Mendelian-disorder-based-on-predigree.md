@@ -19,14 +19,11 @@ Preparation includes a serial of investigations. The purpose is to fully underst
 Draw predigree for the studying family and decide the mode of inheritance.
 
 * Characteristics of autosomal dominant inheritance:
-
 1. Dominant traits are usually seen in multiple successive generations (sometimes there may be no affected individuals in cetain generations due to penetrance or late onset);
 2. Males and females are equally likely to be affected;
 3. Affected males and females suffer from similar severity of the disease;
-   
 
 * Characteristics of autosomal recessive inheritance:
-
 1. Affected individuals often have unaffected parents;
 2. Affected individuals are observed more frequently in offsprings of consanguineous union;
 3. Males and females are equally likely to be affected;
