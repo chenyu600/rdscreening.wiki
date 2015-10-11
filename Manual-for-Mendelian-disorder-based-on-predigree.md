@@ -23,7 +23,7 @@ Draw predigree for the studying family and decide the mode of inheritance.
 1. Dominant traits are usually seen in multiple successive generations (sometimes there may be no affected individuals in cetain generations due to penetrance or late onset);
 2. Males and females are equally likely to be affected;
 3. Affected males and females suffer from similar severity of the disease;
-4.
+4. 
 
 * Characteristics of autosomal recessive inheritance:
 
