@@ -19,11 +19,14 @@ Preparation includes a serial of investigations. The purpose is to fully underst
 Draw predigree for the studying family and decide the mode of inheritance.
 
 * Characteristics of autosomal dominant inheritance:
+
 1. Dominant traits are usually seen in multiple successive generations (sometimes there may be no affected individuals in cetain generations due to penetrance or late onset);
 2. Males and females are equally likely to be affected;
 3. Affected males and females suffer from similar severity of the disease;
 
+
 * Characteristics of autosomal recessive inheritance:
+
 1. Affected individuals often have unaffected parents;
 2. Affected individuals are observed more frequently in offsprings of consanguineous union;
 3. Males and females are equally likely to be affected;
@@ -31,20 +34,21 @@ Draw predigree for the studying family and decide the mode of inheritance.
 5. The number of affected individuals in non-consanguineous family is small. Sometimes it can only be one affected member;
 
 
-* Characteristics of X-linked dominant inheritance
+* Characteristics of X-linked dominant inheritance:
 
 1. There is no male-to-male transmission;
 2. Daughters of affected males usually show disease traits while sons do not;
 3. Sons and daughters of affected females are equally likely to be affected;
 4. Affected males often have earlier onset and more severe conditions than affected females;
 
-* Characteristics of X-linked recessive inheritance
+
+* Characteristics of X-linked recessive inheritance:
 
 1. There is no male-to-male transmission;
 2. Males are primarily affected in non-consanguineous union families;
 
 
-* Characteristics of Y-linked inheritance
+* Characteristics of Y-linked inheritance:
 
 1. There are only affected males;
 
@@ -55,7 +59,7 @@ Draw predigree for the studying family and decide the mode of inheritance.
 Record clinical features of each affected individual faithfully. The purpose is to pursuit an accurate diagnosis for each affected individual. This work also helps the follow-up interpretation.
 
 > Note
-> * If researchers are experts for the studying disease, collaboration with professional medical organization will be a great help. Such cooperation will not only help researchers to understand the disease quickly, but also enable researchers to reach more predigrees of the same disease.
+> * If researchers are not experts for the studying disease, collaboration with professional medical organization will be a great help. Such cooperation will not only help researchers to understand the disease quickly, but also enable researchers to reach more predigrees of the same disease.
 
 ### Disease reviews
 Review the studying disease as much as possible. This includes but is not limited to, disease description,  population genetics (penetrance), molecular genetics, gene function, unsolved problems and ect. Such kinds of information are critical to the choice of strategy, screening and interpretation.
@@ -65,8 +69,7 @@ Review the studying disease as much as possible. This includes but is not limite
 > * Databases like OMIM, LOVD, HGMD，ClinVar, professional databases and literatures are all good resources for review.
 
 ### Screening of known causative genes
-
-Screen known causative genes for the studying disease based on the previous reviews. If no mutations were found in known causative genes, then whole exome or whole genome sequencing is recommended. This strategy can avoid wasting fund and other cost. It also increases the chance to make scientific discovery.
+Screen known causative genes for the studying disease based on the previous reviews. If no mutations were found in known causative genes, then NGS is recommended. This strategy of performing NGS after screening can avoid wasting fund and other cost. It also increases the chance to make scientific discovery.
 
 * PCR + Sanger sequencing
 
