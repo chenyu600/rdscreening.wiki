@@ -128,14 +128,14 @@ Based on information collected from previous steps, choose appropriate samples t
 
 |Mode of inheritance|Predigree / other information|Guideline for sample choosing|
 |------|------|------|
-|AD|General|2~4 case, 1~2 control|
-|AD|De novo|case and his/her parents|
-|AD|Linkage analysis|1~2 cases|
-|AR|General|1~3 cases, 1~2 controls|
-|AR|Compound heterozygous|2~3 case, 1~2 controls|
-|AR|Consanguineous union|1~2 case, 0~1 controls|
-|XL|General|1~3 cases|
-|XL|Linkage analysis|1~2 cases|
+| AD |General|2~4 case, 1~2 control|
+| AD |De novo|case and his/her parents|
+| AD |Linkage analysis|1~2 cases|
+| AR |General|1~3 cases, 1~2 controls|
+| AR |Compound heterozygous|2~3 case, 1~2 controls|
+| AR |Consanguineous union|1~2 case, 0~1 controls|
+| XL |General|1~3 cases|
+| XL |Linkage analysis|1~2 cases|
 
 
 ## Library construction and sequencing
