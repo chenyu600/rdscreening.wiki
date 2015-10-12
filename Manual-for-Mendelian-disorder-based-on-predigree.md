@@ -152,14 +152,18 @@ Basically, the bioinformatics analysis is a three step process, which includes a
 
 > Note
 
-> Pipeline developed by BGI is designed for Mendelian disorder study based on predigree. It primarily performs alignment, variant calling (both SNPs and InDels), annotation and screening based on sequenced data of whole exome or whole genome from Illumina. Features of our pipeline are list below：
+> Pipeline developed by BGI is designed for Mendelian disorder study based on predigree. It primarily performs alignment, variant calling (both SNPs and InDels), annotation and screening based on data of whole exome or whole genome from Illumina. Features of our pipeline are list below：
 > * Our pipeline has packed the whole analysis procedure, offering simple one-button operation;
 > * Our pipeline integrates several mapping and variant calling tools, and provides users with high quality variants;
 > * Our pipeline can deal with AD, AR and X-linked diseases;
-> * With multiple in-house tags, screening procedure is efficient. This helps to locate the causative mutation；
+> * With multiple in-house tags, screening procedure is efficient. This helps to locate the causative mutations；
 
 ## Screening and interpretation
-Sreening and interpretation refer to several steps, including (1)a serial of filters on variants which will lead to a much smaller set of variants that may have cause the studying disease; (2)collection of evidences that support each suspicious variant as the causative mutation; (3)evaluation of relationships between certain mutations with the clinical features of affected individuals; (4)further validation of the variants from genetics and functional aspects.
+Sreening and interpretation refer to several steps, including 
+> (1)a serial of filters on variants which will lead to a much smaller set of variants that may have cause the studying disease; 
+> (2)collection of evidences that support each suspicious variant as the causative mutation; 
+> (3)evaluation of relationships between certain mutations with the clinical features of affected individuals;
+> (4)further validation of the variants from genetics and functional aspects.
 
 For step(1), we suggest consider the following aspects:
 
