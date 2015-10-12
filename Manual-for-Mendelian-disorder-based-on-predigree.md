@@ -160,10 +160,10 @@ Basically, the bioinformatics analysis is a three step process, which includes a
 
 ## Screening and interpretation
 Sreening and interpretation refer to several steps, including 
-> (1)a serial of filters on variants which will lead to a much smaller set of variants that may have cause the studying disease; 
-> (2)collection of evidences that support each suspicious variant as the causative mutation; 
-> (3)evaluation of relationships between certain mutations with the clinical features of affected individuals;
-> (4)further validation of the variants from genetics and functional aspects.
+* (1)a serial of filters on variants which will lead to a much smaller set of variants that may have cause the studying disease; 
+* (2)collection of evidences that support each suspicious variant as the causative mutation; 
+* (3)evaluation of relationships between certain mutations with the clinical features of affected individuals;
+* (4)further validation of the variants from genetics and functional aspects.
 
 For step(1), we suggest consider the following aspects:
 
