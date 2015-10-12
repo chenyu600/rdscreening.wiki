@@ -178,9 +178,6 @@ Considering the severe symptoms of Mendelian diseases, scientists are inclined t
 ### Cosegregation
 Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a predigree. That is all affected family members are the disease genotype while the other members are not.
 
-> Note
-> * Researchers should keep in mind that diseases are complicated. Even Mendelian diseases which are supposed to be caused by a single mutated gene, can be affected by various kinds of factors and present different characteristics. Factors like incomplete dominance, codominant inheritance, genetic heterogeneity, pleiotropy, incomplete penetrance, various expressivity, anticipation, imprinting, sex-influenced inheritance, sex-limited inheritance, X-Chromosome Inactivation, gonadal mosaicism, phenocopy and so on should be considered when studying Mendelian disease. Researchers should take specific strategy based on certain situations.
-
 ### Hazard prediction
 Generally speaking, conserved regions on genome refer to regions that have been suffering from strong negative selection. Mutations within such regions are much more likely to cause diseases. There are various tools that predict the hazards caused by certain mutations based on conservation. Different tools have their own features. Researchers should use them based on the actual situations.
 
@@ -243,17 +240,16 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 
 * Recommended manipulations
 
-1. Use the built-in filter of Excel to gain variants of specific variant type by filtering on `VarType`
-2. Use the built-in filter of Excel to gain variants that located on specific chromosomes by filtering on `CHR`
-3. Use the built-in filter of Excel to gain variants on specific position by filtering on `POS` 
-4. Use the built-in filter of Excel to gain variants with specific identifiers by filtering on `ID`
-
+1. Use the built-in filter of Excel to gain variants of specific variant type by filtering on `VarType`.
+2. Use the built-in filter of Excel to gain variants that located on specific chromosomes by filtering on `CHR`.
+3. Use the built-in filter of Excel to gain variants on specific position by filtering on `POS`.
+4. Use the built-in filter of Excel to gain variants with specific identifiers by filtering on `ID`.
 ![位置和变异信息](http://i.imgur.com/K79ez7y.gif)
 
 > Note
-> * Our pipeline only consider the position of the corresponding variant but not the allele type when trying to present the identifiers in `ID`. If it is a InDel, then a identifier will be presented as long as its position located within the InDel regions;
+> * Our pipeline only consider positions of corresponding variants but not the `ALT` when trying to present the identifiers in `ID`. If it is a InDel, then a identifier will be presented as long as its position located within the InDel regions;
 > * Genotype in the candidate list follows the VCF format. The allele values are 0 for the reference allele (what is in the `REF`), 1 for the allele listed in ALT, 2 for the second allele list in `ALT` and so on. If a call cannot be made for a sample at a given locus, '.' is specified for each missing allele;
-> * There will be several records for a certain position if more than one alternate is found (Comma separated list of alternate non-reference alleles in the `ALT`);
+> * There will be several records for a certain position if more than one alternate is found (comma separated list of alternate non-reference alleles in the `ALT`);
 
 #### Allele frequency in various databases
 
@@ -268,7 +264,7 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 
 |Column|Explanation|
 |:----:|----|
-|\# of databases (AF>0.005) |Number of databases in which the allele (present ahead) frequency is >0.005. We used 10 databases (both public and in-house databases) in our pipeline. If no frequency is available, it will present '-1' in the corresponding column.|
+|\# of databases (AF>0.005) |Number of databases in which the allele (present ahead) frequency is >0.005. We used 10 databases (both public and in-house databases) in our pipeline. If no frequency is available, '-1' will be presented  in the corresponding column.|
 |KG|Public database, ~2500 WES/WGS|
 |ESP|Public database, ~6500 WES|
 |PVFD|BGI in-house database, ~1000 WES/WGS|
@@ -282,21 +278,20 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 
 * Recommended manipulations
 
-1. Quick filter：Fliter out records with >N `# of databases(AF>0.005)`. N could be 0,1,2,3;
+1. Quick filter：Fliter out records with >N `# of databases(AF>0.005)`. N could be 0,1,2,3.
 2. Advanced filter：Use different thresholds for different databases. The most frequently used threshold is 0.005. Researchers are encouraged to modify the threshold based on the prevalence of the studying disease.
-
 ![群体频率数据库](http://i.imgur.com/5vBh7f5.gif)
 
-#### BGI内部芯片信息 BGI in-house capture chips
-* 实例 Example
+#### BGI in-house capture chips databases
+* Example
 
 |SureSelect_Human_All_Exon_V1|SureSelect_Human_All_Exon_V2|SureSelect_Human_All_Exon_50Mb|SureSelect_Human_All_Exon_V4|SureSelect_Human_All_Exon_V4+UTRs|SeqCapEZ_Exome_v2.0|SeqCapEZ_Exome_v3.0|
 |----|----- | ----| ----|----- | ----| ----|
 |19|702|274|21|6|643|48|
 
-* 列说明 Explanations
+* Explanations
 
-|信息列|芯片厂商|芯片大小|BGI内部样本数|
+|Column|Capture Platforms|Capture chips|\# samples|
 |:----: |----|----|----|
 |SureSelect_Human_All_Exon_V1|Agilent|38.00Mbp|71|
 |SureSelect_Human_All_Exon_V2|Agilent|44.00Mbp|1103|
@@ -306,39 +301,23 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 |SeqCapEZ_Exome_v2.0|NimbleGen|44.1Mbp|1026|
 |SeqCapEZ_Exome_v3.0|NimbleGen|64Mbp|82|
 
-|Column|Capture Platforms|Capture chips|Samples|
-|:----: |----|----|----|
-|SureSelect_Human_All_Exon_V1|Agilent|38.00Mbp|71|
-|SureSelect_Human_All_Exon_V2|Agilent|44.00Mbp|1103|
-|SureSelect_Human_All_Exon_50Mb|Agilent|50.00Mbp|390|
-|SureSelect_Human_All_Exon_V4|Agilent|51.00Mbp|27|
-|SureSelect_Human_All_Exon_V4+UTRs|Agilent|71.00Mbp|7|
-|SeqCapEZ_Exome_v2.0|NimbleGen|44.1Mbp|1026|
-|SeqCapEZ_Exome_v3.0|NimbleGen|64Mbp|82|
+* Recommended manipulations
 
-* 推荐筛选操纵 Recommended manipulations
-	
-	1.  针对不同的芯片选择阈值进行筛选，留下符合条件的记录，推荐阈值20，即留下小于等于20的记录
-	1.  Choose different thresholds for various capture chips. Threshold of 20 is a regular threshold.
+1.  Choose different thresholds for various capture chips. Threshold of 20 is a regular choice
 ![BGI内部芯片信息](http://i.imgur.com/rLMjhbG.gif)
 
-> 备注
-> * 当过滤掉群体高频的位点后，BGI内部芯片信息主要用于去除系统假阳性变异，如果某变异在群体中罕见，却在内部芯片样本中比很高，则倾向于认为该变异是系统假阳性，建议过滤掉
-> * BGI内部芯片信息仅供非盈利合作项目使用
 > Note
-> * In-house capture chips information are used to get rid of system error. Suppose that a variant is of low frequency in population, but frequently detected by NGS, then we are inclined to consider it as a system error which should be filtered out.
-> * In-house capture chips information are only used in non-profit projects.
+> * In-house capture chips databases are used to get rid of system error. Suppose that a variant is of low frequency in population, but frequently detected by NGS, then we are inclined to consider it as a system error rather than a variant.
+> * In-house capture chips databases are only used in non-profit projects.
 
-#### 有害性预测 Hazard prediction
-* 实例 Example
+#### Hazard prediction
+* Example
 
 |\# of tools (predicted harmful or conserved)|SIFT|PolyPhen2_HDIV|PolyPhen2_HVAR|LRT|MutationTaster|MutationAssessor|FATHMM|GERP_plus|PhyloP|SiPhy|Gerp|PhastCons|GWAWA|
 |----|----|----|----|----|----|----|----|----|----|----|----|----|-----|
 |6|0.03|0.979|0.92|0.000074|0|4.06|2.16|3.74|0.783|11.0086|3.74|0.997|0.42|
  
-
-* 说明 Explanations
-
+* Explanations
 
 |Column|Explanation|
 |----|:----|
@@ -357,22 +336,20 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 |PhastCons|Deleterious(>0.6)|
 |GWAWA|-|
 
-* 推荐筛选操纵 Recommended manipulations
-	1. 快速筛选：过滤掉`# of tools (predicted harmful or conserved)`小于N的记录，则剩下的变异在后续13个预测工具中 至少有N个工具预测有害,建议N可以是0，为避免假阴性，不推荐进行筛选，可作为标注信息供查看；
-	2. 精确筛选：根据每种工具的阈值进行筛选，为避免假阴性，不推荐进行筛选，可作为标注信息供查看；
-	1. Quick filter：Filter out records with <N `# of tools (predicted harmful or conserved)`. N could be 0. Since hazard prediction tools have high false positive and high false negative, we suggest to use the information as a reference, but not as a criterion of filter.
-	2. Advanced filter: Use different thresholds for various tools. Since hazard prediction tools have high false positive and high false negative, we suggest to use the information as a reference, but not as a criterion of filter.
+* Recommended manipulations
+
+1. Quick filter：Filter out records with <N `# of tools (predicted harmful or conserved)`. Since hazard prediction tools have high false positive and high false negative, we suggest to use the information as a reference, but not as a criterion of filter. Therefore, N could be 0.
+2. Advanced filter: Use different thresholds for various tools. Since hazard prediction tools have high false positive and high false negative, we suggest to use the information as a reference, but not as a criterion of filter.
 ![有害性预测](http://i.imgur.com/y2rLocY.gif)
 
-#### 基因水平相关注释 Annotations for genes
-* 实例 Example
+#### Annotations for genes
+* Example
 
 |OMIM|GeneTag|GO_BP|GO_MF|GO_CC|KEGG_Pathway|Proteins_Expression_profiles_of_Normal_Tissue|
 |----|----- | ----| ----|----- | ----| ----|
 |Neutrophilia, hereditary, 162830 (3)|novel|GO:0006952,defense response\|GO:0007155,cell adhesion\|GO:0007165,signal transduction	|GO:0004872,receptor activity\|GO:0004896,cytokine receptor activity|GO:0005576,extracellular region\|GO:0005886,plasma membrane\|GO:0005887,integral to plasma membrane	|hsa04060,Cytokine-cytokine receptor interaction\|hsa04630,Jak-STAT signaling pathway\|hsa04640,Hematopoietic cell lineage\|hsa05200,Pathways in cancer|"ENSG00000119535" "skin 2" "epidermal cells" "Not detected" "APE" "Supportive"|
 
-
-* 列说明 Explanations
+* Explanations
 
 |Column|Explanation|
 |----|----|
@@ -384,36 +361,30 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 |KEGG||
 |[The Human Protein Atlas](http://www.proteinatlas.org/about/download)||
 
-* 推荐筛选操纵 Recommended manipulations
+* Recommended manipulations
 
-	1. 如果关注该疾病的已知致病基因，通过筛选`Genetag`，选择`Known`获得，注意该疾病已知致病基因是通过前期调研阶段获得
-	2. 如果关注OMIM上有信息的基因，通过筛选`OMIM`列有信息的记录
-	3. 如果关注特定组织上蛋白表达的基因，通过筛选`The Human Protein Atlas`列有信息的记录
-	4. 如果关注基因在GO或KEGG的信息，通过查看GO、KEGG对应列的信息
-	1. Use the built-in filter of Excel to view variants in known causative genes by tag 'Known' in `Genetag`. HGNC symbol of known causative genes should be provided to the pipeline before start bioinformatics analysis.
-	2. If you are interested in genes with information in OMIM, perform filter on `OMIM`.
-	3. If you are interested in genes expressed in certain tissue, perform filter on `The Human Protein Atlas`.
-	4. If you are interested in genes with GO or KEGG annotation, perform filter on the corresponding columns.
+1. Use the built-in filter of Excel to view variants in known causative genes by tag 'Known' in `Genetag`. HGNC symbol of known causative genes should be provided to the pipeline before start bioinformatics analysis.
+2. If you are interested in genes with information in OMIM, perform filter on `OMIM`.
+3. If you are interested in genes expressed in certain tissue, perform filter on `The Human Protein Atlas`.
+4. If you are interested in genes with GO or KEGG annotation, perform filter on the corresponding columns.
 ![基因水平相关注释](http://i.imgur.com/tBI2Jhx.gif)
 
-#### 转录本相关注释 Annotations for transcripts
-由于可变剪切，一个基因通常会有多个转录本（平均10个），变异落在不同转录本上产生的功能影响会有所不同，因此注释时转录本的选择将影响分析的结果。为了尽量避免假阴性，同时兼顾转录本选择的可靠性，候选列表中给出了两种转录本的信息；第一种是功能最有害的转录本，第二种是权威转录本。
-
+#### Annotations for transcripts
 Due to alternative splicing, there may be several transcripts for a single gene. The same variant within different transcripts might have different consequence. For each variant our pipeline offers annotations for two transcripts that contains the corresponding variant. One is the transcript whose function was most affected by the mutation and the other is the canonical transcript of the gene defined by Ensembl.
 
-* 实例 Example
+* Example
 
 |CLIN_SIG|IMPACT|Consequence|HGNC(SYMBOL)|Feature|BIOTYPE|HGVSc|HGVSp|EXON|INTRON|DOMAINS|SWISSPROT|TREMBL|UNIPARC|SIFT|PolyPhen|
 |----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|
 |.|MED:11|missense_variant|EPHA2|ENST00000358432|protein_coding|ENST00000358432.5:c.71C>T|ENSP00000351209.5:p.Ala24Val|'1/17'|'.'|Low_complexity_(Seg):Seg&Cleavage_site_(Signalp):Sigp&PIRSF_domain:PIRSF000666|EPHA2_HUMAN|Q96HF4_HUMAN&Q8IZL0_HUMAN|UPI00000731AB|tolerated(0.56)|possibly_damaging(0.75)|
 
 
-* 列说明 Explanations
+* Explanations
 
 |Annotation|Explanation|
 |----|----|
 |CLIN_SIG|clinical significance of variant from dbSNP; It should be one of the following value [unknown, untested, non-pathogenic, probable-non-pathogenic, probable, pathogenic, pathogenic, drug-response, histocompatibility, other];|
-|IMPACT|impact of variant, ranging from 1 to 25, with "1" meaning the most serious impact to the function|
+|IMPACT|impact of variant, ranging from 1 to 34, with "1" meaning the most serious impact to the function|
 |Consequence|Consequence: consequence type of the corresponding variation, detailed information please refer to  [VEP consequences](http://asia.ensembl.org/info/genome/variation/predicted_data.html#consequences)|
 |HGNC(SYMBOL)|gene symbol from HGNC| 
 |Feature|Ensembl stable ID of feature|
@@ -429,28 +400,22 @@ Due to alternative splicing, there may be several transcripts for a single gene.
 |SIFT|prediction and/or score from hazard prediction tools of SIFT|
 |PolyPhen|prediction and/or score from hazard prediction tools of PolyPhen|
 
-* 推荐筛选操纵 Recommended manipulations
+* Recommended manipulations
 
-	1. 基于最有害转录本进行筛选
-	2. IMPACT根据功能影响的有害性程度从1到34进行了编码，非常直观的，推荐根据IMPACT列进行筛选，优先考虑功能影响较严重的变异
-	3. 注释给出转录本对应的SIFT、PolyPhen的预测，建议参考但不建议过滤
-	4. 权威转录本也可作以上筛选，为了避免假阴性，不建议做过滤，得到较少候选后可比较各转录本信息进行详细解答
-	5. 其他信息如HGVS、Exon、Intron、DOMAINS等更详细的描述了变异或提供了在蛋白层面进一步解读的ID，可供参考
-	1. Filter based on transcript whose function was affected.
-	2. Filter based on values in `IMPACT`; Values ranges from 1 to 34, with "1" meaning the most serious impact to the function.
-	3. Use prediction from SIFT and PolyPhen as a guideline.
-	4. Filter based on canonical transcript.
-	5. Use information such as HGVS, Exon, Intron, and DOMAINS as guideline.	
+1. Filter based on information of the transcript whose function was mostly affected.
+2. Values in `IMPACT` ranges from 1 to 34, with "1" meaning the most serious impact to the function.
+3. Use prediction from SIFT and PolyPhen as references.
+4. Filter based on information of the canonical transcript.
+5. Use information such as HGVS, Exon, Intron, and DOMAINS as references.	
 ![转录本相关注释](http://i.imgur.com/5TJItwT.gif)
 
-#### 质控相关信息 Quality control
+#### Quality control
 |Filter|
 |:----:|
 |ACC,TR,PASS|
 |ACC,TR,VQSRTrancheSNP99.00to99.90|
 
-
-* 域说明 Explanations
+* Explanations
 
 |Field|Explanation|Values|
 |----|----|----|
@@ -458,36 +423,25 @@ Due to alternative splicing, there may be several transcripts for a single gene.
 |Concordance|We apply two variants calling strategies in our pipeline. The first is the common practice of using GATK HaplotypeCaller, and the second one is to call variants on cohorts of samples using the HaplotypeCaller in GVCF mode. There are discrepancies between the results from these two calling strategies. Since being unable to tell which is correct by now, we use the first filed in this column to indicate whether the two results are concordant. "ACC" means results from the two calling strategies are concordant, while "DIFF" means the opposite|ACC, DIFF|
 |GATK filters|whether the corresponding variant has passed the GATK Variant Quality Score Recalibration(VQSR). Only the tag "PASS" means the variant is reliable according to the recalibration processure. However, there are false positive and false negative.|PASS, LowQual, VQSRTrancheSNP99.00to99.90, VQSRTrancheINDEL99.00to99.90, VQSRTrancheSNP99.90to100.00, VQSRTrancheINDEL99.90to100.00|
 
-* 推荐筛选操纵 Recommended manipulations
+* Recommended manipulations
 
 	1. 对于Exome测序通常会获得芯片所设计探针覆盖的区域以及探针周边部分扩展区的数据，探针覆盖的区域通常就是我们说的目标区，这部分的测序深度通常较好，扩展区的数据也建议尽量利用，但深度或质量通常没有目标区好
 	2. 对于同样的区域，不同的变异检测方法或工具可能得到不同的分型结果，流程处理过程中已经对这部分结果进行了调整，但不一定都能调整正确，分析时如果遇到不一致的记录需要注意，可通过sanger测序进行确认
 	3. 流程使用GATK进行VQSR分析时，基于模型对每个位点进行了矫正，通过模型矫正的位点质量值较高，可优先考虑
 	1. Target regions refer to those that are covered exactly by the designed probes. Generally speaking, such regions should have been well-sequenced. Flanking regions refers to +/-200bp around each target regions. Though flanking regions might not sequenced as well as the target regions, it is recommended to make best use of it.
 	2. Different variant calling tools might produce different genotypes for the same position. Our pipeline will perform modification when there is discrepancy. However, not all modification are correct. It can only be validated by Sanger sequencing.
-	3. Our pipeline perform GATK VQSR which use Gaussian model to find variants with high confidence. Variants with "PASS" are treated as reliable.
-
+	3. Our pipeline perform GATK VQSR which use Gaussian model to score variant quality for filtering purposes. Variants with "PASS" are treated as reliable.
 ![质控相关注释](http://i.imgur.com/ywVfKDG.gif)
 
-#### 家系分离信息 Cosegregation
+#### Cosegregation
 
-* 实例 Example
+* Example
 
 |AD|AR|XL|
 |----|----|----|
 |AD:YY:2:3:0|AR:YN:0:3:0|XL:YN:0:0:0|
 
-* 域说明 Explanations
-
-
-|信息域|说明|取值范围|
-|----|----|----|
-|遗传模式||AD/AR/XL/Compound Heterozygous
-|是否有明确分型||Y/N|
-|是否共分离||Y/N|
-|case分离的数据||大于等于0, 小于等于case样本数|
-|control分离的数目||大于等于0, 小于等于control样本数|
-|unknown表型的数目||大于等于0, 小于等于未知表型样本数|
+* Explanations
 
 |Field|Explanation|Value|
 |----|----|----|
@@ -498,21 +452,19 @@ Due to alternative splicing, there may be several transcripts for a single gene.
 |Number of controls that fit cosegregation||[0, #controls]|
 |Number of individuals with unknown phenotype that fit cosegregation||[0, #individuals with unknown phenotype]|
 
-* 推荐筛选操纵 Recommended manipulations
+* Recommended manipulations
 
-	考虑单基因疾病的致病变异倾向于直接影响基因的表达，在一个家系内通常假设疾病完全外显，基因型和表型在家系中呈现共分离，即家系成员中的患者都携带致病基因型，正常人都不携带致病基因型。如下图所示家系为近亲家系，AR遗传模式，2个case，3个control，则优先选择对应遗传模式下共分离的记录：`AR:YY:3:2:0`或`AR:NY:3:2:0`，其中`AR:NY:3:2:0`中的N表示在该位点存在样本没有明确分型（可能是深度不够），但有分型的样本都共分离，为了避免假阴性建议留下作为候选
-
-Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a predigree. That is affected family members are all disease caused genotype while unaffected family members are not. Figure below show how to filter based on cosegregation when the studying disease is AR inheritance. There are 2 affected samples (cases) and 3 unaffected samples (controls). It is recommended to keep records that are following the AR inheritance, that is AR:YY:3:2:0.
+Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a predigree. That is affected family members are all disease caused genotype while unaffected family members are not. Figure below show how to filter based on cosegregation when the studying disease is AR inheritance. There are 2 affected samples (cases) and 3 unaffected samples (controls). "AR:YY:2:3:0" means that 2 cases and 3 controls have been successfully be genotyped at the corresponding position, and all of their genotypes follow the cosegregation. Records with such tags should be kept for further investigation. "AR:NY:2:2:0" indicates 1 control has not been genotyped. However, samples that have been genotyped follow the cosegregation. Variants like these kind should also be kept to avoid false negative. Sanger sequencing can be a remedy when NGS and bioinformatics analysis fail to genotype samples.
 ![家系分离信息](http://i.imgur.com/a3ZQdqF.gif)
 
-#### 样本信息 Detailed sample information
-* 实例 Example
+#### Detailed sample information
+* Example
 
 |Detail_INFO_Format|detail-case-1|detail-case-2|detail-control-3|detail-control-4|detail-control-5|case-1|case-2|control-3|control-4|control-5|
 |----|----|----|----|----|----|----|----|----|----|----|
 |BGI_GD:DNM:SL_GT:ROH:FL_GT:AD:GQ|'d(M-P)\|d(P-M):DNM-FP:0/1:ROH-lt5M:0/1:2,6:45'|'d(M-P)\|d(P-M):DNM-FP:0/1:ROH-lt5M:0/1:7,3:86'|'gd-unknown:DNM-unknown:0/0:ROH-lt5M:0/0:11,0:21'|'gd-unknown:DNM-unknown:0/0:ROH-lt5M:0/0:6,0:.'|'g(B-N):DNM-unknown:0/0:ROH-Unkown:0/0:7,0:21'|'0/1'|'0/1'|'0/0'|'0/0'|'0/0'|
 
-* 域说明 Explanation
+* Explanation
 
 |Field|Explanation|Value|
 |----|----|----|
