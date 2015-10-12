@@ -156,7 +156,7 @@ Basically, the bioinformatic analysis is a three step process, which includes al
 > * Our pipeline has packed the whole analysis procedure, offering simple one-button operation;
 > * Our pipeline integrates several mapping and variant calling tools, and provides users with high quality variants;
 > * Our pipeline can deal with AD, AR and X-linked diseases;
-> * With multiple in-house tags, screening procedure is efficient. This helps to locate the causative mutations；
+> * With multiple in-house tags, screening procedure is efficient. This helps to identify the causative mutations；
 
 ## Screening and interpretation
 Sreening and interpretation refer to several steps, including 
