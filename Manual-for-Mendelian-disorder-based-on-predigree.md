@@ -8,7 +8,7 @@
 
 ---
 
-The strategy for Mendelian disorder study based on predigree is illustrated in figure below. There are five phases, including preparation, library construction and sequencing, bioinformatics analysis, screening and validation. Work for each phase is equally important. Detailed instructions for each phase is shown below.
+The strategy for Mendelian disorder study based on predigree is illustrated in figure below. There are five phases, including preparation, library construction and sequencing, bioinformatic analysis, screening and validation. Work for each phase is equally important. Detailed instructions for each phase is shown below.
 
 ![research_strategy](http://i.imgur.com/PXLshej.png)
 
@@ -65,7 +65,7 @@ Record clinical features of each affected individual faithfully. The purpose is 
 Review the studying disease as much as possible. This includes but is not limited to, disease description,  population genetics (penetrance), molecular genetics, gene function, unsolved problems and ect. Such kinds of information are critical to the choice of strategy, screening and interpretation.
 
 > Note
-> * Accumulation of the disease information is highly recommended. 
+> * Accumulation of the disease information is highly recommended; 
 > * Databases like OMIM, LOVD, HGMD，ClinVar, professional databases and literatures are all good resources for review.
 
 ### Screening of known causative genes
@@ -147,8 +147,8 @@ Sequencing platforms here mainly refer to Illumina, Complete Genomics，and Ion 
 ### Capture platforms
 Capture platforms here mainly refer to Agilent SureSelect_Human_All_Exon，BGI Exome, and NimbleGen SeqCapEZ_Exome. Each capture platform has several kinds of capture chips with different target regions. Researchers are encouraged to choose the proper capture chip based on the specific questions.
 
-## Bioinformatics analysis
-Basically, the bioinformatics analysis is a three step process, which includes alignment of the NGS data to a human genome reference followed by genetic variant calling from the post-alignment data and annotations of each varaints. It can be done automatically. Results produced by this phase are used for subsequent screening. Different pipelines have their own characteristics, and they usually show difference in efficiency when compared with each others.
+## Bioinformatic analysis
+Basically, the bioinformatic analysis is a three step process, which includes alignment of the NGS data to a human genome reference followed by genetic variant calling from the post-alignment data and annotations of each varaints. It can be done automatically. Results produced by this phase are used for subsequent screening. Different pipelines have their own characteristics, and they usually show difference in efficiency when compared with each others.
 
 > Note
 
@@ -199,7 +199,7 @@ http://www.nature.com/nature/journal/v508/n7497/abs/nature13127.html
 > ![解读证据分类](http://i.imgur.com/KPvgLGt.jpg)
 
 ## Validation
-Both the candidated gene and variant itself need to be validated. Validations from genetics and gene function are needed. Functional validations are suggested to be done in terms of bioinformatics and experiments. Conclusion that certain mutation is the cause of a particular disease should be drawn with extra caution.
+Both the candidated gene and variant itself need to be validated. Validations from genetics and gene function have to be performed. Functional validations are suggested to be done in terms of bioinformatics and experiments. Conclusion that certain mutation is the cause of a particular disease should be drawn with extra caution.
 
 ### Genetic validation
 * Validation within the studying predigree
@@ -207,7 +207,7 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 * Validation within unaffected populations
 
 ### Functional validation
-* Bioinformatics aspect
+* Bioinformatic aspect
 
 1. Three-dimensional protein structure prediction
 
@@ -244,9 +244,9 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 
 * Recommended manipulations
 
-1. Use the built-in filter of Excel to gain variants of specific variant type by filtering on `VarType`.
-2. Use the built-in filter of Excel to gain variants that located on specific chromosomes by filtering on `CHR`.
-3. Use the built-in filter of Excel to gain variants on specific position by filtering on `POS`.
+1. Use the built-in filter of Excel to gain variants of specific variant type by filtering on `VarType`;
+2. Use the built-in filter of Excel to gain variants that located on specific chromosomes by filtering on `CHR`;
+3. Use the built-in filter of Excel to gain variants on specific position by filtering on `POS`;
 4. Use the built-in filter of Excel to gain variants with specific identifiers by filtering on `ID`.
 
 ![位置和变异信息](http://i.imgur.com/K79ez7y.gif)
@@ -254,7 +254,7 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 > Note
 > * Our pipeline only consider positions of corresponding variants but not the `ALT` when trying to present the identifiers in `ID`. If it is a InDel, then a identifier will be presented as long as its position located within the InDel regions;
 > * Genotype in the candidate list follows the VCF format. The allele values are 0 for the reference allele (what is in the `REF`), 1 for the allele listed in ALT, 2 for the second allele list in `ALT` and so on. If a call cannot be made for a sample at a given locus, '.' is specified for each missing allele;
-> * There will be several records for a certain position if more than one alternate is found (comma separated list of alternate non-reference alleles in the `ALT`);
+> * There will be several records for a certain position if more than one alternate is found (comma separated list of alternate non-reference alleles in the `ALT`).
 
 #### Allele frequency in various databases
 
@@ -298,7 +298,7 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 * Explanations
 
 |Column|Capture Platforms|Capture chips|\# samples|
-|:----: |----|----|----|
+|:-----: |:-----:|:-----:|:-----:|
 |SureSelect_Human_All_Exon_V1|Agilent|38.00Mbp|71|
 |SureSelect_Human_All_Exon_V2|Agilent|44.00Mbp|1103|
 |SureSelect_Human_All_Exon_50Mb|Agilent|50.00Mbp|390|
@@ -371,7 +371,7 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 
 * Recommended manipulations
 
-1. Use the built-in filter of Excel to view variants in known causative genes by tag 'Known' in `Genetag`. HGNC symbol of known causative genes should be provided to the pipeline before start bioinformatics analysis.
+1. Use the built-in filter of Excel to view variants in known causative genes by tag 'Known' in `Genetag`. HGNC symbol of known causative genes should be provided to the pipeline before start bioinformatic analysis.
 2. If you are interested in genes with information in OMIM, perform filter on `OMIM`.
 3. If you are interested in genes expressed in certain tissue, perform filter on `The Human Protein Atlas`.
 4. If you are interested in genes with GO or KEGG annotation, perform filter on the corresponding columns.
@@ -462,7 +462,7 @@ Due to alternative splicing, there may be several transcripts for a single gene.
 
 * Recommended manipulations
 
-Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a predigree. That is affected family members are all disease caused genotype while unaffected family members are not. Figure below show how to filter based on cosegregation when the studying disease is AR inheritance. There are 2 affected samples (cases) and 3 unaffected samples (controls). "AR:YY:2:3:0" means that 2 cases and 3 controls have been successfully be genotyped at the corresponding position, and all of their genotypes follow the cosegregation. Records with such tags should be kept for further investigation. "AR:NY:2:2:0" indicates 1 control has not been genotyped. However, samples that have been genotyped follow the cosegregation. Variants like these kind should also be kept to avoid false negative. Sanger sequencing can be a remedy when NGS and bioinformatics analysis fail to genotype samples.
+Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a predigree. That is affected family members are all disease caused genotype while unaffected family members are not. Figure below show how to filter based on cosegregation when the studying disease is AR inheritance. There are 2 affected samples (cases) and 3 unaffected samples (controls). "AR:YY:2:3:0" means that 2 cases and 3 controls have been successfully be genotyped at the corresponding position, and all of their genotypes follow the cosegregation. Records with such tags should be kept for further investigation. "AR:NY:2:2:0" indicates 1 control has not been genotyped. However, samples that have been genotyped follow the cosegregation. Variants like these kind should also be kept to avoid false negative. Sanger sequencing can be a remedy when NGS and bioinformatic analysis fail to genotype samples.
 
 ![家系分离信息](http://i.imgur.com/a3ZQdqF.gif)
 
