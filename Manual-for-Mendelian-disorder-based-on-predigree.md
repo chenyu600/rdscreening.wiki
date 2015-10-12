@@ -13,7 +13,7 @@ The strategy for Mendelian disorder study based on predigree is illustrated in f
 ![research_strategy](http://i.imgur.com/PXLshej.png)
 
 ## Preparation
-Preparation includes a serial of investigations. The purpose is to fully understand the predigree information and the studying disease, so that rational strategy can be designed. We suggest to start from the following aspects:
+Preparation basically includes a serial of investigations. The purpose is to fully understand the predigree information and the studying disease, so that rational strategy can be designed. We suggest to start from the following aspects:
 
 ### Predigree analysis 
 Draw predigree for the studying family and decide the mode of inheritance.
@@ -31,7 +31,7 @@ Draw predigree for the studying family and decide the mode of inheritance.
 2. Affected individuals are observed more frequently in offsprings of consanguineous union;
 3. Males and females are equally likely to be affected;
 4. Affected males and females suffer from similar severity of the disease;
-5. The number of affected individuals in non-consanguineous family is small. Sometimes it can only be one affected member;
+5. The number of affected individuals in non-consanguineous family is small. Sometimes there can be only one affected member;
 
 
 * Characteristics of X-linked dominant inheritance:
@@ -45,15 +45,15 @@ Draw predigree for the studying family and decide the mode of inheritance.
 * Characteristics of X-linked recessive inheritance:
 
 1. There is no male-to-male transmission;
-2. Males are primarily affected in non-consanguineous union families;
+2. Males are primarily the affected members in non-consanguineous union families;
 
 
 * Characteristics of Y-linked inheritance:
 
-1. There are only affected males;
+1. Only affected males can be observed;
 
 > Note
-> * Sometimes it is hard to tell whether it is X-linked dominant inheritance or autosomal dominant inheritance;
+> * Sometimes it is hard to tell whether it is X-linked dominant inheritance or autosomal dominant inheritance.
 
 ### Clinical features
 Record clinical features of each affected individual faithfully. The purpose is to pursuit an accurate diagnosis for each affected individual. This work also helps the follow-up interpretation.
@@ -101,7 +101,7 @@ Based on information collected from previous steps, choose appropriate samples t
 
 1. We suggest to sequenced 2~4 affected samples and 1~2 unaffected samples if possible;
 2. When a de novo mutation is being considered, we suggest to sequence the proband and his/her parents if possible;
-3. If there are positive results from linkage analysis, fewer samples are required to be sequenced, sometimes even 1 case is enough;
+3. If there are positive results from linkage analysis, fewer samples are required to be sequenced, sometimes even 1 affected individual is enough;
 
 
 * Guideline for choosing samples in AR predigree:
@@ -127,7 +127,7 @@ Based on information collected from previous steps, choose appropriate samples t
 * Summary
 
 |Mode of inheritance|Predigree / other information|Guideline for sample choosing|
-|----|----|----|
+|------|------|------|
 |AD|General|2~4 case, 1~2 control|
 |AD|De novo|case and his/her parents|
 |AD|Linkage analysis|1~2 cases|
