@@ -156,19 +156,19 @@ Basically, the bioinformatic analysis is a three step process, which includes al
 > * Our pipeline has packed the whole analysis procedure, offering simple one-button operation;
 > * Our pipeline integrates several mapping and variant calling tools, and provides users with high quality variants;
 > * Our pipeline can deal with AD, AR and X-linked diseases;
-> * With multiple in-house tags, screening procedure is efficient. This helps to identify the causative mutations；
+> * With multiple in-house tags, screening procedure is efficient. This helps to identify the causal mutations；
 
 ## Screening and interpretation
 Sreening and interpretation refer to several steps, including 
 * (1) a serial of filters on variants which will lead to a much smaller set of variants that may have cause the studying disease; 
-* (2) collection of evidences that support each suspicious variant as the causative mutation; 
+* (2) collection of evidences that support each suspicious variant as the causal mutation; 
 * (3) evaluation of relationships between certain mutations with the clinical features of affected individuals;
 * (4) further validation of the variants from genetics and functional aspects.
 
 To prioritize genes and variants with a greater probability to cause the underlying disease, we suggest consider the following aspects:
 
 ### Low prevalence
-Considering the low prevalence of Mendelian diseases, causative alleles are supposed to have pretty low frequency in the population. Therefore, filtering out variants with high frequency in various databases is a common practice.
+Considering the low prevalence of Mendelian diseases, causal alleles are supposed to have pretty low frequency in the population. Therefore, filtering out variants with high frequency in various databases is a common practice.
 
 > Note
 > * The most frequently used threshold is 0.005. It means that the corresponding allele is less than five per thousand within certain population. However, different diseases have their own prevalence. Researchers are encouraged to modify this threshold based on reviews of the specific disease. If it is a disease of dominant inheritance, then threshold of 0.005 means that the prevalence is about 5/1,000. If it is a disease of recessive inheritance, then threshold of 0.005 means that the prevalence is square of 0.005, which is 2.5/100,000.
@@ -189,7 +189,7 @@ Generally speaking, conserved regions on genome refer to regions that have been 
 > * There are two major categories of hazards prediction tools. One is based on the conservation of nucleotide sequences, and the other is based on the conservation of protein sequences. Tools like phastCons，GERP，and phyloP belong to the former category while tools like SIFT and polyPhen belong to the latter category. New tools continue to emerge, but they are all criticized for high false positive and false negative. Results from such tools should only be treated as consultations, but not as filter criteria.
 
 ### Interpretation
-After performing previous filters, researchers now have a much smaller subset of variants that might have cause the studying disease. Next step is to collect evidences that support each of them being the causative mutation and to evaluate the relationships between those candidates with clinical features of affected individuals. See [Guidelines for investigating causality of sequence variants in human disease]
+After performing previous filters, researchers now have a much smaller subset of variants that might have cause the studying disease. Next step is to collect evidences that support each of them being the causal mutation and to evaluate the relationships between those candidates with clinical features of affected individuals. See [Guidelines for investigating causality of sequence variants in human disease]
 
 http://www.nature.com/nature/journal/v508/n7497/abs/nature13127.html
 
@@ -462,7 +462,7 @@ Due to alternative splicing, there may be several transcripts for a single gene.
 
 * Recommended manipulations
 
-1. Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a predigree. That is affected family members are all disease caused genotype while unaffected family members are not. Figure below show how to filter based on cosegregation when the studying disease is AR inheritance. There are 2 affected samples (cases) and 3 unaffected samples (controls). "AR:YY:2:3:0" means that 2 cases and 3 controls have been successfully be genotyped at the corresponding position, and all of their genotypes follow the cosegregation. Records with such tags should be kept for further investigation. "AR:NY:2:2:0" indicates 1 control has not been genotyped. However, samples that have been genotyped follow the cosegregation. Variants like these kind should also be kept to avoid false negative. Sanger sequencing can be a remedy when NGS and bioinformatic analysis fail to genotype samples.
+1. Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causal mutations cosegregate with affected individuals within a predigree. That is affected family members are all disease caused genotype while unaffected family members are not. Figure below show how to filter based on cosegregation when the studying disease is AR inheritance. There are 2 affected samples (cases) and 3 unaffected samples (controls). "AR:YY:2:3:0" means that 2 cases and 3 controls have been successfully be genotyped at the corresponding position, and all of their genotypes follow the cosegregation. Records with such tags should be kept for further investigation. "AR:NY:2:2:0" indicates 1 control has not been genotyped. However, samples that have been genotyped follow the cosegregation. Variants like these kind should also be kept to avoid false negative. Sanger sequencing can be a remedy when NGS and bioinformatic analysis fail to genotype samples.
 
 ![家系分离信息](http://i.imgur.com/a3ZQdqF.gif)
 
