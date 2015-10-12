@@ -165,7 +165,7 @@ Sreening and interpretation refer to several steps, including
 * (3) evaluation of relationships between certain mutations with the clinical features of affected individuals;
 * (4) further validation of the variants from genetics and functional aspects.
 
-For step(1), we suggest consider the following aspects:
+To prioritize genes and variants with a greater probability to cause the underlying disease, we suggest consider the following aspects:
 
 ### Low prevalence
 Considering the low prevalence of Mendelian diseases, causative alleles are supposed to have pretty low frequency in the population. Therefore, filtering out variants with high frequency in various databases is a common practice.
