@@ -309,12 +309,12 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 
 * Recommended manipulations
 
-1. Choose different thresholds for various capture chips. Threshold of 20 is a regular choice
+1. Choose different thresholds for various capture chips. Threshold of 20 is a regular choice.
 
 ![BGI内部芯片信息](http://i.imgur.com/rLMjhbG.gif)
 
 > Note
-> * In-house capture chips databases are used to get rid of system error. Suppose that a variant is of low frequency in population, but frequently detected by NGS, then we are inclined to consider it as a system error rather than a variant.
+> * In-house capture chips databases are used to get rid of system error. Suppose that a variant is of low frequency in population, but frequently detected by NGS, then we are inclined to consider it as a system error rather than a variant;
 > * In-house capture chips databases are only used in non-profit projects.
 
 #### Hazard prediction
@@ -327,7 +327,7 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 * Explanations
 
 |Column|Explanation|
-|----|:----|
+|:----:|:----|
 |\# of tools (predicted harmful or conserved)|The number of hazard prediction tools that have predicted the variant as a deleterious mutation|
 |SIFT|Deleterious(<0.05)|
 |PolyPhen2_HDIV|Probably damaging (>=0.957), possibly damaging (0.453<=pp2_hdiv<=0.956); benign (<=0.452)|
@@ -345,7 +345,7 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 
 * Recommended manipulations
 
-1. Quick filter：Filter out records with <N `# of tools (predicted harmful or conserved)`. Since hazard prediction tools have high false positive and high false negative, we suggest to use the information as a reference, but not as a criterion of filter. Therefore, N could be 0.
+1. Quick filter：Filter out records with <N `# of tools (predicted harmful or conserved)`. Since hazard prediction tools have high false positive and high false negative, we suggest to use the information as a reference, but not as a criterion of filter. Therefore, N could be 0;
 2. Advanced filter: Use different thresholds for various tools. Since hazard prediction tools have high false positive and high false negative, we suggest to use the information as a reference, but not as a criterion of filter.
 
 ![有害性预测](http://i.imgur.com/y2rLocY.gif)
@@ -362,7 +362,7 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 |Column|Explanation|
 |----|----|
 |OMIM|Information from OMIM for the mutated gene|
-|Genetag|Whether the mutated gene has ever been reported for the studied disease before. If the mutation is in a causative gene for the studying disease, it will present "known" for that variant in this column; otherwise, "novel" will be presented. This utility depends on the information (HGNC symbol of known causative genes) provided to the pipeline|
+|Genetag|Whether the mutated gene has ever been reported for the corresponding disease before. If the mutation is in a causative gene for the studying disease, it will present "known" for that variant in this column; otherwise, "novel" will be presented. This utility depends on the information (HGNC symbol of known causative genes) provided to the pipeline|
 |[GO](http://geneontology.org) BP|Gene ontology annotation in terms of biological process|
 |[GO](http://geneontology.org) MF|Gene ontology annotation in terms of molecular function|
 |[GO](http://geneontology.org) CC|Gene ontology annotation in terms of cellular component|
