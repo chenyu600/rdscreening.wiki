@@ -244,6 +244,7 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 2. Use the built-in filter of Excel to gain variants that located on specific chromosomes by filtering on `CHR`.
 3. Use the built-in filter of Excel to gain variants on specific position by filtering on `POS`.
 4. Use the built-in filter of Excel to gain variants with specific identifiers by filtering on `ID`.
+
 ![位置和变异信息](http://i.imgur.com/K79ez7y.gif)
 
 > Note
@@ -280,6 +281,7 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 
 1. Quick filter：Fliter out records with >N `# of databases(AF>0.005)`. N could be 0,1,2,3.
 2. Advanced filter：Use different thresholds for different databases. The most frequently used threshold is 0.005. Researchers are encouraged to modify the threshold based on the prevalence of the studying disease.
+
 ![群体频率数据库](http://i.imgur.com/5vBh7f5.gif)
 
 #### BGI in-house capture chips databases
@@ -303,7 +305,8 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 
 * Recommended manipulations
 
-1.  Choose different thresholds for various capture chips. Threshold of 20 is a regular choice
+1. Choose different thresholds for various capture chips. Threshold of 20 is a regular choice
+
 ![BGI内部芯片信息](http://i.imgur.com/rLMjhbG.gif)
 
 > Note
@@ -340,6 +343,7 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 
 1. Quick filter：Filter out records with <N `# of tools (predicted harmful or conserved)`. Since hazard prediction tools have high false positive and high false negative, we suggest to use the information as a reference, but not as a criterion of filter. Therefore, N could be 0.
 2. Advanced filter: Use different thresholds for various tools. Since hazard prediction tools have high false positive and high false negative, we suggest to use the information as a reference, but not as a criterion of filter.
+
 ![有害性预测](http://i.imgur.com/y2rLocY.gif)
 
 #### Annotations for genes
@@ -367,6 +371,7 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 2. If you are interested in genes with information in OMIM, perform filter on `OMIM`.
 3. If you are interested in genes expressed in certain tissue, perform filter on `The Human Protein Atlas`.
 4. If you are interested in genes with GO or KEGG annotation, perform filter on the corresponding columns.
+
 ![基因水平相关注释](http://i.imgur.com/tBI2Jhx.gif)
 
 #### Annotations for transcripts
@@ -407,6 +412,7 @@ Due to alternative splicing, there may be several transcripts for a single gene.
 3. Use prediction from SIFT and PolyPhen as references.
 4. Filter based on information of the canonical transcript.
 5. Use information such as HGVS, Exon, Intron, and DOMAINS as references.	
+
 ![转录本相关注释](http://i.imgur.com/5TJItwT.gif)
 
 #### Quality control
@@ -425,12 +431,10 @@ Due to alternative splicing, there may be several transcripts for a single gene.
 
 * Recommended manipulations
 
-	1. 对于Exome测序通常会获得芯片所设计探针覆盖的区域以及探针周边部分扩展区的数据，探针覆盖的区域通常就是我们说的目标区，这部分的测序深度通常较好，扩展区的数据也建议尽量利用，但深度或质量通常没有目标区好
-	2. 对于同样的区域，不同的变异检测方法或工具可能得到不同的分型结果，流程处理过程中已经对这部分结果进行了调整，但不一定都能调整正确，分析时如果遇到不一致的记录需要注意，可通过sanger测序进行确认
-	3. 流程使用GATK进行VQSR分析时，基于模型对每个位点进行了矫正，通过模型矫正的位点质量值较高，可优先考虑
-	1. Target regions refer to those that are covered exactly by the designed probes. Generally speaking, such regions should have been well-sequenced. Flanking regions refers to +/-200bp around each target regions. Though flanking regions might not sequenced as well as the target regions, it is recommended to make best use of it.
-	2. Different variant calling tools might produce different genotypes for the same position. Our pipeline will perform modification when there is discrepancy. However, not all modification are correct. It can only be validated by Sanger sequencing.
-	3. Our pipeline perform GATK VQSR which use Gaussian model to score variant quality for filtering purposes. Variants with "PASS" are treated as reliable.
+1. Target regions refer to those that are covered exactly by the designed probes. Generally speaking, such regions should have been well-sequenced. Flanking regions refers to +/-200bp around each target regions. Though flanking regions might not sequenced as well as the target regions, it is recommended to make best use of it.
+2. Different variant calling tools might produce different genotypes for the same position. Our pipeline will perform modification when there is discrepancy. However, not all modification are correct. It can only be validated by Sanger sequencing.
+3. Our pipeline perform GATK VQSR which use Gaussian model to score variant quality for filtering purposes. Variants with "PASS" are treated as reliable.
+
 ![质控相关注释](http://i.imgur.com/ywVfKDG.gif)
 
 #### Cosegregation
@@ -455,6 +459,7 @@ Due to alternative splicing, there may be several transcripts for a single gene.
 * Recommended manipulations
 
 Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a predigree. That is affected family members are all disease caused genotype while unaffected family members are not. Figure below show how to filter based on cosegregation when the studying disease is AR inheritance. There are 2 affected samples (cases) and 3 unaffected samples (controls). "AR:YY:2:3:0" means that 2 cases and 3 controls have been successfully be genotyped at the corresponding position, and all of their genotypes follow the cosegregation. Records with such tags should be kept for further investigation. "AR:NY:2:2:0" indicates 1 control has not been genotyped. However, samples that have been genotyped follow the cosegregation. Variants like these kind should also be kept to avoid false negative. Sanger sequencing can be a remedy when NGS and bioinformatics analysis fail to genotype samples.
+
 ![家系分离信息](http://i.imgur.com/a3ZQdqF.gif)
 
 #### Detailed sample information
@@ -468,27 +473,16 @@ Since mutations causing Mendelian diseases tend to affect gene functions directl
 
 |Field|Explanation|Value|
 |----|----|----|
-|Detail_INFO_Format|This column specifies the tag types and order (colon-separated). This is followed by one column per sample, with the colon-separated tag in this field corresponding to the types specicfied in this column. Seven keywords are prsented|BGI_GD:DNM:SL_GT:ROH:FL_GT:AD:GQ|
-|BGI_GD|基于子代及其双亲在该位点的基因型判断等位基因的来源，是通过遗传获得，还是通过de novo突变获得|g(B-N), d(M-P)\|d(P-M), g(B-N), d(M-P), d(P-M), d(N-B)fp, d(M-P)\|d(N-B)fp, g(B-N)\|d(P-M), g(B-N)\|d(P-M), g(B-N)\|d(M-P), d(P-M)\|d(N-B)fp, g(B-N)\|d(M-P), gd-unknown, g(B-N), g(B-N)|
-|DNM|基于随机森林算法对在trio家系中分型符合de novo的SNV进行分类判断，可有效区分假阳性的De novo SNV，暂时只能处理常染色体和X染色体上的SNV，不针对InDel|DNM-TP, DNM-FP|
-|SL_GT|GATK样本水平分型结果||
-|ROH|纯合区段分析结果，如果考虑近亲婚配，纯合致病变异通常落在ROH-gt5M的区域，即大于5M的纯合区段内|ROH-unknown, ROH-lt5M, ROH-gt5M|
-|FL_GT|GATK样本水平分型结果||
-|AD|等位基因深度，各等位基因深度以逗号分隔，顺序与ref,alt的顺序对应||
-|GQ|基因型质量值，来自家系水平分型|0~99|
-
-|Field|Explanation|Value|
-|----|----|----|
-|Detail_INFO_Format|This column specifies the tag types and order (colon-separated). This is followed by one column per sample, with the colon-separated tag in this field corresponding to the types specicfied in this column. Seven keywords are prsented|BGI_GD:DNM:SL_GT:ROH:FL_GT:AD:GQ|
-|BGI_GD|Tag that given to each sample based on the genotypes of his/her parents at the corresponding position. It describes from who each allele comes from|g(B-N), d(M-P)\|d(P-M), g(B-N), d(M-P), d(P-M), d(N-B)fp, d(M-P)\|d(N-B)fp, g(B-N)\|d(P-M), g(B-N)\|d(P-M), g(B-N)\|d(M-P), d(P-M)\|d(N-B)fp, g(B-N)\|d(M-P), gd-unknown, g(B-N), g(B-N)|
+|Detail_INFO_Format|This column specifies the tag types and order (colon-separated). This is followed by one column per sample, with the colon-separated tag in this field corresponding to the types specicfied in this column. Seven keywords are presented.|BGI_GD:DNM:SL_GT:ROH:FL_GT:AD:GQ|
+|BGI_GD|Tag that given to each sample based on the genotypes of his/her parents at the corresponding position. It describes from who each allele comes from.|g(B-N), d(M-P)\|d(P-M), g(B-N), d(M-P), d(P-M), d(N-B)fp, d(M-P)\|d(N-B)fp, g(B-N)\|d(P-M), g(B-N)\|d(P-M), g(B-N)\|d(M-P), d(P-M)\|d(N-B)fp, g(B-N)\|d(M-P), gd-unknown, g(B-N), g(B-N)|
 |DNM|Random forest classifier to distinguish true de novo SNVs|DNM-TP, DNM-FP|
 |SL_GT|Genotype result from GATK on sample level||
 |ROH|Runs of homozygosity|ROH-unknown, ROH-lt5M, ROH-gt5M|
 |FL_GT|Genotype result from GATK on family level|||
-|AD|Allelic read depths for the ref and alt alleles||
+|AD|Allelic read depths for the reference and alternate alleles||
 |GQ|Genotype quality score derived from GATK on family level|0~99|
 
-* 推荐筛选操纵 Recommended manipulations
+* Recommended manipulations
 
 	ROH：对于进行婚配的家系，可以进行纯合子定位分析，候选列表中样本详细信息部分的`ROH`标签可以筛选出纯合子区段。如下图所示，先筛选出对应遗传模式下共分离的记录，再更加纯合区段信息筛选出大于等于5M的纯合区段（越大的区域越可能是近亲婚配来自同一祖先的区段）
 
