@@ -127,7 +127,7 @@ Based on information collected from previous steps, choose appropriate samples t
 * Summary
 
 |Mode of inheritance|Predigree / other information|Guideline for sample choosing|
-|:----:|:----:|------|
+|:----:|:----:|:------:|
 |AD|General|2~4 case, 1~2 control|
 |AD|De novo|case and his/her parents|
 |AD|Linkage analysis|1~2 cases|
