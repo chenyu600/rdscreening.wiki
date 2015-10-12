@@ -160,10 +160,10 @@ Basically, the bioinformatics analysis is a three step process, which includes a
 
 ## Screening and interpretation
 Sreening and interpretation refer to several steps, including 
-* (1)a serial of filters on variants which will lead to a much smaller set of variants that may have cause the studying disease; 
-* (2)collection of evidences that support each suspicious variant as the causative mutation; 
-* (3)evaluation of relationships between certain mutations with the clinical features of affected individuals;
-* (4)further validation of the variants from genetics and functional aspects.
+* (1) a serial of filters on variants which will lead to a much smaller set of variants that may have cause the studying disease; 
+* (2) collection of evidences that support each suspicious variant as the causative mutation; 
+* (3) evaluation of relationships between certain mutations with the clinical features of affected individuals;
+* (4) further validation of the variants from genetics and functional aspects.
 
 For step(1), we suggest consider the following aspects:
 
@@ -191,7 +191,7 @@ Generally speaking, conserved regions on genome refer to regions that have been 
 ### Interpretation
 After performing previous filters, researchers now have a much smaller subset of variants that might have cause the studying disease. Next step is to collect evidences that support each of them being the causative mutation and to evaluate the relationships between those candidates with clinical features of affected individuals. See [Guidelines for investigating causality of sequence variants in human disease]
 
-(http://www.nature.com/nature/journal/v508/n7497/abs/nature13127.html)
+http://www.nature.com/nature/journal/v508/n7497/abs/nature13127.html
 
 > Note
 > * Evidence related to both the involving gene and variant should be collected:
