@@ -371,7 +371,7 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 
 * Recommended manipulations
 
-1. Use the built-in filter of Excel to view variants in known causative genes by tag 'Known' in `Genetag`. HGNC symbol of known causative genes should be provided to the pipeline before start bioinformatic analysis.
+1. Use the built-in filter of Excel to view variants in known causative genes by tag 'known' in `Genetag`.
 2. If you are interested in genes with information in OMIM, perform filter on `OMIM`.
 3. If you are interested in genes expressed in certain tissue, perform filter on `The Human Protein Atlas`.
 4. If you are interested in genes with GO or KEGG annotation, perform filter on the corresponding columns.
@@ -394,7 +394,7 @@ Due to alternative splicing, there may be several transcripts for a single gene.
 |----|----|
 |CLIN_SIG|clinical significance of variant from dbSNP; It should be one of the following value [unknown, untested, non-pathogenic, probable-non-pathogenic, probable, pathogenic, pathogenic, drug-response, histocompatibility, other];|
 |IMPACT|impact of variant, ranging from 1 to 34, with "1" meaning the most serious impact to the function|
-|Consequence|Consequence: consequence type of the corresponding variation, detailed information please refer to  [VEP consequences](http://asia.ensembl.org/info/genome/variation/predicted_data.html#consequences)|
+|Consequence|consequence type of the corresponding variation, detailed information please refer to  [VEP consequences](http://asia.ensembl.org/info/genome/variation/predicted_data.html#consequences)|
 |HGNC(SYMBOL)|gene symbol from HGNC| 
 |Feature|Ensembl stable ID of feature|
 |BIOTYPE|Biotype of transcript or regulatory feature|
@@ -412,7 +412,7 @@ Due to alternative splicing, there may be several transcripts for a single gene.
 * Recommended manipulations
 
 1. Filter based on information of the transcript whose function was mostly affected.
-2. Values in `IMPACT` ranges from 1 to 34, with "1" meaning the most serious impact to the function.
+2. Filter based on values in `IMPACT`.
 3. Use prediction from SIFT and PolyPhen as references.
 4. Filter based on information of the canonical transcript.
 5. Use information such as HGVS, Exon, Intron, and DOMAINS as references.	
@@ -462,7 +462,7 @@ Due to alternative splicing, there may be several transcripts for a single gene.
 
 * Recommended manipulations
 
-Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a predigree. That is affected family members are all disease caused genotype while unaffected family members are not. Figure below show how to filter based on cosegregation when the studying disease is AR inheritance. There are 2 affected samples (cases) and 3 unaffected samples (controls). "AR:YY:2:3:0" means that 2 cases and 3 controls have been successfully be genotyped at the corresponding position, and all of their genotypes follow the cosegregation. Records with such tags should be kept for further investigation. "AR:NY:2:2:0" indicates 1 control has not been genotyped. However, samples that have been genotyped follow the cosegregation. Variants like these kind should also be kept to avoid false negative. Sanger sequencing can be a remedy when NGS and bioinformatic analysis fail to genotype samples.
+1. Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a predigree. That is affected family members are all disease caused genotype while unaffected family members are not. Figure below show how to filter based on cosegregation when the studying disease is AR inheritance. There are 2 affected samples (cases) and 3 unaffected samples (controls). "AR:YY:2:3:0" means that 2 cases and 3 controls have been successfully be genotyped at the corresponding position, and all of their genotypes follow the cosegregation. Records with such tags should be kept for further investigation. "AR:NY:2:2:0" indicates 1 control has not been genotyped. However, samples that have been genotyped follow the cosegregation. Variants like these kind should also be kept to avoid false negative. Sanger sequencing can be a remedy when NGS and bioinformatic analysis fail to genotype samples.
 
 ![家系分离信息](http://i.imgur.com/a3ZQdqF.gif)
 
@@ -476,7 +476,7 @@ Since mutations causing Mendelian diseases tend to affect gene functions directl
 * Explanation
 
 |Field|Explanation|Value|
-|-------|-------|-------|
+|:-------:|-------|-------|
 |Detail_INFO_Format|This column specifies the tag types and order (colon-separated). This is followed by one column per sample, with the colon-separated tag in this field corresponding to the types specicfied in this column. Seven keywords are presented.|BGI_GD:DNM:SL_GT:ROH:FL_GT:AD:GQ|
 |BGI_GD|Tag that given to each sample based on the genotypes of his/her parents at the corresponding position. It describes from who each allele comes from.|g(B-N), d(M-P)\|d(P-M), g(B-N), d(M-P), d(P-M), d(N-B)fp, d(M-P)\|d(N-B)fp, g(B-N)\|d(P-M), g(B-N)\|d(P-M), g(B-N)\|d(M-P), d(P-M)\|d(N-B)fp, g(B-N)\|d(M-P), gd-unknown, g(B-N), g(B-N)|
 |DNM|Random forest classifier to distinguish true de novo SNVs|DNM-TP, DNM-FP|
@@ -494,7 +494,7 @@ ROH：When the studying predigree is consanguineous union, homozygosity mapping 
 
 * Recommended manipulations
 
-DNM: BGI_GD and DNM tags can be used to find de novo mutations. Figure below show first keep records that cosegregate with corresponding inheritance, then use the DNM tag to locate de novo SNVs that were considered as true positive by random forest classifier.
+DNM: BGI_GD and DNM tags can both be used to find de novo mutations. Figure below show first keep records that cosegregate with corresponding inheritance, then use the DNM tag to locate de novo SNVs that were considered as true positive by random forest classifier.
 
 ![样本信息-DNM](http://i.imgur.com/tf2cLZ1.gif)
 
