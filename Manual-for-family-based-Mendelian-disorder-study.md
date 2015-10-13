@@ -169,7 +169,7 @@ Sreening and interpretation refer to several steps, including
 
 Candidate causal variants derived from this stage would pass to the next stage.
 
-To prioritize genes and variants with a greater probability to cause the underlying disease, we suggest consider the following aspects:
+To prioritize genes and variants with a greater probability to cause the studying disease, we suggest considering the following aspects:
 
 ### Low prevalence
 Considering the low prevalence of Mendelian diseases, causal alleles are supposed to have pretty low frequency in the population. Therefore, filtering out variants with high frequency in various databases is a common practice.
@@ -178,7 +178,7 @@ Considering the low prevalence of Mendelian diseases, causal alleles are suppose
 > * The most frequently used threshold is 0.005. It means that the corresponding allele is less than five per thousand within certain population. However, different diseases have their own prevalence. Researchers are encouraged to modify this threshold based on reviews of the specific disease. If it is a disease of dominant inheritance, then threshold of 0.005 means that the prevalence is about 5/1,000. If it is a disease of recessive inheritance, then threshold of 0.005 means that the prevalence is square of 0.005, which is 2.5/100,000.
 
 ### Functional impact
-Considering the severe symptoms of Mendelian diseases, scientists are inclined to focus on mutations that have serious consequences on gene transcription and/or translation. Therefore, variants that cause severe functional impact, such as transcript_ablation，splice_acceptor_variant，splice_donor_variant，stop_gained，frameshift_variant，stop_lost，and missense_variant, can be researchers' first priority. 
+Considering the severe symptoms of Mendelian diseases, we usually suppose that causal mutations tent to have serious consequences on gene transcription and/or translation. Therefore, variants that cause severe functional impact, such as transcript_ablation，splice_acceptor_variant，splice_donor_variant，stop_gained，frameshift_variant，stop_lost，and missense_variant, can be researchers' first priority. 
 
 > Note
 > * Variants within different genetic elements can cause various consequences. Tools like VEP can annotate ~30 kinds of consequences, ranging from the severe kinds like transcript_ablation to less serious kinds like intergenic_variant. Different tools may have different names for the same consequence. Researchers should understand the basic meaning of each consequence.
@@ -187,7 +187,7 @@ Considering the severe symptoms of Mendelian diseases, scientists are inclined t
 Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a predigree. That is all affected family members are the disease genotype while the other members are not.
 
 ### Hazard prediction
-Generally speaking, conserved regions on genome refer to regions that have been suffering from strong negative selection. Mutations within such regions are much more likely to cause diseases. There are various tools that predict the hazards caused by certain mutations based on conservation. Different tools have their own features. Researchers should use them based on the actual situations.
+Generally speaking, conserved regions on genome refer to regions that have been suffering from strong negative selection. Mutations within such regions are much more likely to cause diseases. There are various tools that predict the hazards caused by certain mutations based on conservation. Different tools have their own features. Researchers should use them on the basis on the actual situations.
 
 > Note
 > * There are two major categories of hazards prediction tools. One is based on the conservation of nucleotide sequences, and the other is based on the conservation of protein sequences. Tools like phastCons，GERP，and phyloP belong to the former category while tools like SIFT and polyPhen belong to the latter category. New tools continue to emerge, but they are all criticized for high false positive and false negative. Results from such tools should only be treated as consultations, but not as filter criteria.
