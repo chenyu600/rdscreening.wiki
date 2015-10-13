@@ -166,7 +166,8 @@ Sreening and interpretation refer to several steps, including
 * (1) a serial of filters on variants, which will lead to a much smaller set of variants that may have cause the corresponding disease; 
 * (2) collection of evidences that support each suspicious variant as the causal mutation; 
 * (3) assessment of relationships between certain mutations with the clinical features of affected individuals;
-* (4) further validation of the variants from genetics and functional aspects.
+
+Candidate causal variants derived from this stage would pass to the next stage.
 
 To prioritize genes and variants with a greater probability to cause the underlying disease, we suggest consider the following aspects:
 
