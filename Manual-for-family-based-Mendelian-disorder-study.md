@@ -43,13 +43,13 @@ Draw predigree for the studying family and decide the mode of inheritance.
 4. Affected males often have earlier onset and more severe conditions than affected females;
 
 
-* Characteristics of X-linked recessive inheritance:
+* Characteristics of X-linked recessive inheritance (X-linked AR):
 
 1. There is no male-to-male transmission;
 2. Males are affected more often than females;
 
 
-* Characteristics of Y-linked inheritance:
+* Characteristics of Y-linked inheritance (Y-linked):
 
 1. Generally, only affected males can be observed;
 
@@ -84,13 +84,13 @@ This method is suitable for diseases that have multiple known causative genes an
 
 * Exome sequencing for one affected individual
 
-This method is suitable for disease that have dozens of known causative genes. For regions of the known causative genes that have not been covered by the chosen capture chip, PCR and Sanger sequencing should be carried out to fill the gaps.
+This method is suitable for disease that have dozens of known causative genes. For regions of the known causative genes that are not covered by the chosen capture chip, PCR and Sanger sequencing should be carried out to fill the gaps.
 
 > Note
 > * Whether to perform screening of known causative genes or not depends on the specific disease. If the number of known causative genes is large, the cost to screen them all may be high. In such circumstances, researchers can just skip this step.
 
 ### Choice of samples to be sequenced
-Based on information collected from previous steps, choose appropriate samples to do the sequencing. The purpose is to make a cost-effective choice that can satisfy both the research requirement and economic principle.
+Based on information collected from previous steps, choose appropriate samples to do the sequencing. The goal is to make a cost-effective choice that can satisfy both the research requirement and economic principle.
 
 * General guideline for choosing samples:
 
@@ -102,34 +102,34 @@ Based on information collected from previous steps, choose appropriate samples t
 
 * Guideline for choosing samples in AD predigree:
 
-1. We suggest to sequenced 2~4 affected samples and 1~2 unaffected samples if possible;
-2. When a de novo mutation is being considered, we suggest to sequence the proband and his/her parents if possible;
-3. If there are positive results from linkage analysis, fewer samples are required to be sequenced, sometimes even 1 affected individual is enough;
+1. Sequence 2~4 affected samples and 1~2 unaffected samples if possible;
+2. Sequence the proband and his/her parents if possible, when a de novo mutation is being considered;
+3. Fewer samples are required to be sequenced (sometimes even 1 affected individual) if there are positive results from linkage analysis;
 
 
 * Guideline for choosing samples in AR predigree:
 
-1. We suggest to sequence 1~3 affected samples and 1~2 unaffected samples if possible;
-2. When compound heterozygous mutation is being considered, we suggest to sequenced more samples, like 2~3 affected individuals and 1~2 unaffected individuals;
-3. If the studying predigree is a consanguineous family, homozygosity mapping could be used to norrow down the searching space. In such circumstances, fewer samples are required to be sequenced, say 1~2 affected individuals and 0~1 unaffected individuals;
+1. Sequence 1~3 affected samples and 1~2 unaffected samples if possible;
+2. Sequence more samples (like 2~3 affected individuals and 1~2 unaffected individuals) if possible, when compound heterozygous mutation is being considered;
+3. If the studying predigree is a consanguineous family, homozygosity mapping could be used to narrow down the searching space. In such circumstances, fewer samples are required to be sequenced, say 1~2 affected individuals and 0~1 unaffected individuals;
 
 
 * Guideline for choosing samples in X-linked predigree:
 
 1. 1~3 affected samples are enough if it is X-linked dominant inheritance;
-2. Affected males are preferable to others;
+2. Affected males are preferable to affected females;
 3. 1~2 affected samples will be enough if there are results of linkage analysis;
 
 
 > Note
-> * Guidelines above are proposed given that there are enough samples, adequate fund and available DNA samples. However, researchers should choose practical strategy based on the specific questions;
-> * Guidelines above are for single predigree. If there are multiple predigrees, heterogeneity of the particular disease has to be taken into account. Samples with identical conditions are suggested to be analyzed together.
-> * When considering de novo mutation in sporadic patients, we suggest to sequence the affected individual and his/her parents.
+> * Guidelines above are proposed given that there are enough samples, adequate fund and available DNA samples. However, researchers should choose practical strategy based on specific questions;
+> * Guidelines above are for single family. If there are multiple predigrees, heterogeneity of the particular disease has to be taken into account. Samples with identical conditions are suggested to be analyzed together;
+> * When considering de novo mutations in sporadic patients, we suggest to sequence the affected individual and his/her parents.
 
 
 * Summary
 
-|Mode of inheritance|Predigree / other information|Guideline for sample choosing|
+|Mode of inheritance|Other information|Guideline for sample choosing|
 |:----:|:----:|:------:|
 |AD|General|2~4 case, 1~2 control|
 |AD|De novo|case and his/her parents|
@@ -142,30 +142,30 @@ Based on information collected from previous steps, choose appropriate samples t
 
 
 ## Library construction and sequencing
-This phase refers to the process of sequencing samples from the very beginning. It involved with choosing capture platforms and sequencing platforms. The purpose is to provide data for downstream analysis.
+As the title suggests, this stage includes library construction and sequencing. Compared with WGS, WES required an extra step in library construction: targeted enrichment of the exon-coding portions of the genome. This step involves choosing capture platforms.
 
 ### Sequencing platforms
-Sequencing platforms here mainly refer to Illumina, Complete Genomics，and Ion proton. Each platform has several kinds of sequencers with its own characteristics. Researchers are encouraged to choose the proper sequencer based on the specific questions.
+Sequencing platforms here mainly refer to Illumina, Complete Genomics，and Ion proton. Each platform has several kinds of sequencers with its own characteristics. Researchers are encouraged to choose a proper sequencer on the basis of the specific questions.
 
 ### Capture platforms
-Capture platforms here mainly refer to Agilent SureSelect_Human_All_Exon，BGI Exome, and NimbleGen SeqCapEZ_Exome. Each capture platform has several kinds of capture chips with different target regions. Researchers are encouraged to choose the proper capture chip based on the specific questions.
+Capture platforms here mainly refer to Agilent SureSelect_Human_All_Exon，BGI Exome, and NimbleGen SeqCapEZ_Exome. Each capture platform has several kinds of capture chips with different target regions. Researchers are encouraged to choose a proper capture chip on the basis of the specific questions.
 
 ## Bioinformatic analysis
-Basically, the bioinformatic analysis is a three step process, which includes alignment of the NGS data to a human genome reference followed by genetic variant calling from the post-alignment data and annotations of each varaints. It can be done automatically. Results produced by this phase are used for subsequent screening. Different pipelines have their own characteristics, and they usually show difference in efficiency when compared with each others.
+Basically, the bioinformatic analysis is a three-step pipeline, which includes alignment of the NGS data to a human genome reference followed by genetic variant calling from the post-alignment data and annotations of each variants. All these steps can be done automatically. Results produced by this stage are used for subsequent screening and interpretation. Different pipelines consisted of different tools have their own characteristics, and vary in efficiency.
 
 > Note
 
-> Pipeline developed by BGI is designed for Mendelian disorder study based on predigree. It primarily performs alignment, variant calling (both SNPs and InDels), annotation and screening based on data of whole exome or whole genome from Illumina. Features of our pipeline are list below：
+> Pipeline developed by BGI is primarily designed for family-based Mendelian disorder study. Features of our pipeline are list below：
 > * Our pipeline has packed the whole analysis procedure, offering simple one-button operation;
 > * Our pipeline integrates several mapping and variant calling tools, and provides users with high quality variants;
+> * In additional to the common annotations like allele frequency, hazards prediction, and gene functions, our pipeline also includes many other useful annotations that help to screen and interpret variants;
 > * Our pipeline can deal with AD, AR and X-linked diseases;
-> * With multiple in-house tags, screening procedure is efficient. This helps to identify the causal mutations；
 
 ## Screening and interpretation
 Sreening and interpretation refer to several steps, including 
-* (1) a serial of filters on variants which will lead to a much smaller set of variants that may have cause the studying disease; 
+* (1) a serial of filters on variants, which will lead to a much smaller set of variants that may have cause the corresponding disease; 
 * (2) collection of evidences that support each suspicious variant as the causal mutation; 
-* (3) evaluation of relationships between certain mutations with the clinical features of affected individuals;
+* (3) assessment of relationships between certain mutations with the clinical features of affected individuals;
 * (4) further validation of the variants from genetics and functional aspects.
 
 To prioritize genes and variants with a greater probability to cause the underlying disease, we suggest consider the following aspects:
