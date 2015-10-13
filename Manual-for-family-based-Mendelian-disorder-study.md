@@ -14,28 +14,28 @@ This manual presents detailed instructions on applying whole exome/genome sequen
 Figure 1 | General process for family-based Mendelian disorder study using WES/WGS
 
 ## Preparation
-Preparation basically includes a serial of investigations. The purpose is to fully understand the predigree information and the studying disease, so that rational strategy can be designed. We suggest to start from the following aspects:
+Preparation is primarily a serial of investigations. The purpose of this stage to fully understand the predigree information and the studying disease, so that rational strategy can be designed. We recommend that researchers investigate the following aspects:
 
 ### Predigree analysis 
 Draw predigree for the studying family and decide the mode of inheritance.
 
-* Characteristics of autosomal dominant inheritance:
+* Characteristics of autosomal dominant inheritance (AD):
 
-1. Dominant traits are usually seen in multiple successive generations (sometimes there may be no affected individuals in cetain generations due to penetrance or late onset);
+1. Dominant traits are usually seen in multiple successive generations (sometimes there may be no affected individuals in certain generations due to incomplete penetrance or late onset);
 2. Males and females are equally likely to be affected;
-3. Affected males and females suffer from similar severity of the disease;
+3. Affected males and females suffer from similar extent of disease severity;
 
 
-* Characteristics of autosomal recessive inheritance:
+* Characteristics of autosomal recessive inheritance (AR):
 
 1. Affected individuals often have unaffected parents;
 2. Affected individuals are observed more frequently in offsprings of consanguineous union;
 3. Males and females are equally likely to be affected;
-4. Affected males and females suffer from similar severity of the disease;
-5. The number of affected individuals in non-consanguineous family is small. Sometimes there can be only one affected member;
+4. Affected males and females suffer from similar extent of disease severity;
+5. The number of affected individuals in non-consanguineous family is small (sometimes there is only one affected family member);
 
 
-* Characteristics of X-linked dominant inheritance:
+* Characteristics of X-linked dominant inheritance (X-linked AD):
 
 1. There is no male-to-male transmission;
 2. Daughters of affected males usually show disease traits while sons do not;
@@ -46,31 +46,33 @@ Draw predigree for the studying family and decide the mode of inheritance.
 * Characteristics of X-linked recessive inheritance:
 
 1. There is no male-to-male transmission;
-2. Males are primarily the affected members in non-consanguineous union families;
+2. Males are affected more often than females;
 
 
 * Characteristics of Y-linked inheritance:
 
-1. Only affected males can be observed;
+1. Generally, only affected males can be observed;
+
 
 > Note
 > * Sometimes it is hard to tell whether it is X-linked dominant inheritance or autosomal dominant inheritance.
 
 ### Clinical features
-Record clinical features of each affected individual faithfully. The purpose is to pursuit an accurate diagnosis for each affected individual. This also assists in the follow-up interpretation of the clinical relevance of variants.
+Record clinical features of each affected individual faithfully. It is the basis for an accurate diagnosis for each affected individual. Besides, this work is also critical to the follow-up interpretation of the clinical relevance of variants.
+
 
 > Note
-> * If researchers are not experts for the underlying disease, collaboration with professional medical organization will be a great help. Such cooperation will not only help researchers to understand the disease quickly, but also enable researchers to reach more predigrees of the same disease.
+> * If researchers are not experts for the studying disease, collaboration with professional medical organization will be a great benefit. Such cooperation will not only help researchers to understand the disease quickly, but also enable researchers to reach more samples or families of the same disease.
 
 ### Disease reviews
-Review the studying disease as much as possible. This includes but is not limited to, disease description,  population genetics (penetrance), molecular genetics, gene function, unsolved problems and ect. Such kinds of information are critical to the choice of strategy, screening and interpretation.
+Review the studying disease as much as possible. This includes but is not limited to, disease description,  population genetics (prevalence), molecular genetics, gene function, unsolved problems and ect. All these  information are essential to the choice of strategy, screening and interpretation.
 
 > Note
 > * Accumulation of the disease information is highly recommended; 
 > * Databases like OMIM, LOVD, HGMD，ClinVar, professional databases and literatures are all good resources for review.
 
 ### Screening of known causative genes
-Screen known causative genes for the specific disease based on the previous reviews. If no mutations were found in known causative genes, then NGS is recommended. This strategy of performing NGS after screening can avoid wasting fund and other cost. It also increases the chance to make scientific discovery.
+Screen variants in known causative genes for the specific disease based on the previous reviews. If no mutations were found in these genes, then NGS is recommended. This strategy of performing NGS after screening can avoid wasting fund and other cost. It also increases the chance to make scientific discovery.
 
 * PCR + Sanger sequencing
 
@@ -82,7 +84,7 @@ This method is suitable for diseases that have multiple known causative genes an
 
 * Exome sequencing for one affected individual
 
-Use exome sequencing of one affected individual (usually the proband) to screen known causative genes. For regions of the known causative genes that have not been covered by chosen capture chip, PCR and Sanger sequencing should be carried out to fill the gaps.
+This method is suitable for disease that have dozens of known causative genes. For regions of the known causative genes that have not been covered by chosen capture chip, PCR and Sanger sequencing should be carried out to fill the gaps.
 
 > Note
 > * Whether to perform screening of known causative genes or not depends on the specific disease. If the number of known causative genes is large, the cost to screen them all may be high. In such circumstances, researchers can just skip this step.
