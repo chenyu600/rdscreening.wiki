@@ -84,7 +84,7 @@ This method is suitable for diseases that have multiple known causative genes an
 
 * Exome sequencing for one affected individual
 
-This method is suitable for disease that have dozens of known causative genes. For regions of the known causative genes that have not been covered by chosen capture chip, PCR and Sanger sequencing should be carried out to fill the gaps.
+This method is suitable for disease that have dozens of known causative genes. For regions of the known causative genes that have not been covered by the chosen capture chip, PCR and Sanger sequencing should be carried out to fill the gaps.
 
 > Note
 > * Whether to perform screening of known causative genes or not depends on the specific disease. If the number of known causative genes is large, the cost to screen them all may be high. In such circumstances, researchers can just skip this step.
