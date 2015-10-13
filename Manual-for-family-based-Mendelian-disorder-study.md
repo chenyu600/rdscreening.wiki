@@ -9,6 +9,7 @@
 ---
 
 This manual presents detailed instructions on applying whole exome/genome sequencing on family-based Mendelian disorder study. Basically, it is a five-stage process which includes preparation, library construction and sequencing, bioinformatic analysis, screening and interpretation, and validation (Figure 1). Work for each stage is equally important.
+
 ![research_strategy](http://i.imgur.com/PXLshej.png)
 Figure 1 | General process for family-based Mendelian disorder study using WES/WGS
 
