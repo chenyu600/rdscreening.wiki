@@ -1,1 +1,1 @@
-Feedback please contact [rdscreening Development Group](mailto:shenyulan@genomics.cn)
+Feedback please contact [rdscreening development group](mailto:shenyulan@genomics.cn)
