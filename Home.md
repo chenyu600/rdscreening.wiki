@@ -12,4 +12,6 @@
 * 介绍单基因疾病分析流程`rdscreening`生成的候选列表格式
 
 ### FAQ
-* 常见问题解答
+* Frequently asked question
+
+* 常见问题
