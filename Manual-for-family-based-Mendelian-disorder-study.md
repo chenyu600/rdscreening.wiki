@@ -484,10 +484,10 @@ Due to alternative splicing, there may be multiple transcripts for a single gene
 
 |Column / Field|Explanation|Value|
 |:-------:|-------|-------|
-|Detail_INFO_Format|This column specifies the tag types and order (colon-separated). This is followed by one column per sample, with the colon-separated tag in this field corresponding to the types specicfied in this column. Seven keywords are presented.|BGI_GD:DNM:SL_GT:ROH:FL_GT:AD:GQ|
+|Detail_INFO_Format|This column specifies the tag types and order (colon-separated). This is followed by one column per sample, with the colon-separated data in this column. Seven keywords are presented.|BGI_GD:DNM:SL_GT:ROH:FL_GT:AD:GQ|
 |BGI_GD|Tag that given to each sample based on the genotypes of his/her parents at the corresponding position. It describes from who each allele comes from.|g(B-N), d(M-P)\|d(P-M), g(B-N), d(M-P), d(P-M), d(N-B)fp, d(M-P)\|d(N-B)fp, g(B-N)\|d(P-M), g(B-N)\|d(P-M), g(B-N)\|d(M-P), d(P-M)\|d(N-B)fp, g(B-N)\|d(M-P), gd-unknown, g(B-N), g(B-N)|
 |DNM|Random forest classifier to distinguish true de novo SNVs|DNM-TP, DNM-FP|
-|SL_GT|Genotype result from GATK on sample level||
+|SL_GT|As mentioned before, we used two calling strategies in our pipeline. One is based on sample level, the other is based on family level. "SL_GT" is Genotype result from GATK on sample level||
 |ROH|Runs of homozygosity|ROH-unknown, ROH-lt5M, ROH-gt5M|
 |FL_GT|Genotype result from GATK on family level|||
 |AD|Allelic read depths for the reference and alternate alleles||
@@ -495,13 +495,13 @@ Due to alternative splicing, there may be multiple transcripts for a single gene
 
 * Recommended manipulations
 
-ROH：When the studying predigree is consanguineous union, homozygosity mapping analysis will be of great help. ROH tag in each sample detailed information column indicates such information. As showed below, for AR inheritance disease of consanguineous families, first filter out records that do not follow the AR inheritance pattern, then keep those with ROH-gt5M. Greater ROH regions are more likely the identical haplotypes which the parents themselves derived from the common ancestor.
+ROH：When the studying predigree is consanguineous union, homozygosity mapping analysis will be of great help. ROH tag in each sample detailed information column indicates such information. As showed below, for AR inheritance disease of consanguineous families, first filter out records that do not follow the AR inheritance pattern, then keep those with ROH-gt5M. ROH regions with greater size are more likely the identical haplotypes which the parents themselves derived from the common ancestor.
 
 ![样本信息-ROH](http://i.imgur.com/ZxTMUBx.gif)
 
 * Recommended manipulations
 
-DNM: BGI_GD and DNM tags can both be used to find de novo mutations. Figure below show first keep records that cosegregate with corresponding inheritance, then use the DNM tag to locate de novo SNVs that were considered as true positive by random forest classifier.
+DNM: BGI_GD and DNM tags can both be used to find de novo mutations. Figure below show first keep records that cosegregate with corresponding inheritance (usually the AD inheritance), then use the DNM tag to locate de novo SNVs that were considered as true positive by random forest classifier.
 
 ![样本信息-DNM](http://i.imgur.com/tf2cLZ1.gif)
 
@@ -510,8 +510,8 @@ DNM: BGI_GD and DNM tags can both be used to find de novo mutations. Figure belo
 	"a(b-c)" or "gd-unknown"
 
 > * Explanation：   
-	This tag is given to each sample based on the genotype of his/her parents at the corresponding position. It can be used to describe from who each allele comes from.
-	a, indicates whether the allele is germline or a de novo. Values for it could be [g, d], which represents germline and de novo, respectly.   
+	This tag is given to each sample based on the genotype of his/her parents at the corresponding position. It can be used to describe from whom each allele inherits.
+	a, indicates whether the allele is germline or a de novo mutation. Values for it could be [g, d], which represents germline and de novo, respectly.   
 	(b-c), '-' inside brackets separates two characters that describe the source of the allele. Values for 'b' and 'c' could be [M, P, B, N], which represents maternal, paternal, both, none.  
 	gd_unknown, meaning that the pipeline can not tell the source of each allele for that sample. This happens when parents genotypes are unknown.
 
@@ -519,10 +519,8 @@ DNM: BGI_GD and DNM tags can both be used to find de novo mutations. Figure belo
 	g(B-N), means that both allele of the sample are germline;   
 	d(M-P), means that allele from paternal side is a de novo mutation. 
 
-> * Function：
-	1. Filter out records with d(b-c) when germline genotypes are primarily interest;
-	2. Filter out records with g(b-c) when de novo mutations are primarily interest. If the variants are de novo SNVs, then tag DNM should be used to tell which are more reliable. When you are interested in de novo InDels, first kept records with "indel" presented in `VarType` and then focus on variants with d(b-c) tag to do the interpretation.
-
-
+> * Application：
+	1. Filter out records with d(b-c) in any of the case detailed information column when germline genotypes are primarily interest;
+	2. Filter out records with g(b-c) in any of the case detailed information column when de novo mutations are primarily interest. If the variants are de novo SNVs, then tag DNM should be used to tell which are more reliable. When you are interested in de novo InDels, first kept records with "indel" presented in `VarType` and then focus on variants with d(b-c) tag to do the interpretation.
 
 ----------
