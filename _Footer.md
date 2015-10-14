@@ -1,1 +1,1 @@
-Feedback please contact [Development Group](shenyulan@genomics.cn)
+Feedback please contact [Development Group](mailto:shenyulan@genomics.cn)
