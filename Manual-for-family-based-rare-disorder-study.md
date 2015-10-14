@@ -485,11 +485,11 @@ Due to alternative splicing, there may be multiple transcripts for a single gene
 |Detail_INFO_Format|This column specifies the tag types and order (colon-separated). This is followed by one column per sample, with the colon-separated data in this column. Seven keywords are presented.|BGI_GD:DNM:SL_GT:ROH:FL_GT:AD:GQ|
 |BGI_GD|Tag that given to each sample based on the genotypes of his/her parents at the corresponding position. It describes from who each allele comes from.|g(B-N), d(M-P)\|d(P-M), g(B-N), d(M-P), d(P-M), d(N-B)fp, d(M-P)\|d(N-B)fp, g(B-N)\|d(P-M), g(B-N)\|d(P-M), g(B-N)\|d(M-P), d(P-M)\|d(N-B)fp, g(B-N)\|d(M-P), gd-unknown, g(B-N), g(B-N)|
 |DNM|Random forest classifier to distinguish true de novo SNVs|DNM-TP, DNM-FP|
-|SL_GT|As mentioned before, we used two calling strategies in our pipeline. One is based on sample level, the other is based on family level. "SL_GT" is Genotype result from GATK on sample level||
+|SL_GT|As mentioned before, we used two calling strategies in our pipeline. One is based on sample level, the other is based on family level. "SL_GT" is Genotype result from GATK at sample level||
 |ROH|Runs of homozygosity|ROH-unknown, ROH-lt5M, ROH-gt5M|
-|FL_GT|Genotype result from GATK on family level|||
+|FL_GT|Genotype result from GATK at family level|||
 |AD|Allelic read depths for the reference and alternate alleles||
-|GQ|Genotype quality score derived from GATK on family level|0~99|
+|GQ|Genotype quality score derived from GATK at family level|0~99|
 
 * Recommended manipulations
 
