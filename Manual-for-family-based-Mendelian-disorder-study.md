@@ -35,7 +35,7 @@ Draw predigree for the studying family and decide the mode of inheritance.
 5. The number of affected individuals in non-consanguineous family is small (sometimes there is only one affected family member);
 
 
-* Characteristics of X-linked dominant inheritance (X-linked AD):
+* Characteristics of X-linked dominant inheritance:
 
 1. There is no male-to-male transmission;
 2. Daughters of affected males usually show disease traits while sons do not;
@@ -43,13 +43,13 @@ Draw predigree for the studying family and decide the mode of inheritance.
 4. Affected males often have earlier onset and more severe conditions than affected females;
 
 
-* Characteristics of X-linked recessive inheritance (X-linked AR):
+* Characteristics of X-linked recessive inheritance:
 
 1. There is no male-to-male transmission;
 2. Males are affected more often than females;
 
 
-* Characteristics of Y-linked inheritance (Y-linked):
+* Characteristics of Y-linked inheritance:
 
 1. Generally, only affected males can be observed;
 
