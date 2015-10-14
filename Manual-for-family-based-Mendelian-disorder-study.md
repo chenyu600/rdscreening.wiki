@@ -255,16 +255,16 @@ Genetic validations and functional validations for the candidate genes and varia
 ![位置和变异信息](http://i.imgur.com/K79ez7y.gif)
 
 > Note
-> * Our pipeline only consider positions of corresponding variants but not the `ALT` when trying to present the identifiers in `ID`. If it is a InDel, then a identifier will be presented as long as its position located within the InDel regions;
-> * Genotype in the candidate list follows the VCF format. The allele values are 0 for the reference allele (what is in the `REF`), 1 for the allele listed in ALT, 2 for the second allele list in `ALT` and so on. If a call cannot be made for a sample at a given locus, '.' is specified for each missing allele;
-> * There will be several records for a certain position if more than one alternate is found (comma separated list of alternate non-reference alleles in the `ALT`).
+> * Our pipeline only consider positions of corresponding variants but not the bases listed in `ALT` when trying to present the identifiers in `ID`. If the record is an InDel, then a identifier will be presented as long as its position located within the InDel regions;
+> * Genotype in the candidate list follows the VCF format. The allele values are 0 for the reference allele (what is in `REF`), 1 for the allele listed in ALT, 2 for the second allele list in `ALT` and so on. If a call cannot be made for a sample at a given locus, '.' is specified for each missing allele;
+> * There will be several records for a certain position if more than one alternate is found (comma separated list of alternate non-reference alleles in `ALT`).
 
 #### Allele frequency in various databases
 
 * Example
 
 |\# of databases (AF>0.005)|KG|ESP|PVFD|IN-HOUSE-1|IN-HOUSE-2|IN-HOUSE-3|CG|HapMap|Wellderly|ExAC|
-|----|----- | ----| ----|----- | ----| ----|----|----- | ----| ----|
+|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 |0|0.0006|0.0002|0.0005|0.0005|-1|-1|-1|-1|-1|0.00074549|
 
 
@@ -272,7 +272,7 @@ Genetic validations and functional validations for the candidate genes and varia
 
 |Column|Explanation|
 |:----:|----|
-|\# of databases (AF>0.005) |Number of databases in which the allele (present ahead) frequency is >0.005. We used 10 databases (both public and in-house databases) in our pipeline. If no frequency is available, '-1' will be presented  in the corresponding column.|
+|\# of databases (AF>0.005)|Number of databases in which the allele (present ahead) frequency is >0.005. We used 10 databases (both public and in-house databases) in our pipeline. If no frequency is available, '-1' will be presented in the corresponding column.|
 |KG|Public database, ~2500 WES/WGS|
 |ESP|Public database, ~6500 WES|
 |PVFD|BGI in-house database, ~1000 WES/WGS|
@@ -286,22 +286,23 @@ Genetic validations and functional validations for the candidate genes and varia
 
 * Recommended manipulations
 
-1. Quick filter：Fliter out records with >N `# of databases(AF>0.005)`. N could be 0,1,2,3.
-2. Advanced filter：Use different thresholds for different databases. The most frequently used threshold is 0.005. Researchers are encouraged to modify the threshold based on the prevalence of the studying disease.
+1. Quick filter：Filter out records with >N `# of databases(AF>0.005)`. N could be 0,1,2,3.
+2. Advanced filter：Use different thresholds for different databases. The most frequently used threshold is 0.005. Researchers are encouraged to modify the threshold based on the prevalence of the specific disease.
 
 ![群体频率数据库](http://i.imgur.com/5vBh7f5.gif)
 
 #### BGI in-house capture chips databases
+
 * Example
 
 |SureSelect_Human_All_Exon_V1|SureSelect_Human_All_Exon_V2|SureSelect_Human_All_Exon_50Mb|SureSelect_Human_All_Exon_V4|SureSelect_Human_All_Exon_V4+UTRs|SeqCapEZ_Exome_v2.0|SeqCapEZ_Exome_v3.0|
-|----|----- | ----| ----|----- | ----| ----|
+|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 |19|702|274|21|6|643|48|
 
 * Explanations
 
-|Column|Capture Platforms|Capture chips|\# samples|
-|:-----: |:-----:|:-----:|:-----:|
+|Column|Capture Platforms|Capture chips|\# of samples|
+|:-----:|:-----:|:-----:|:-----:|
 |SureSelect_Human_All_Exon_V1|Agilent|38.00Mbp|71|
 |SureSelect_Human_All_Exon_V2|Agilent|44.00Mbp|1103|
 |SureSelect_Human_All_Exon_50Mb|Agilent|50.00Mbp|390|
@@ -321,10 +322,11 @@ Genetic validations and functional validations for the candidate genes and varia
 > * In-house capture chips databases are only used in non-profit projects.
 
 #### Hazard prediction
+
 * Example
 
 |\# of tools (predicted harmful or conserved)|SIFT|PolyPhen2_HDIV|PolyPhen2_HVAR|LRT|MutationTaster|MutationAssessor|FATHMM|GERP_plus|PhyloP|SiPhy|Gerp|PhastCons|GWAWA|
-|----|----|----|----|----|----|----|----|----|----|----|----|----|-----|
+|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 |6|0.03|0.979|0.92|0.000074|0|4.06|2.16|3.74|0.783|11.0086|3.74|0.997|0.42|
  
 * Explanations
@@ -348,24 +350,25 @@ Genetic validations and functional validations for the candidate genes and varia
 
 * Recommended manipulations
 
-1. Quick filter：Filter out records with <N `# of tools (predicted harmful or conserved)`. Since hazard prediction tools have high false positive and high false negative, we suggest to use the information as a reference, but not as a criterion of filter. Therefore, N could be 0;
-2. Advanced filter: Use different thresholds for various tools. Since hazard prediction tools have high false positive and high false negative, we suggest to use the information as a reference, but not as a criterion of filter.
+1. Quick filter：Filter out records with <N `# of tools (predicted harmful or conserved)`. Since hazard prediction tools have high false positive and high false negative, these information are for reference only. Therefore, N could be 0;
+2. Advanced filter: Use different thresholds for various tools.
 
 ![有害性预测](http://i.imgur.com/y2rLocY.gif)
 
 #### Annotations for genes
+
 * Example
 
 |OMIM|GeneTag|GO_BP|GO_MF|GO_CC|KEGG_Pathway|Proteins_Expression_profiles_of_Normal_Tissue|
-|----|----- | ----| ----|----- | ----| ----|
-|Neutrophilia, hereditary, 162830 (3)|novel|GO:0006952,defense response\|GO:0007155,cell adhesion\|GO:0007165,signal transduction	|GO:0004872,receptor activity\|GO:0004896,cytokine receptor activity|GO:0005576,extracellular region\|GO:0005886,plasma membrane\|GO:0005887,integral to plasma membrane	|hsa04060,Cytokine-cytokine receptor interaction\|hsa04630,Jak-STAT signaling pathway\|hsa04640,Hematopoietic cell lineage\|hsa05200,Pathways in cancer|"ENSG00000119535" "skin 2" "epidermal cells" "Not detected" "APE" "Supportive"|
+|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
+|Neutrophilia, hereditary, 162830 (3)|novel|GO:0006952,defense response\|GO:0007155,cell adhesion\|GO:0007165,signal transduction|GO:0004872,receptor activity\|GO:0004896,cytokine receptor activity|GO:0005576,extracellular region\|GO:0005886,plasma membrane\|GO:0005887,integral to plasma membrane	|hsa04060,Cytokine-cytokine receptor interaction\|hsa04630,Jak-STAT signaling pathway\|hsa04640,Hematopoietic cell lineage\|hsa05200,Pathways in cancer|"ENSG00000119535" "skin 2" "epidermal cells" "Not detected" "APE" "Supportive"|
 
 * Explanations
 
 |Column|Explanation|
-|----|----|
-|OMIM|Information from OMIM for the mutated gene|
-|Genetag|Whether the mutated gene has ever been reported for the corresponding disease before. If the mutation is in a causative gene for the studying disease, it will present "known" for that variant in this column; otherwise, "novel" will be presented. This utility depends on the information (HGNC symbol of known causative genes) provided to the pipeline|
+|:----:|----|
+|OMIM|Annotations derived from OMIM database for the mutated gene|
+|Genetag|Whether the mutated gene has ever been reported for the corresponding disease before. If the mutation is in a causal gene for the studying disease, it will present "known" for that variant in this column; otherwise, "novel" will be presented. This utility depends on the information (HGNC symbol of known causative genes) provided to the pipeline|
 |[GO](http://geneontology.org) BP|Gene ontology annotation in terms of biological process|
 |[GO](http://geneontology.org) MF|Gene ontology annotation in terms of molecular function|
 |[GO](http://geneontology.org) CC|Gene ontology annotation in terms of cellular component|
@@ -382,7 +385,7 @@ Genetic validations and functional validations for the candidate genes and varia
 ![基因水平相关注释](http://i.imgur.com/tBI2Jhx.gif)
 
 #### Annotations for transcripts
-Due to alternative splicing, there may be several transcripts for a single gene. The same variant within different transcripts might have different consequence. For each variant our pipeline offers annotations for two transcripts that contains the corresponding variant. One is the transcript whose function was most affected by the mutation and the other is the canonical transcript of the gene defined by Ensembl.
+Due to alternative splicing, there may be multiple transcripts for a single gene. The same variant within different transcripts might have different consequence. For each variant our pipeline offers annotations for two transcripts that contain the corresponding variant. One is the transcript whose function was most affected by the mutation and the other is the canonical transcript of the gene defined by Ensembl.
 
 * Example
 
@@ -393,24 +396,24 @@ Due to alternative splicing, there may be several transcripts for a single gene.
 
 * Explanations
 
-|Annotation|Explanation|
-|----|----|
-|CLIN_SIG|clinical significance of variant from dbSNP; It should be one of the following value [unknown, untested, non-pathogenic, probable-non-pathogenic, probable, pathogenic, pathogenic, drug-response, histocompatibility, other];|
-|IMPACT|impact of variant, ranging from 1 to 34, with "1" meaning the most serious impact to the function|
-|Consequence|consequence type of the corresponding variation, detailed information please refer to  [VEP consequences](http://asia.ensembl.org/info/genome/variation/predicted_data.html#consequences)|
-|HGNC(SYMBOL)|gene symbol from HGNC| 
+|Column|Explanation|
+|:----:|----|
+|CLIN_SIG|Clinical significance of variant from dbSNP; It could be one of the following value [unknown, untested, non-pathogenic, probable-non-pathogenic, probable, pathogenic, pathogenic, drug-response, histocompatibility, other]|
+|IMPACT|Impact of variant, ranging from 1 to 34, with "1" meaning the most serious impact to the function|
+|Consequence|Consequence type of the corresponding variation, detailed information please refer to  [VEP consequences](http://asia.ensembl.org/info/genome/variation/predicted_data.html#consequences)|
+|HGNC(SYMBOL)|Gene symbol from HGNC| 
 |Feature|Ensembl stable ID of feature|
 |BIOTYPE|Biotype of transcript or regulatory feature|
-|HGVSc|the HGVS coding sequence name|
-|HGVSp|the HGVS protein sequence name|
-|Exon|the exon number involved in the mutation (out of total number)|
-|Intron|the intron number involved in the mutation (out of total number)|
-|DOMAINS|the source and identifer of any overlapping protein domains|
+|HGVSc|The HGVS coding sequence name|
+|HGVSp|The HGVS protein sequence name|
+|Exon|The exon number involved in the mutation (out of total number)|
+|Intron|The intron number involved in the mutation (out of total number)|
+|DOMAINS|The source and identifer of any overlapping protein domains|
 |SWISSPROT|UniProtKB/Swiss-Prot identifier of protein product|
 |TREMBL|UniProtKB/TrEMBL identifier of protein product|
 |UNIPARC|UniParc identifier of protein product|
-|SIFT|prediction and/or score from hazard prediction tools of SIFT|
-|PolyPhen|prediction and/or score from hazard prediction tools of PolyPhen|
+|SIFT|Prediction and/or score from hazard prediction tools of SIFT|
+|PolyPhen|Prediction and/or score from hazard prediction tools of PolyPhen|
 
 * Recommended manipulations
 
@@ -431,7 +434,7 @@ Due to alternative splicing, there may be several transcripts for a single gene.
 * Explanations
 
 |Field|Explanation|Values|
-|----|----|----|
+|:----:|----|:----:|
 |Target region or not|whether the varaint is inside ("TR") or outside ("FLANK") the target region of the capture chip used for this project|TR, FLANK|
 |Concordance|We apply two variants calling strategies in our pipeline. The first is the common practice of using GATK HaplotypeCaller, and the second one is to call variants on cohorts of samples using the HaplotypeCaller in GVCF mode. There are discrepancies between the results from these two calling strategies. Since being unable to tell which is correct by now, we use the first filed in this column to indicate whether the two results are concordant. "ACC" means results from the two calling strategies are concordant, while "DIFF" means the opposite|ACC, DIFF|
 |GATK filters|whether the corresponding variant has passed the GATK Variant Quality Score Recalibration(VQSR). Only the tag "PASS" means the variant is reliable according to the recalibration processure. However, there are false positive and false negative.|PASS, LowQual, VQSRTrancheSNP99.00to99.90, VQSRTrancheINDEL99.00to99.90, VQSRTrancheSNP99.90to100.00, VQSRTrancheINDEL99.90to100.00|
