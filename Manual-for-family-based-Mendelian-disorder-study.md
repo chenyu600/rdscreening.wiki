@@ -80,7 +80,7 @@ This method is suitable for disease whose number of known causative genes is sma
 
 * Linkage analysis
 
-This method is suitable for diseases that have multiple known causative genes and/or regions. It usually requires large predigrees.
+This method is suitable for diseases that have multiple known causative genes and/or regions. It usually requires  predigrees with large size.
 
 * Exome sequencing for one affected individual
 
