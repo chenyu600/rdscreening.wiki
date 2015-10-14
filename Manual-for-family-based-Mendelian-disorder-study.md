@@ -163,9 +163,9 @@ Basically, the bioinformatic analysis is a three-step pipeline, which includes a
 
 ## Screening and interpretation
 Sreening and interpretation refer to several steps, including 
-* (1) a serial of filters on variants, which will lead to a much smaller set of variants that may have cause the corresponding disease; 
-* (2) collection of evidences that support each suspicious variant as the causal mutation; 
-* (3) assessment of relationships between certain mutations with the clinical features of affected individuals;
+* (1) filter variants on the basis of several criteria;
+* (2) collect evidences to support causality of each suspicious variant; 
+* (3) assess relationships between certain mutations with the clinical features of affected individuals;
 
 Candidate causal variants derived from this stage would be passed to the next stage.
 
