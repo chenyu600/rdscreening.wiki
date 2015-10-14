@@ -1,4 +1,4 @@
-### Explanations for candidates list
+### Format specification for candidates list
 
 #### Position and variant information
 
