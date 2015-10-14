@@ -1,6 +1,6 @@
 # Manual for family-based Mendelian disorder study
 
-标签：Family-based Mendelian disorder BGI
+tag：Family-based Mendelian disorder BGI
 
 ---
 [Chinese version](https://github.com/chenyu600/rdscreening/wiki/rdscreening_chinese_manual-v20151001)   
