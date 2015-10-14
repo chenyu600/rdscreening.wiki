@@ -1,6 +1,6 @@
 # Manual for family-based rare disorder study
 
-tags：Family-based rare disorder BGI
+Tags：Family-based rare disorder BGI
 
 ---
 [Chinese version](https://github.com/chenyu600/rdscreening/wiki/rdscreening_chinese_manual-v20151001)   
