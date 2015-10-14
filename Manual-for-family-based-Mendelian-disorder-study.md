@@ -111,19 +111,19 @@ Based on information collected from previous steps, choose appropriate samples t
 
 1. Sequence 1~3 affected samples and 1~2 unaffected samples if possible;
 2. Sequence more samples (like 2~3 affected individuals and 1~2 unaffected individuals) if possible, when compound heterozygous mutation is being considered;
-3. If the studying predigree is a consanguineous family, homozygosity mapping could be used to narrow down the searching space. In such circumstances, fewer samples are required to be sequenced, say 1~2 affected individuals and 0~1 unaffected individuals;
+3. If the studying predigree is a consanguineous family, homozygosity mapping could be used to narrow down the searching space. In such circumstances, fewer samples are required to be sequenced, say 1~2 affected individuals and 0~1 unaffected individual;
 
 
 * Guideline for choosing samples in X-linked predigree:
 
 1. 1~3 affected samples are enough if it is X-linked dominant inheritance;
 2. Affected males are preferable to affected females;
-3. 1~2 affected samples will be enough if there are results of linkage analysis;
+3. 1~2 affected samples will be enough if there are positive results of linkage analysis;
 
 
 > Note
 > * Guidelines above are proposed given that there are enough samples, adequate fund and available DNA samples. However, researchers should choose practical strategy based on specific questions;
-> * Guidelines above are for single family. If there are multiple predigrees, heterogeneity of the particular disease has to be taken into account. Samples with identical conditions are suggested to be analyzed together;
+> * Guidelines above are for single family. While studying multiple familes, heterogeneity of the particular disease has to be taken into account. Samples with identical conditions are suggested to be analyzed together;
 > * When considering de novo mutations in sporadic patients, we suggest to sequence the affected individual and his/her parents.
 
 
@@ -167,7 +167,7 @@ Sreening and interpretation refer to several steps, including
 * (2) collection of evidences that support each suspicious variant as the causal mutation; 
 * (3) assessment of relationships between certain mutations with the clinical features of affected individuals;
 
-Candidate causal variants derived from this stage would pass to the next stage.
+Candidate causal variants derived from this stage would be passed to the next stage.
 
 To prioritize genes and variants with a greater probability to cause the studying disease, we suggest considering the following aspects:
 
@@ -184,16 +184,16 @@ Considering the severe symptoms of Mendelian diseases, we usually suppose that c
 > * Variants within different genetic elements can cause various consequences. Tools like VEP can annotate ~30 kinds of consequences, ranging from the severe kinds like transcript_ablation to less serious kinds like intergenic_variant. Different tools may have different names for the same consequence. Researchers should understand the basic meaning of each consequence.
 
 ### Cosegregation
-Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a predigree. That is all affected family members are the disease genotype while the other members are not.
+Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a family. That is all affected family members are the disease genotype while the other members are not.
 
 ### Hazard prediction
-Generally speaking, conserved regions on genome refer to regions that have been suffering from strong negative selection. Mutations within such regions are much more likely to cause diseases. There are various tools that predict the hazards caused by certain mutations based on conservation. Different tools have their own features. Researchers should use them on the basis on the actual situations.
+Generally speaking, conserved regions on genome refer to regions that have been suffering from strong negative selection. Mutations within such regions are much more likely to cause diseases. There are various tools that predict the hazards caused by certain mutations in the light of conservation. Different tools have their own features. Researchers should use them on the basis of the actual situations.
 
 > Note
-> * There are two major categories of hazards prediction tools. One is based on the conservation of nucleotide sequences, and the other is based on the conservation of protein sequences. Tools like phastCons，GERP，and phyloP belong to the former category while tools like SIFT and polyPhen belong to the latter category. New tools continue to emerge, but they are all criticized for high false positive and false negative. Results from such tools should only be treated as consultations, but not as filter criteria.
+> * There are two major categories of hazards prediction tools. One is based on the conservation of nucleotide sequences, and the other is based on the conservation of protein sequences. Tools like phastCons，GERP，and phyloP belong to the former category while tools like SIFT and polyPhen belong to the latter category. New tools continue to emerge, but they are all criticized for high false positive and false negative. Results from such tools are for reference only.
 
 ### Interpretation
-After performing previous filters, researchers now have a much smaller subset of variants that might have cause the studying disease. Next step is to collect evidences that support each of them being the causal mutation and to evaluate the relationships between those candidates with clinical features of affected individuals. See [Guidelines for investigating causality of sequence variants in human disease]
+After performing previous filters, researchers should now have a much smaller subset of variants that may have cause the studying disease. Interpretation mainly refers to collection of evidences that support each of them being the causal mutation and assessment of the relationships between those candidates with clinical features of affected individuals. See [Guidelines for investigating causality of sequence variants in human disease]
 
 http://www.nature.com/nature/journal/v508/n7497/abs/nature13127.html
 
@@ -203,11 +203,11 @@ http://www.nature.com/nature/journal/v508/n7497/abs/nature13127.html
 > ![解读证据分类](http://i.imgur.com/KPvgLGt.jpg)
 
 ## Validation
-Both the candidated gene and variant itself need to be validated. Validations from genetics and gene function have to be performed. Functional validations are suggested to be done in terms of bioinformatics and experiments. Conclusion that certain mutation is the cause of a particular disease should be drawn with extra caution.
+Genetic validations and functional validations for the candidate genes and variants themselves require equal consideration to determine their relevance to the corresponding disease. Functional validations are suggested to be done in terms of bioinformatics and experiments. Researchers should bear in mind that any conclusion that certain mutation is the cause of a particular disease should be drawn with extra caution.
 
 ### Genetic validation
-* Validation within the studying predigree
-* Validation within other predigrees or sporadic patients
+* Validation within the studying family
+* Validation within other families or sporadic patients
 * Validation within unaffected populations
 
 ### Functional validation
@@ -230,9 +230,8 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 * Example
 
 |CHR|POS|ID|REF|ALT|VarType|Allele|
-|----- | ----| ----|----- | ----| ----|----|
+|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |1|987189|rs540580770|C|T|snv|T|
-
 
 * Explanations
 
@@ -240,18 +239,18 @@ Both the candidated gene and variant itself need to be validated. Validations fr
 |:----:|----|
 |CHR|Chromosome|
 |POS|Position|
-|ID|Identifiers in dbSNP or COSMIC database, `.` represents that there is no record for this position|
-|REF|Nucleotides on reference genome on corresponding position|
+|ID|Identifiers derived from dbSNP or COSMIC database, `.` represents that there is no record for this position|
+|REF|Reference base(s)|
 |ALT|Comma separated list of alternate non-reference alleles called on at least one of the samples|
 |VarType|Variant type|
-|Allele|One of the bases list in the `ALT`|
+|Allele|One of the bases list in `ALT`|
 
-* Recommended manipulations
+* Common practice 
 
-1. Use the built-in filter of Excel to gain variants of specific variant type by filtering on `VarType`;
-2. Use the built-in filter of Excel to gain variants that located on specific chromosomes by filtering on `CHR`;
-3. Use the built-in filter of Excel to gain variants on specific position by filtering on `POS`;
-4. Use the built-in filter of Excel to gain variants with specific identifiers by filtering on `ID`.
+1. Perform filter on `VarType` by using built-in filter of Excel to gain variants of specific variant type;
+2. Perform filter on `CHR` by using built-in filter of Excel to gain variant that located on specific chromosomes;
+3. Perform filter on `POS` by using built-in filter of Excel to gain variants on specific position;
+4. Perform filter on `ID` by using built-in filter of Excel to gain variants with specific identifiers;
 
 ![位置和变异信息](http://i.imgur.com/K79ez7y.gif)
 
