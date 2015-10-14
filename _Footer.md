@@ -1,1 +1,1 @@
-Bug report please contact shenyulan@genomics.cn
+Contact rdscreening dev
