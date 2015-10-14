@@ -1,6 +1,6 @@
-# Manual for family-based rare disorder study
+# Manual for family-based rare disease study
 
-Tags：Family-based rare disorder BGI
+Tags：Family-based rare disease BGI
 
 ---
 [Chinese version](https://github.com/chenyu600/rdscreening/wiki/rdscreening_chinese_manual-v20151001)   
@@ -8,10 +8,10 @@ Tags：Family-based rare disorder BGI
 
 ---
 
-This manual presents instructions on applying whole exome/genome sequencing on family-based rare disorder study. Basically, it is a five-stage process which includes preparation, library construction and sequencing, bioinformatic analysis, screening and interpretation, and validation (Figure 1). Work for each stage is equally important.
+This manual presents instructions on applying whole exome/genome sequencing on family-based rare disease study. Basically, it is a five-stage process which includes preparation, library construction and sequencing, bioinformatic analysis, screening and interpretation, and validation (Figure 1). Work for each stage is equally important.
 
 ![research_strategy](http://i.imgur.com/PXLshej.png)
-Figure 1 | General process for family-based Mendelian disorder study using WES/WGS
+Figure 1 | General process for family-based rare disease study using WES/WGS
 
 ## Preparation
 Preparation is primarily a serial of investigations. The purpose of this stage to fully understand the predigree information and the studying disease, so that rational strategy can be designed. We recommend that researchers investigate the following aspects:
