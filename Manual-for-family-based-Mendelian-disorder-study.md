@@ -360,7 +360,7 @@ Genetic validations and functional validations for the candidate genes and varia
 * Example
 
 |OMIM|GeneTag|GO_BP|GO_MF|GO_CC|KEGG_Pathway|Proteins_Expression_profiles_of_Normal_Tissue|
-|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
+|:----:|:----:|:----|:----|:----|:----|:----|
 |Neutrophilia, hereditary, 162830 (3)|novel|GO:0006952,defense response\|GO:0007155,cell adhesion\|GO:0007165,signal transduction|GO:0004872,receptor activity\|GO:0004896,cytokine receptor activity|GO:0005576,extracellular region\|GO:0005886,plasma membrane\|GO:0005887,integral to plasma membrane	|hsa04060,Cytokine-cytokine receptor interaction\|hsa04630,Jak-STAT signaling pathway\|hsa04640,Hematopoietic cell lineage\|hsa05200,Pathways in cancer|"ENSG00000119535" "skin 2" "epidermal cells" "Not detected" "APE" "Supportive"|
 
 * Explanations
@@ -439,11 +439,11 @@ Due to alternative splicing, there may be multiple transcripts for a single gene
 |Concordance|We apply two variants calling strategies in our pipeline. The first is the common practice of using GATK HaplotypeCaller, and the second one is to call variants on cohorts of samples using the HaplotypeCaller in GVCF mode. There are discrepancies between the results from these two calling strategies. Since being unable to tell which is correct by now, we use the first filed in this column to indicate whether the two results are concordant. "ACC" means results from the two calling strategies are concordant, while "DIFF" means the opposite|ACC, DIFF|
 |GATK filters|whether the corresponding variant has passed the GATK Variant Quality Score Recalibration(VQSR). Only the tag "PASS" means the variant is reliable according to the recalibration processure. However, there are false positive and false negative.|PASS, LowQual, VQSRTrancheSNP99.00to99.90, VQSRTrancheINDEL99.00to99.90, VQSRTrancheSNP99.90to100.00, VQSRTrancheINDEL99.90to100.00|
 
-* Recommended manipulations
+* Note
 
 1. Target regions refer to those that are covered exactly by the designed probes. Generally speaking, such regions should have been well-sequenced. Flanking regions refers to +/-200bp around each target regions. Though flanking regions might not sequenced as well as the target regions, it is recommended to make best use of it.
-2. Different variant calling tools might produce different genotypes for the same position. Our pipeline will perform modification when there is discrepancy. However, not all modification are correct. It can only be validated by Sanger sequencing.
-3. Our pipeline perform GATK VQSR which use Gaussian model to score variant quality for filtering purposes. Variants with "PASS" are treated as reliable.
+2. Different variant calling tools might produce different genotypes for the same position. Our pipeline have integrated four calling tools (GATK, SOAPsnp, SAMtools, and Platypus). It is not uncommon these tools produce discordant genotypes for same positions. Our pipeline will perform modification when there is discrepancy. However, not all modification are correct. Sanger sequencing has the final say in such situations. 
+3. Our pipeline perform GATK VQSR on variants resulted from GATK. Briefly, VQSR use Gaussian model to score variant quality for filtering purposes. Variants with "PASS" are treated as reliable.
 
 ![质控相关注释](http://i.imgur.com/ywVfKDG.gif)
 
@@ -452,13 +452,13 @@ Due to alternative splicing, there may be multiple transcripts for a single gene
 * Example
 
 |AD|AR|XL|
-|----|----|----|
+|:----:|:----:|:----:|
 |AD:YY:2:3:0|AR:YN:0:3:0|XL:YN:0:0:0|
 
 * Explanations
 
 |Field|Explanation|Value|
-|----|----|----|
+|:----:|----|:----:|
 |Mode of inheritance||AD/AR/XL/Compound Heterozygous
 |Genotype||Y/N|
 |Cosegregate||Y/N|
@@ -468,20 +468,21 @@ Due to alternative splicing, there may be multiple transcripts for a single gene
 
 * Recommended manipulations
 
-1. Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causal mutations cosegregate with affected individuals within a predigree. That is affected family members are all disease caused genotype while unaffected family members are not. Figure below show how to filter based on cosegregation when the studying disease is AR inheritance. There are 2 affected samples (cases) and 3 unaffected samples (controls). "AR:YY:2:3:0" means that 2 cases and 3 controls have been successfully be genotyped at the corresponding position, and all of their genotypes follow the cosegregation. Records with such tags should be kept for further investigation. "AR:NY:2:2:0" indicates 1 control has not been genotyped. However, samples that have been genotyped follow the cosegregation. Variants like these kind should also be kept to avoid false negative. Sanger sequencing can be a remedy when NGS and bioinformatic analysis fail to genotype samples.
+1. Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causal mutations cosegregate with affected individuals within a famlily. Figure below show how to filter based on cosegregation when the studying disease is AR inheritance. There are 2 affected samples (cases) and 3 unaffected samples (controls). "AR:YY:2:3:0" means that 2 cases and 3 controls have been successfully be genotyped at the corresponding position, and all of their genotypes follow the cosegregation. Records with such tags should be kept for further investigation. "AR:NY:2:2:0" indicates 1 control has not been genotyped. However, samples that have been successfully genotyped follow the cosegregation. Variants like these kind should also be kept to avoid false negative. Sanger sequencing can be a remedy when NGS and bioinformatic analysis fail to genotype samples.
 
 ![家系分离信息](http://i.imgur.com/a3ZQdqF.gif)
 
 #### Detailed sample information
+
 * Example
 
 |Detail_INFO_Format|detail-case-1|detail-case-2|detail-control-3|detail-control-4|detail-control-5|case-1|case-2|control-3|control-4|control-5|
-|----|----|----|----|----|----|----|----|----|----|----|
+|:----:|:----|:----|:----|:----|:----|:----:|:----:|:----:|:----:|:----:|
 |BGI_GD:DNM:SL_GT:ROH:FL_GT:AD:GQ|'d(M-P)\|d(P-M):DNM-FP:0/1:ROH-lt5M:0/1:2,6:45'|'d(M-P)\|d(P-M):DNM-FP:0/1:ROH-lt5M:0/1:7,3:86'|'gd-unknown:DNM-unknown:0/0:ROH-lt5M:0/0:11,0:21'|'gd-unknown:DNM-unknown:0/0:ROH-lt5M:0/0:6,0:.'|'g(B-N):DNM-unknown:0/0:ROH-Unkown:0/0:7,0:21'|'0/1'|'0/1'|'0/0'|'0/0'|'0/0'|
 
 * Explanation
 
-|Field|Explanation|Value|
+|Column / Field|Explanation|Value||||
 |:-------:|-------|-------|
 |Detail_INFO_Format|This column specifies the tag types and order (colon-separated). This is followed by one column per sample, with the colon-separated tag in this field corresponding to the types specicfied in this column. Seven keywords are presented.|BGI_GD:DNM:SL_GT:ROH:FL_GT:AD:GQ|
 |BGI_GD|Tag that given to each sample based on the genotypes of his/her parents at the corresponding position. It describes from who each allele comes from.|g(B-N), d(M-P)\|d(P-M), g(B-N), d(M-P), d(P-M), d(N-B)fp, d(M-P)\|d(N-B)fp, g(B-N)\|d(P-M), g(B-N)\|d(P-M), g(B-N)\|d(M-P), d(P-M)\|d(N-B)fp, g(B-N)\|d(M-P), gd-unknown, g(B-N), g(B-N)|
