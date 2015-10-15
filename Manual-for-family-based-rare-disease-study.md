@@ -155,7 +155,7 @@ Basically, the bioinformatic analysis is a three-step pipeline, which includes a
 
 > Note
 
-> Pipeline developed by BGI is primarily designed for family-based Mendelian disorder study. Features of our pipeline are list below：
+> Pipeline developed by BGI is primarily designed for family-based rare disorder study. Features of our pipeline are list below：
 > * Our pipeline has packed the whole analysis procedure, offering simple one-button operation;
 > * Our pipeline integrates several mapping and variant calling tools, and provides users with high quality variants;
 > * In additional to the common annotations like allele frequency, hazards prediction, and gene functions, our pipeline also includes many other useful annotations that help to screen and interpret variants;
@@ -172,19 +172,19 @@ Candidate causal variants derived from this stage would be passed to the next st
 To prioritize genes and variants with a greater probability to cause the studying disease, we suggest considering the following aspects:
 
 ### Low prevalence
-Considering the low prevalence of Mendelian diseases, causal alleles are supposed to have pretty low frequency in the population. Therefore, filtering out variants with high frequency in various databases is a common practice.
+Considering the low prevalence of rare diseases, causal alleles are supposed to have pretty low frequency in the population. Therefore, filtering out variants with high frequency in various databases is a common practice.
 
 > Note
 > * The most frequently used threshold is 0.005. It means that the corresponding allele is less than five per thousand within certain population. However, different diseases have their own prevalence. Researchers are encouraged to modify this threshold based on reviews of the specific disease. If it is a disease of dominant inheritance, then threshold of 0.005 means that the prevalence is about 5/1,000. If it is a disease of recessive inheritance, then threshold of 0.005 means that the prevalence is square of 0.005, which is 2.5/100,000.
 
 ### Functional impact
-Considering the severe symptoms of Mendelian diseases, we usually suppose that causal mutations tent to have serious consequences on gene transcription and/or translation. Therefore, variants that cause severe functional impact, such as transcript_ablation，splice_acceptor_variant，splice_donor_variant，stop_gained，frameshift_variant，stop_lost，and missense_variant, can be researchers' first priority. 
+Considering the severe symptoms of rare diseases, variants that have serious consequences on gene transcription and/or translation are intrinsically more plausible disease candidates. Therefore, variants that cause severe functional impact, such as transcript_ablation，splice_acceptor_variant，splice_donor_variant，stop_gained，frameshift_variant，stop_lost，and missense_variant, can be researchers' first priority. 
 
 > Note
 > * Variants within different genetic elements can cause various consequences. Tools like VEP can annotate ~30 kinds of consequences, ranging from the severe kinds like transcript_ablation to less serious kinds like intergenic_variant. Different tools may have different names for the same consequence. Researchers should understand the basic meaning of each consequence.
 
 ### Cosegregation
-Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a family. That is all affected family members are the disease genotype while the other members are not.
+Since mutations causing rare diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a family. That is all affected family members are the disease genotype while the other members are not.
 
 ### Hazard prediction
 Generally speaking, conserved regions on genome refer to regions that have been suffering from strong negative selection. Mutations within such regions are much more likely to cause diseases. There are various tools that predict the hazards caused by certain mutations in the light of conservation. Different tools have their own features. Researchers should use them on the basis of the actual situations.
@@ -466,7 +466,7 @@ Due to alternative splicing, there may be multiple transcripts for a single gene
 
 * Recommended manipulations
 
-1. Since mutations causing Mendelian diseases tend to affect gene functions directly, we usually suppose that causal mutations cosegregate with affected individuals within a famlily. Figure below show how to filter based on cosegregation when the studying disease is AR inheritance. There are 2 affected samples (cases) and 3 unaffected samples (controls). "AR:YY:2:3:0" means that 2 cases and 3 controls have been successfully be genotyped at the corresponding position, and all of their genotypes follow the cosegregation. Records with such tags should be kept for further investigation. "AR:NY:2:2:0" indicates 1 control has not been genotyped. However, samples that have been successfully genotyped follow the cosegregation. Variants like these kind should also be kept to avoid false negative. Sanger sequencing can be a remedy when NGS and bioinformatic analysis fail to genotype samples.
+1. Since mutations causing rare diseases tend to affect gene functions directly, we usually suppose that causal mutations cosegregate with affected individuals within a famlily. Figure below show how to filter based on cosegregation when the studying disease is AR inheritance. There are 2 affected samples (cases) and 3 unaffected samples (controls). "AR:YY:2:3:0" means that 2 cases and 3 controls have been successfully be genotyped at the corresponding position, and all of their genotypes follow the cosegregation. Records with such tags should be kept for further investigation. "AR:NY:2:2:0" indicates 1 control has not been genotyped. However, samples that have been successfully genotyped follow the cosegregation. Variants like these kind should also be kept to avoid false negative. Sanger sequencing can be a remedy when NGS and bioinformatic analysis fail to genotype samples.
 
 ![家系分离信息](http://i.imgur.com/a3ZQdqF.gif)
 
