@@ -58,7 +58,7 @@ Draw predigree for the studying family and decide the mode of inheritance.
 > * Sometimes it is hard to tell whether it is X-linked dominant inheritance or autosomal dominant inheritance.
 
 ### Clinical features
-Record clinical features of each affected individual faithfully. It is the basis for an accurate diagnosis for each affected individual. Besides, this work is also critical to the follow-up interpretation of the clinical relevance of variants.
+Record clinical features of each affected individual faithfully. It is the basis for an accurate diagnosis for each affected individual. Besides, this work is also crucial to the follow-up interpretation of the clinical relevance of variants.
 
 
 > Note
