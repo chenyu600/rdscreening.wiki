@@ -4,7 +4,7 @@ Tags：Family-based rare disease BGI
 
 ---
 [Chinese version](https://github.com/chenyu600/rdscreening/wiki/rdscreening_chinese_manual-v20151001)   
-[English version](https:https://github.com/chenyu600/rdscreening/wiki/Manual-for-Mendelian-disorder-based-on-predigree)
+[English version](https://github.com/chenyu600/rdscreening/wiki/Manual-for-family-based-rare-disease-study)
 
 ---
 
