@@ -142,7 +142,7 @@ Based on information collected from previous steps, choose appropriate samples t
 
 
 ## Library construction and sequencing
-As the title suggests, this stage includes library construction and sequencing. Compared with WGS, WES required an extra step in library construction: targeted enrichment of the exon-coding portions of the genome. This step involves choosing capture platforms.
+As the title suggests, this stage includes library construction and sequencing. It is mainly the process of data acquisition. Compared with WGS, WES required an extra step in library construction: targeted enrichment of the exon-coding portions of the genome. This step involves choosing capture platforms.
 
 ### Sequencing platforms
 Sequencing platforms here mainly refer to Illumina, Complete Genomics，and Ion proton. Each platform has several kinds of sequencers with its own characteristics. Researchers are encouraged to choose a proper sequencer on the basis of the specific questions.
