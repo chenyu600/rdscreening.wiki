@@ -187,7 +187,7 @@ Considering the severe symptoms of rare diseases, variants that have serious con
 Since mutations causing rare diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a family. That is all affected family members are the disease genotype while the other members are not.
 
 ### Hazard prediction
-Generally speaking, conserved regions on genome refer to regions that have been suffering from strong negative selection. Mutations within such regions are much more likely to be deleterious and cause diseases. There are various tools that predict the hazards caused by certain mutations in the light of conservation. Different tools have their own features. Researchers should use them on the basis of the actual situations.
+Generally speaking, conserved regions on genome refer to regions that have been suffering from strong negative selection. Mutations within such regions are much more likely to be deleterious and cause diseases. There are various tools that estimate deleteriousness of human genetic variants in the light of conservation. Different tools have their own features. Researchers should use them on the basis of the actual situations.
 
 > Note
 > * There are two major categories of hazards prediction tools. One is based on the conservation of nucleotide sequences, and the other is based on the conservation of protein sequences. Tools like phastCons，GERP，and phyloP belong to the former category while tools like SIFT and polyPhen belong to the latter category. New tools continue to emerge, but they are all criticized for high false positive and false negative. Results from such tools are for reference only.
