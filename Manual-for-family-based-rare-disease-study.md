@@ -184,7 +184,7 @@ Considering the severe symptoms of rare diseases, variants that have serious con
 > * Variants within different genetic elements can cause various consequences. Tools like VEP can annotate ~30 kinds of consequences, ranging from the severe kinds like transcript_ablation to less serious kinds like intergenic_variant. Different tools may have different names for the same consequence. Researchers should understand the basic meaning of each consequence.
 
 ### Cosegregation
-Since mutations causing rare diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a family. That is all affected family members are the disease genotype while the other members are not.
+Since mutations underlying rare diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a family. That is all affected family members are the disease genotype while the other members are not.
 
 ### Hazard prediction
 Generally speaking, conserved regions on genome refer to regions that have been suffering from strong negative selection. Mutations within such regions are much more likely to be deleterious and cause diseases. There are various tools that estimate deleteriousness of human genetic variants in the light of conservation. Different tools have their own features. Researchers should use them on the basis of the actual situations.
