@@ -14,10 +14,10 @@ This manual presents instructions on applying whole exome/genome sequencing on f
 Figure 1 | General process for family-based rare disease study using WES/WGS
 
 ## Preparation
-Preparation is primarily a serial of investigations. The purpose of this stage to fully understand the predigree information and the studying disease, so that rational strategy can be designed. We recommend that researchers investigate the following aspects:
+Preparation is primarily a serial of investigations. The purpose of this stage to fully understand the pedigree information and the studying disease, so that rational strategy can be designed. We recommend that researchers investigate the following aspects:
 
-### Predigree analysis 
-Draw predigree for the studying family and decide the mode of inheritance.
+### Pedigree analysis 
+Draw pedigree for the studying family and decide the mode of inheritance.
 
 * Characteristics of autosomal dominant inheritance (AD):
 
@@ -80,7 +80,7 @@ This method is suitable for disease whose number of known causative genes is sma
 
 * Linkage analysis
 
-This method is suitable for diseases that have multiple known causative genes and/or regions. It usually requires  predigrees with large size.
+This method is suitable for diseases that have multiple known causative genes and/or regions. It usually requires  pedigrees with large size.
 
 * Exome sequencing for one affected individual
 
@@ -100,21 +100,21 @@ Based on information collected from previous steps, choose appropriate samples t
 4. Considering the individual differences in onset age, controls should be picked up from elder generations；
 
 
-* Guideline for choosing samples in AD predigree:
+* Guideline for choosing samples in AD pedigree:
 
 1. Sequence 2~4 affected samples and 1~2 unaffected samples if possible;
 2. Sequence the proband and his/her parents if possible, when a de novo mutation is being considered;
 3. Fewer samples are required to be sequenced (sometimes even 1 affected individual) if there are positive results from linkage analysis;
 
 
-* Guideline for choosing samples in AR predigree:
+* Guideline for choosing samples in AR pedigree:
 
 1. Sequence 1~3 affected samples and 1~2 unaffected samples if possible;
 2. Sequence more samples (like 2~3 affected individuals and 1~2 unaffected individuals) if possible, when compound heterozygous mutation is being considered;
-3. If the studying predigree is a consanguineous family, homozygosity mapping could be used to narrow down the searching space. In such circumstances, fewer samples are required to be sequenced, say 1~2 affected individuals and 0~1 unaffected individual;
+3. If the studying pedigree is a consanguineous family, homozygosity mapping could be used to narrow down the searching space. In such circumstances, fewer samples are required to be sequenced, say 1~2 affected individuals and 0~1 unaffected individual;
 
 
-* Guideline for choosing samples in X-linked predigree:
+* Guideline for choosing samples in X-linked pedigree:
 
 1. 1~3 affected samples are enough if it is X-linked dominant inheritance;
 2. Affected males are preferable to affected females;
@@ -493,7 +493,7 @@ Due to alternative splicing, there may be multiple transcripts for a single gene
 
 * Recommended manipulations
 
-ROH：When the studying predigree is consanguineous union, homozygosity mapping analysis will be of great help. ROH tag in each sample detailed information column indicates such information. As showed below, for AR inheritance disease of consanguineous families, first filter out records that do not follow the AR inheritance pattern, then keep those with ROH-gt5M. ROH regions with greater size are more likely the identical haplotypes which the parents themselves derived from the common ancestor.
+ROH：When the studying pedigree is consanguineous union, homozygosity mapping analysis will be of great help. ROH tag in each sample detailed information column indicates such information. As showed below, for AR inheritance disease of consanguineous families, first filter out records that do not follow the AR inheritance pattern, then keep those with ROH-gt5M. ROH regions with greater size are more likely the identical haplotypes which the parents themselves derived from the common ancestor.
 
 ![样本信息-ROH](http://i.imgur.com/ZxTMUBx.gif)
 
