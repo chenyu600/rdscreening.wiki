@@ -10,7 +10,7 @@ Tags：Family-based rare disease BGI
 
 This manual presents instructions on applying whole exome/genome sequencing on family-based rare disease study. Basically, it is a five-stage process which includes preparation, library construction and sequencing, bioinformatic analysis, screening and interpretation, and validation (Figure 1). Work for each stage is equally important.
 
-![research_strategy](http://i.imgur.com/PXLshej.png)
+![strategy](http://i.imgur.com/j2S4ZUx.jpg)
 Figure 1 | General process for family-based rare disease study using WES/WGS
 
 ## Preparation
