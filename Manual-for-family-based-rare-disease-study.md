@@ -301,11 +301,11 @@ Genetic validations and functional validations for the candidate genes and varia
 
 |Column|Capture Platforms|Capture chips|\# of samples|
 |:-----:|:-----:|:-----:|:-----:|
-|SureSelect_Human_All_Exon_V1|Agilent|38.00Mbp|71|
-|SureSelect_Human_All_Exon_V2|Agilent|44.00Mbp|1103|
-|SureSelect_Human_All_Exon_50Mb|Agilent|50.00Mbp|390|
-|SureSelect_Human_All_Exon_V4|Agilent|51.00Mbp|27|
-|SureSelect_Human_All_Exon_V4+UTRs|Agilent|71.00Mbp|7|
+|SureSelect_Human_All_Exon_V1|Agilent|38Mbp|71|
+|SureSelect_Human_All_Exon_V2|Agilent|44Mbp|1103|
+|SureSelect_Human_All_Exon_50Mb|Agilent|50Mbp|390|
+|SureSelect_Human_All_Exon_V4|Agilent|51Mbp|27|
+|SureSelect_Human_All_Exon_V4+UTRs|Agilent|71Mbp|7|
 |SeqCapEZ_Exome_v2.0|NimbleGen|44.1Mbp|1026|
 |SeqCapEZ_Exome_v3.0|NimbleGen|64Mbp|82|
 
@@ -317,9 +317,9 @@ Genetic validations and functional validations for the candidate genes and varia
 
 > Note
 > * In-house capture chips databases are used to get rid of system error. Suppose that a variant is of low frequency in population, but frequently detected by NGS, then it is more likely to be a system error rather than a variant;
-> * In-house capture chips databases are only used in non-profit projects.
+> * In-house capture chips databases are used only in non-profit projects.
 
-#### Hazard prediction
+#### Prediction of deleteriousness and conservation 
 
 * Example
 
@@ -398,7 +398,7 @@ Due to alternative splicing, there may be multiple transcripts for a single gene
 |:----:|----|
 |CLIN_SIG|Clinical significance of variant from dbSNP; It could be one of the following value [unknown, untested, non-pathogenic, probable-non-pathogenic, probable, pathogenic, pathogenic, drug-response, histocompatibility, other]|
 |IMPACT|Impact of variant, ranging from 1 to 34, with "1" meaning the most serious impact to the function|
-|Consequence|Consequence type of the corresponding variation, detailed information please refer to  [VEP consequences](http://asia.ensembl.org/info/genome/variation/predicted_data.html#consequences)|
+|Consequence|Consequence type caused by the corresponding variation, detailed information please refer to  [VEP consequences](http://asia.ensembl.org/info/genome/variation/predicted_data.html#consequences)|
 |HGNC(SYMBOL)|Gene symbol from HGNC| 
 |Feature|Ensembl stable ID of feature|
 |BIOTYPE|Biotype of transcript or regulatory feature|
