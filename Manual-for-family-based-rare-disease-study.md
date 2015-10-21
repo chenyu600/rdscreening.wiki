@@ -14,7 +14,7 @@ This manual presents instructions on applying whole exome/genome sequencing on f
 Figure 1 | General process for family-based rare disease study using WES/WGS
 
 ## Preparation
-Preparation is primarily a serial of investigations. The purpose of this stage to fully understand the pedigree information and the studying disease, so that rational strategy can be designed. We recommend that researchers investigate the following aspects:
+Preparation is primarily a serial of investigations. The purpose of this stage to fully understand the pedigree information and the studying disease, so that rational strategy can be designed. Researchers are recommended  to investigate the following aspects:
 
 ### Pedigree analysis 
 Draw pedigree for the studying family and decide the mode of inheritance.
@@ -155,11 +155,11 @@ Basically, the bioinformatic analysis is a three-step pipeline, which includes a
 
 > Note
 
-> Pipeline developed by BGI is primarily designed for family-based rare disorder study. Features of our pipeline are list below：
-> * Our pipeline has packed the whole analysis procedure, offering simple one-button operation;
-> * Our pipeline integrates several mapping and variant calling tools, and provides users with high quality variants;
-> * In additional to the common annotations like allele frequency, hazards prediction, and gene functions, our pipeline also includes many other useful annotations that help to screen and interpret variants;
-> * Our pipeline can deal with AD, AR and X-linked diseases;
+> Pipeline developed by BGI is primarily designed for family-based rare disorder study. Features of the pipeline are list below：
+> * The pipeline has packed the whole analysis procedure, offering simple one-button operation;
+> * The pipeline integrates several mapping and variant calling tools, and provides users with high quality variants;
+> * In additional to the common annotations like allele frequency, hazards prediction, and gene functions, the pipeline also includes many other useful annotations that help to screen and interpret variants;
+> * The pipeline can deal with AD, AR and X-linked diseases;
 
 ## Screening and interpretation
 Sreening and interpretation refer to several steps, including 
@@ -169,7 +169,7 @@ Sreening and interpretation refer to several steps, including
 
 Candidate causal variants derived from this stage would be passed to the next stage.
 
-To prioritize genes and variants with a greater probability to cause the studying disease, we suggest considering the following aspects:
+To prioritize genes and variants with a greater probability to cause the studying disease, researchers are encouraged to consider the following aspects:
 
 ### Low prevalence
 Considering the low prevalence of rare diseases, causal alleles are supposed to have pretty low frequency in the population. Therefore, filtering out variants with high frequency in various databases is a common practice.
@@ -184,7 +184,7 @@ Considering the severe symptoms of rare diseases, variants that have serious con
 > * Variants within different genetic elements can cause various consequences. Tools like VEP can annotate ~30 kinds of consequences, ranging from the severe kinds like transcript_ablation to less serious kinds like intergenic_variant. Different tools may have different names for the same consequence. Researchers should understand the basic meaning of each consequence.
 
 ### Cosegregation
-Since mutations underlying rare diseases tend to affect gene functions directly, we usually suppose that causative mutations cosegregate with affected individuals within a family. That is all affected family members are the disease genotype while the other members are not.
+Since mutations underlying rare diseases tend to affect gene functions directly, we usually suppose that causal mutations cosegregate with affected individuals within a family. That is all affected family members are the disease genotype while the other members are not.
 
 ### Hazard prediction
 Generally speaking, conserved regions on genome refer to regions that have been suffering from strong negative selection. Mutations within such regions are much more likely to be deleterious and cause diseases. There are various tools that estimate deleteriousness of human genetic variants in the light of conservation. Different tools have their own features. Researchers should use them on the basis of the actual situations.
@@ -253,7 +253,7 @@ Genetic validations and functional validations for the candidate genes and varia
 ![位置和变异信息](http://i.imgur.com/K79ez7y.gif)
 
 > Note
-> * Our pipeline only consider positions of corresponding variants but not the bases listed in `ALT` when trying to present the identifiers in `ID`. If the record is an InDel, then a identifier will be presented as long as its position located within the InDel regions;
+> * The pipeline only consider positions of corresponding variants but not the bases listed in `ALT` when trying to present the identifiers in `ID`. If the record is an InDel, then a identifier will be presented as long as its position located within the InDel regions;
 > * Genotype in the candidate list follows the VCF format. The allele values are 0 for the reference allele (what is in `REF`), 1 for the allele listed in ALT, 2 for the second allele list in `ALT` and so on. If a call cannot be made for a sample at a given locus, '.' is specified for each missing allele;
 > * There will be several records for a certain position if more than one alternate is found (comma separated list of alternate non-reference alleles in `ALT`).
 
@@ -270,7 +270,7 @@ Genetic validations and functional validations for the candidate genes and varia
 
 |Column|Explanation|
 |:----:|----|
-|\# of databases (AF>0.005)|Number of databases in which the allele (present ahead) frequency is >0.005. We used 10 databases (both public and in-house databases) in our pipeline. If no frequency is available, '-1' will be presented in the corresponding column.|
+|\# of databases (AF>0.005)|Number of databases in which the allele (present ahead) frequency is >0.005. 10 databases (both public and in-house databases) are used in this pipeline. If no frequency is available, '-1' will be presented in the corresponding column.|
 |KG|Public database, ~2500 WES/WGS|
 |ESP|Public database, ~6500 WES|
 |PVFD|BGI in-house database, ~1000 WES/WGS|
@@ -316,7 +316,7 @@ Genetic validations and functional validations for the candidate genes and varia
 ![BGI内部芯片信息](http://i.imgur.com/rLMjhbG.gif)
 
 > Note
-> * In-house capture chips databases are used to get rid of system error. Suppose that a variant is of low frequency in population, but frequently detected by NGS, then we are inclined to consider it as a system error rather than a variant;
+> * In-house capture chips databases are used to get rid of system error. Suppose that a variant is of low frequency in population, but frequently detected by NGS, then it is more likely to be a system error rather than a variant;
 > * In-house capture chips databases are only used in non-profit projects.
 
 #### Hazard prediction
@@ -383,7 +383,7 @@ Genetic validations and functional validations for the candidate genes and varia
 ![基因水平相关注释](http://i.imgur.com/tBI2Jhx.gif)
 
 #### Annotations for transcripts
-Due to alternative splicing, there may be multiple transcripts for a single gene. The same variant within different transcripts might have different consequence. For each variant our pipeline offers annotations for two transcripts that contain the corresponding variant. One is the transcript whose function was most affected by the mutation and the other is the canonical transcript of the gene defined by Ensembl.
+Due to alternative splicing, there may be multiple transcripts for a single gene. The same variant within different transcripts might have different consequence. For each variant the pipeline offers annotations for two transcripts that contain the corresponding variant. One is the transcript whose function was most affected by the mutation and the other is the canonical transcript of the gene defined by Ensembl.
 
 * Example
 
@@ -433,15 +433,15 @@ Due to alternative splicing, there may be multiple transcripts for a single gene
 
 |Field|Explanation|Values|
 |:----:|----|:----:|
-|Concordance|We apply two variants calling strategies in our pipeline. The first is the common practice of using GATK HaplotypeCaller, and the second one is to call variants on cohorts of samples using the HaplotypeCaller in GVCF mode. There are discrepancies between the results from these two calling strategies. Since being unable to tell which is correct by now, we use the first filed in this column to indicate whether the two results are concordant. "ACC" means results from the two calling strategies are concordant, while "DIFF" means the opposite|ACC, DIFF|
+|Concordance|Two variants calling strategies are applied in parallel. The first is the common practice of using GATK HaplotypeCaller, and the second one is to call variants on cohorts of samples using the HaplotypeCaller in GVCF mode. There are discrepancies between the results from these two calling strategies. Since being unable to tell which is correct by now, tags in the first filed indicate whether the two results are concordant. "ACC" means results from the two calling strategies are concordant, while "DIFF" means the opposite|ACC, DIFF|
 |Target region or not|whether the varaint is inside ("TR") or outside ("FLANK") the target region of the capture chip used for this project|TR, FLANK|
 |GATK filters|whether the corresponding variant has passed the GATK Variant Quality Score Recalibration(VQSR). Only the tag "PASS" means the variant is reliable according to the recalibration processure. However, there are false positive and false negative.|PASS, LowQual, VQSRTrancheSNP99.00to99.90, VQSRTrancheINDEL99.00to99.90, VQSRTrancheSNP99.90to100.00, VQSRTrancheINDEL99.90to100.00|
 
 * Note
 
 1. Target regions refer to those that are covered exactly by the designed probes. Generally speaking, such regions should have been well-sequenced. Flanking regions refers to +/-200bp around each target regions. Though flanking regions might not sequenced as well as the target regions, it is recommended to make best use of it.
-2. Different variant calling tools might produce different genotypes for the same position. Our pipeline have integrated four calling tools (GATK, SOAPsnp, SAMtools, and Platypus). It is not uncommon these tools produce discordant genotypes for same positions. Our pipeline will perform modification when there is discrepancy. However, not all modification are correct. Sanger sequencing has the final say in such situations. 
-3. Our pipeline perform GATK VQSR on variants resulted from GATK. Briefly, VQSR use Gaussian model to score variant quality for filtering purposes. Variants with "PASS" are treated as reliable.
+2. Different variant calling tools might produce different genotypes for the same position. The pipeline have integrated four calling tools (GATK, SOAPsnp, SAMtools, and Platypus). It is not uncommon these tools produce discordant genotypes for same positions. The pipeline will perform modification when there is discrepancy. However, not all modification are correct. Sanger sequencing has the final say in such situations. 
+3. The pipeline performs GATK VQSR on variants resulted from GATK. Briefly, VQSR use Gaussian model to score variant quality for filtering purposes. Variants with "PASS" are treated as reliable.
 
 ![质控相关注释](http://i.imgur.com/ywVfKDG.gif)
 
@@ -485,7 +485,7 @@ Due to alternative splicing, there may be multiple transcripts for a single gene
 |Detail_INFO_Format|This column specifies the tag types and order (colon-separated). This is followed by one column per sample, with the colon-separated data in this column. Seven keywords are presented.|BGI_GD:DNM:SL_GT:ROH:FL_GT:AD:GQ|
 |BGI_GD|Tag that given to each sample based on the genotypes of his/her parents at the corresponding position. It describes from who each allele comes from.|g(B-N), d(M-P)\|d(P-M), g(B-N), d(M-P), d(P-M), d(N-B)fp, d(M-P)\|d(N-B)fp, g(B-N)\|d(P-M), g(B-N)\|d(P-M), g(B-N)\|d(M-P), d(P-M)\|d(N-B)fp, g(B-N)\|d(M-P), gd-unknown, g(B-N), g(B-N)|
 |DNM|Random forest classifier to distinguish true de novo SNVs|DNM-TP, DNM-FP|
-|SL_GT|As mentioned before, we used two calling strategies in our pipeline. One is based on sample level, the other is based on family level. "SL_GT" is Genotype result from GATK at sample level||
+|SL_GT|As mentioned before, there two calling strategies in this pipeline. One is based on sample level, the other is based on family level. "SL_GT" is Genotype result from GATK at sample level||
 |ROH|Runs of homozygosity|ROH-unknown, ROH-lt5M, ROH-gt5M|
 |FL_GT|Genotype result from GATK at family level|||
 |AD|Allelic read depths for the reference and alternate alleles||
@@ -499,7 +499,7 @@ ROH：When the studying pedigree is consanguineous union, homozygosity mapping a
 
 * Recommended manipulations
 
-DNM: BGI_GD and DNM tags can both be used to find de novo mutations. Figure below show first keep records that cosegregate with corresponding inheritance (usually the AD inheritance), then use the DNM tag to locate de novo SNVs that were considered as true positive by random forest classifier.
+DNM: BGI_GD and DNM tags can both be used to find de novo mutations. Figure below show first keep records that cosegregate with corresponding inheritance (usually the AD inheritance), then use the DNM tag to locate de novo SNVs that are considered as true positive by random forest classifier.
 
 ![样本信息-DNM](http://i.imgur.com/tf2cLZ1.gif)
 
