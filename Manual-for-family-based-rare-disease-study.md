@@ -221,7 +221,7 @@ Genetic validations and functional validations for the candidate genes and varia
 
 
 ## Appendix
-### Explanations for candidates list
+### Format specification for candidates list
 
 #### Position and variant information
 
@@ -231,9 +231,9 @@ Genetic validations and functional validations for the candidate genes and varia
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |1|987189|rs540580770|C|T|snv|T|
 
-* Explanations
+* Specifications
 
-|Column|Explanation|
+|Column|Specification|
 |:----:|----|
 |CHR|Chromosome|
 |POS|Position|
@@ -266,9 +266,9 @@ Genetic validations and functional validations for the candidate genes and varia
 |0|0.0006|0.0002|0.0005|0.0005|-1|-1|-1|-1|-1|0.00074549|
 
 
-* Explanation
+* Specifications
 
-|Column|Explanation|
+|Column|Specification|
 |:----:|----|
 |\# of databases (AF>0.005)|Number of databases in which the allele (present ahead) frequency is >0.005. 10 databases (both public and in-house databases) are used in this pipeline. If no frequency is available, '-1' will be presented in the corresponding column.|
 |KG|Public database, ~2500 WES/WGS|
@@ -297,7 +297,7 @@ Genetic validations and functional validations for the candidate genes and varia
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 |19|702|274|21|6|643|48|
 
-* Explanations
+* Specifications
 
 |Column|Capture Platforms|Capture chips|\# of samples|
 |:-----:|:-----:|:-----:|:-----:|
@@ -327,9 +327,9 @@ Genetic validations and functional validations for the candidate genes and varia
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 |6|0.03|0.979|0.92|0.000074|0|4.06|2.16|3.74|0.783|11.0086|3.74|0.997|0.42|
  
-* Explanations
+* Specifications
 
-|Column|Explanation|
+|Column|Specification|
 |:----:|:----|
 |\# of tools (predicted harmful or conserved)|The number of hazard prediction tools that have predicted the variant as a deleterious mutation|
 |SIFT|Deleterious(<0.05)|
@@ -361,9 +361,9 @@ Genetic validations and functional validations for the candidate genes and varia
 |:----:|:----:|:----|:----|:----|:----|:----|
 |Neutrophilia, hereditary, 162830 (3)|novel|GO:0006952,defense response\|GO:0007155,cell adhesion\|GO:0007165,signal transduction|GO:0004872,receptor activity\|GO:0004896,cytokine receptor activity|GO:0005576,extracellular region\|GO:0005886,plasma membrane\|GO:0005887,integral to plasma membrane	|hsa04060,Cytokine-cytokine receptor interaction\|hsa04630,Jak-STAT signaling pathway\|hsa04640,Hematopoietic cell lineage\|hsa05200,Pathways in cancer|"ENSG00000119535" "skin 2" "epidermal cells" "Not detected" "APE" "Supportive"|
 
-* Explanations
+* Specifications
 
-|Column|Explanation|
+|Column|Specification|
 |:----:|----|
 |OMIM|Annotations derived from OMIM database for the mutated gene|
 |Genetag|Whether the mutated gene has ever been reported for the corresponding disease before. If the mutation is in a causal gene for the studying disease, it will present "known" for that variant in this column; otherwise, "novel" will be presented. This utility depends on the information (HGNC symbol of known causative genes) provided to the pipeline|
@@ -392,9 +392,9 @@ Due to alternative splicing, there may be multiple transcripts for a single gene
 |.|MED:11|missense_variant|EPHA2|ENST00000358432|protein_coding|ENST00000358432.5:c.71C>T|ENSP00000351209.5:p.Ala24Val|'1/17'|'.'|Low_complexity_(Seg):Seg&Cleavage_site_(Signalp):Sigp&PIRSF_domain:PIRSF000666|EPHA2_HUMAN|Q96HF4_HUMAN&Q8IZL0_HUMAN|UPI00000731AB|tolerated(0.56)|possibly_damaging(0.75)|
 
 
-* Explanations
+* Specifications
 
-|Column|Explanation|
+|Column|Specification|
 |:----:|----|
 |CLIN_SIG|Clinical significance of variant from dbSNP; It could be one of the following value [unknown, untested, non-pathogenic, probable-non-pathogenic, probable, pathogenic, pathogenic, drug-response, histocompatibility, other]|
 |IMPACT|Impact of variant, ranging from 1 to 34, with "1" meaning the most serious impact to the function|
@@ -429,9 +429,9 @@ Due to alternative splicing, there may be multiple transcripts for a single gene
 |ACC,TR,PASS|
 |ACC,TR,VQSRTrancheSNP99.00to99.90|
 
-* Explanations
+* Specifications
 
-|Field|Explanation|Values|
+|Field|Specification|Values|
 |:----:|----|:----:|
 |Concordance|Two variants calling strategies are applied in parallel. The first is the common practice of using GATK HaplotypeCaller, and the second one is to call variants on cohorts of samples using the HaplotypeCaller in GVCF mode. There are discrepancies between the results from these two calling strategies. Since being unable to tell which is correct by now, tags in the first filed indicate whether the two results are concordant. "ACC" means results from the two calling strategies are concordant, while "DIFF" means the opposite|ACC, DIFF|
 |Target region or not|whether the varaint is inside ("TR") or outside ("FLANK") the target region of the capture chip used for this project|TR, FLANK|
@@ -453,9 +453,9 @@ Due to alternative splicing, there may be multiple transcripts for a single gene
 |:----:|:----:|:----:|
 |AD:YY:2:3:0|AR:YN:0:3:0|XL:YN:0:0:0|
 
-* Explanations
+* Specifications
 
-|Field|Explanation|Value|
+|Field|Specification|Value|
 |:----:|----|:----:|
 |Mode of inheritance||AD/AR/XL/Compound Heterozygous
 |Genotype||Y/N|
@@ -478,9 +478,9 @@ Due to alternative splicing, there may be multiple transcripts for a single gene
 |:----:|:----|:----|:----|:----|:----|:----:|:----:|:----:|:----:|:----:|
 |BGI_GD:DNM:SL_GT:ROH:FL_GT:AD:GQ|'d(M-P)\|d(P-M):DNM-FP:0/1:ROH-lt5M:0/1:2,6:45'|'d(M-P)\|d(P-M):DNM-FP:0/1:ROH-lt5M:0/1:7,3:86'|'gd-unknown:DNM-unknown:0/0:ROH-lt5M:0/0:11,0:21'|'gd-unknown:DNM-unknown:0/0:ROH-lt5M:0/0:6,0:.'|'g(B-N):DNM-unknown:0/0:ROH-Unkown:0/0:7,0:21'|'0/1'|'0/1'|'0/0'|'0/0'|'0/0'|
 
-* Explanation
+* Specification
 
-|Column / Field|Explanation|Value|
+|Column / Field|Specification|Value|
 |:-------:|-------|-------|
 |Detail_INFO_Format|This column specifies the tag types and order (colon-separated). This is followed by one column per sample, with the colon-separated data in this column. Seven keywords are presented.|BGI_GD:DNM:SL_GT:ROH:FL_GT:AD:GQ|
 |BGI_GD|Tag that given to each sample based on the genotypes of his/her parents at the corresponding position. It describes from who each allele comes from.|g(B-N), d(M-P)\|d(P-M), g(B-N), d(M-P), d(P-M), d(N-B)fp, d(M-P)\|d(N-B)fp, g(B-N)\|d(P-M), g(B-N)\|d(P-M), g(B-N)\|d(M-P), d(P-M)\|d(N-B)fp, g(B-N)\|d(M-P), gd-unknown, g(B-N), g(B-N)|
@@ -507,7 +507,7 @@ DNM: BGI_GD and DNM tags can both be used to find de novo mutations. Figure belo
 > * Format：   
 	"a(b-c)" or "gd-unknown"
 
-> * Explanation：   
+> * Specification：   
 	This tag is given to each sample based on the genotype of his/her parents at the corresponding position. It can be used to describe from whom each allele inherits.
 	a, indicates whether the allele is germline or a de novo mutation. Values for it could be [g, d], which represents germline and de novo, respectly.   
 	(b-c), '-' inside brackets separates two characters that describe the source of the allele. Values for 'b' and 'c' could be [M, P, B, N], which represents maternal, paternal, both, none.  
