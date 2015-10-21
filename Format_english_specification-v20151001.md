@@ -297,4 +297,5 @@ DNM: BGI_GD and DNM tags can both be used to find de novo mutations. Figure belo
 > * Application：
 	1. Filter out records with d(b-c) in any of the case detailed information column when germline genotypes are primarily interest;
 	2. Filter out records with g(b-c) in any of the case detailed information column when de novo mutations are primarily interest. If the variants are de novo SNVs, then tag DNM should be used to tell which are more reliable. When you are interested in de novo InDels, first kept records with "indel" presented in `VarType` and then focus on variants with d(b-c) tag to do the interpretation.
+
 ----------
