@@ -1,7 +1,4 @@
 ### [Content](https://github.com/chenyu600/rdscreening/wiki)
-### Research strategy
-* [中文版 Chinese version](https://github.com/chenyu600/rdscreening/wiki/rdscreening_chinese_manual-v20151001)  
-* [英文版 English version](https://github.com/chenyu600/rdscreening/wiki/Manual-for-family-based-rare-disease-study)
 
 ### Format specification
 * [中文版 Chinese version](https://github.com/chenyu600/rdscreening/wiki/Format_chinese_specification-v20151001)
