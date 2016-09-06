@@ -267,7 +267,7 @@
 |DNM|基于随机森林算法对在trio家系中分型符合de novo的SNV进行假阳性、真阳性的分类判断，暂时只能处理常染色体和X染色体上的SNV，不针对InDel|DNM-TP, DNM-FP, .|
 |SL_GT|GATK样本水平分型结果||
 |ROH|纯合区段分析结果，如果考虑近亲婚配，纯合致病变异通常落在ROH-gt5M的区域，即大于5M的纯合区段内|ROH-unknown, ROH-lt5M, ROH-gt5M|
-|FL_GT|GATK样本水平分型结果|||
+|FL_GT|GATK家系水平分型结果|||
 |AD|等位基因深度，各等位基因深度以逗号分隔，顺序与ref,alt的顺序对应||
 |GQ|基因型质量值，来自家系水平分型|0~99|
 
