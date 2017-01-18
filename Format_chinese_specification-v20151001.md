@@ -57,7 +57,7 @@
 |IN-HOUSE-3|BGI内部数据库, ~200 WGS， 样本为自闭症trio家系|
 |CG|公共数据库, 51 WGS，样本来自[CG官网public data: 69 Genomes Data](http://www.completegenomics.com/public-data/69-genomes) (家系只随机取了其中的一个样本)|
 |HapMap|公共数据库, 270 WGS，多群体|
-|Wellderly|公共数据库, 454 WGS，样本为健康老人（年龄大于85岁，没有慢性病史），美国人,参考[这里](https://www.scripps.org/news_items/4757-scripps-wellderly-genome-resource-now-available-to-researchers)|
+|Wellderly|公共数据库, 454 WGS，样本为健康老人（年龄大于85岁，没有慢性病史），美国人，参考[这里](https://www.scripps.org/news_items/4757-scripps-wellderly-genome-resource-now-available-to-researchers)|
 |ExAC|公共数据库, ~60,000 WES，多群体|
 
 * 推荐筛选操纵
