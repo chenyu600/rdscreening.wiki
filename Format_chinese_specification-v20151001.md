@@ -55,7 +55,7 @@
 |IN-HOUSE-1|BGI内部数据库, ~1000 WES，群体为二型糖尿病对照|
 |IN-HOUSE-2|BGI内部数据库, ~1000 WES，群体为二型糖尿病患者|
 |IN-HOUSE-3|BGI内部数据库, ~200 WGS， 样本为自闭症trio家系|
-|CG|公共数据库, 51 WGS，样本来自CG官网|
+|CG|公共数据库, 51 WGS，样本来自[CG官网public data](http://www.completegenomics.com/public-data/69-genomes)|
 |HapMap|公共数据库, 270 WGS，多群体|
 |Wellderly|公共数据库, 454 WGS，样本为健康老人（年龄大于85岁，没有慢性病史），美国人|
 |ExAC|公共数据库, ~60,000 WES，多群体|
