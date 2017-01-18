@@ -49,15 +49,15 @@
 |信息列|说明|
 |:----:|----|
 |\# of databases (AF>0.005) |数据库数，根据后续10个群体频率库中有多少个数据库记录的等位基因频率大于设定的阈值（默认为0.005）进行标注，可用于进行快速的筛选操作，后续10列分别给出每个群体数据库中记录的等位基因频率，对应群体中没有携带该等位基因时标注为'-1'|
-|KG|公共数据库, ~2500 WES/WGS，群体来源多样|
+|KG|公共数据库, ~2500 WES/WGS，包括多个群体，参考[这里](http://ftp.1000genomes.ebi.ac.uk/vol1/ftp/README_populations.md)|
 |ESP|公共数据库, ~6500 WES，群体包括`非裔美洲人`和`欧裔美洲人`|
 |PVFD|BGI内部数据库, ~1000 WES/WGS，亚洲群体，包括银屑病700个正常对照样本，千人计划中的BGI亚洲样本（实际使用323个）|
 |IN-HOUSE-1|BGI内部数据库, ~1000 WES，群体为二型糖尿病对照|
 |IN-HOUSE-2|BGI内部数据库, ~1000 WES，群体为二型糖尿病患者|
 |IN-HOUSE-3|BGI内部数据库, ~200 WGS， 样本为自闭症trio家系|
-|CG|公共数据库, 51 WGS，样本来自[CG官网public data](http://www.completegenomics.com/public-data/69-genomes)|
+|CG|公共数据库, 51 WGS，样本来自[CG官网public data: 69 Genomes Data](http://www.completegenomics.com/public-data/69-genomes) (家系只随机取了其中的一个样本)|
 |HapMap|公共数据库, 270 WGS，多群体|
-|Wellderly|公共数据库, 454 WGS，样本为健康老人（年龄大于85岁，没有慢性病史），美国人|
+|Wellderly|公共数据库, 454 WGS，样本为健康老人（年龄大于85岁，没有慢性病史），美国人,参考[这里](https://www.scripps.org/news_items/4757-scripps-wellderly-genome-resource-now-available-to-researchers)|
 |ExAC|公共数据库, ~60,000 WES，多群体|
 
 * 推荐筛选操纵
