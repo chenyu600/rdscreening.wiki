@@ -266,7 +266,7 @@
 |BGI_GD|基于子代及其双亲在该位点的基因型判断等位基因的来源，是通过遗传获得，还是通过de novo突变获得|g(B-N), d(M-P)\|d(P-M), g(B-N), d(M-P), d(P-M), d(N-B)fp, d(M-P)\|d(N-B)fp, g(B-N)\|d(P-M), g(B-N)\|d(P-M), g(B-N)\|d(M-P), d(P-M)\|d(N-B)fp, g(B-N)\|d(M-P), gd-unknown, g(B-N), g(B-N)|
 |DNM|基于随机森林算法对在trio家系中分型符合de novo的SNV进行分类判断，可有效区分假阳性的De novo SNV，暂时只能处理常染色体和X染色体上的SNV，不针对InDel，没法判断的变异用点表示|DNM-TP, DNM-FP, .|
 |SL_GT|GATK样本水平分型结果||
-|ROH|纯合区段分析结果，如果考虑近亲婚配，纯合致病变异通常落在ROH-gt5M的区域，即大于5M的纯合区段内|ROH-unknown, ROH-lt5M, ROH-gt5M|
+|ROH|纯合区段分析结果，gt5M表示纯合区段大于5M，lt5M表示纯合区段小于5M大于等于1M，ROH-unknown表示纯合区段小于1M；如果考虑近亲婚配，纯合致病变异通常落在ROH-gt5M的区域，即大于5M的纯合区段内|ROH-unknown, ROH-lt5M, ROH-gt5M|
 |FL_GT|GATK样本水平分型结果|||
 |AD|等位基因深度，各等位基因深度以逗号分隔，顺序与ref,alt的顺序对应||
 |GQ|基因型质量值，来自家系水平分型|0~99|
@@ -300,7 +300,7 @@
 
 
 > * 应用：
-	1. 如果只考虑遗传获得的基因型，分析是可以过滤掉d(b-c)的记录   
+	1. 如果只考虑遗传获得的基因型，分析时可以过滤掉d(b-c)的记录   
 	2. 如果只考虑de novo的情况，可以过滤掉g(b-c)的记录，当关注de novo SNV时，可结合DNM标签，关注通过随机   森林算法预测的高质量de novo SNV，当关注de novo InDel时，可结合varType筛选InDel变异，再对剩下的基因进行解读    
 
 
