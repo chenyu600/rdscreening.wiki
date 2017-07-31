@@ -160,7 +160,7 @@
 ![基因水平相关注释](http://i.imgur.com/tBI2Jhx.gif)
 
 #### Annotations for transcripts
-Due to alternative splicing, there may be multiple transcripts for a single gene. The same variant within different transcripts might have different consequence. For each variant the pipeline offers annotations for two transcripts that contain the corresponding variant. One is the transcript whose function was most affected by the mutation and the other is the canonical transcript of the gene defined by Ensembl.
+Due to alternative splicing, there may be multiple transcripts for a single gene. The same variant within different transcripts might have different consequence. For each variant the pipeline offers annotations for two transcripts that contain the corresponding variant. One is the transcript whose function was most affected by the mutation and the other is the [canonical transcript](http://www.ensembl.org/Help/Glossary?id=346) of the gene defined by Ensembl.
 
 * Example
 
