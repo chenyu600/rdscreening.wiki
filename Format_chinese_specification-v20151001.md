@@ -68,6 +68,8 @@
 
 ![群体频率数据库](http://i.imgur.com/5vBh7f5.gif)
 
+> 备注
+> * InDel的群体频率注释给出数据库中覆盖到该位置的InDel中群体频率最小的一个，因此用户在解读InDel时需要在GnomAD，ExAC等数据库中确定所研究的InDel对应的频率信息，避免将高频InDel当做罕见变异；
 ### BGI内部芯片信息
 * 实例
 
