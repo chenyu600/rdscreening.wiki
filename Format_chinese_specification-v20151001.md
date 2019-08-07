@@ -179,7 +179,7 @@
 |----|----|
 |CLIN_SIG|clinical significance of variant from dbSNP; It should be one of the following value [unknown, untested, non-pathogenic, probable-non-pathogenic, probable, pathogenic, pathogenic, drug-response, histocompatibility, other];|
 |IMPACT|impact of variant, ranging from 1 to 25, with "1" meaning the most serious impact to the function|
-|Consequence|Consequence: consequence type of the corresponding variation, detailed information please refer to  [VEP consequences](http://asia.ensembl.org/info/genome/variation/predicted_data.html#consequences)|
+|Consequence|Consequence: consequence type of the corresponding variation, detailed information please refer to  [VEP consequences](https://asia.ensembl.org/info/genome/variation/prediction/predicted_data.html)|
 |HGNC(SYMBOL)|gene symbol from HGNC| 
 |Feature|Ensembl stable ID of feature|
 |BIOTYPE|Biotype of transcript or regulatory feature|
